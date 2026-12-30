@@ -1,0 +1,405 @@
+{
+  "id": "mobExam",
+  "title": "Mobile  ·  TOEIC  ·  Part 5",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    {
+      "type": "badge",
+      "x": 20,
+      "y": 88,
+      "w": 92,
+      "h": 26,
+      "name": "Nhãn / Câu 04 / 10",
+      "bg": "#e8f5f7",
+      "r": 6,
+      "children": [
+        {
+          "type": "text",
+          "x": 4,
+          "y": 4,
+          "w": 84,
+          "h": 18,
+          "col": "#1d4060",
+          "text": "Câu 04 / 10",
+          "size": 12,
+          "weight": 600,
+          "align": "center",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "type": "icon",
+      "x": 276,
+      "y": 91,
+      "w": 19,
+      "h": 19,
+      "name": "Icon / timer",
+      "ic": "timer",
+      "col": "#8F561D"
+    },
+    {
+      "type": "text",
+      "x": 303,
+      "y": 89,
+      "w": 54,
+      "h": 24,
+      "col": "#8F561D",
+      "text": "08:24",
+      "size": 16,
+      "weight": 700,
+      "align": "left",
+      "line": 24
+    },
+    {
+      "type": "progress",
+      "x": 20,
+      "y": 133,
+      "w": 350,
+      "h": 7,
+      "name": "Tiến độ 40%",
+      "bg": "#e3eaec",
+      "r": 7,
+      "children": [
+        {
+          "type": "block",
+          "x": 0,
+          "y": 0,
+          "w": 140,
+          "h": 7,
+          "name": "Đã hoàn thành",
+          "bg": "#1d4060",
+          "r": 7
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 182,
+      "w": 316,
+      "h": 58,
+      "col": "#1d4060",
+      "text": "The café will be closed _____\nrenovations until Friday.",
+      "size": 20,
+      "weight": 700,
+      "align": "left",
+      "line": 29
+    },
+    {
+      "type": "choice",
+      "x": 20,
+      "y": 285,
+      "w": 350,
+      "h": 70,
+      "name": "Lựa chọn for",
+      "to": "mobExamResult",
+      "bg": "#e8f5f7",
+      "border": "#1d4060",
+      "r": 14,
+      "children": [
+        {
+          "type": "block",
+          "x": 16,
+          "y": 16,
+          "w": 38,
+          "h": 38,
+          "name": "Số",
+          "bg": "#1d4060",
+          "r": 19,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 38,
+              "h": 22,
+              "col": "#FFFFFF",
+              "text": "A",
+              "size": 15,
+              "weight": 700,
+              "align": "center",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 22,
+          "w": 29,
+          "h": 25,
+          "col": "#1d4060",
+          "text": "for",
+          "size": 17,
+          "weight": 600,
+          "align": "left",
+          "line": 25
+        },
+        {
+          "type": "icon",
+          "x": 308,
+          "y": 23,
+          "w": 23,
+          "h": 23,
+          "name": "Icon / circle-check",
+          "ic": "circle-check",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "x": 20,
+      "y": 371,
+      "w": 350,
+      "h": 70,
+      "name": "Lựa chọn from",
+      "to": "mobExamResult",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "block",
+          "x": 16,
+          "y": 16,
+          "w": 38,
+          "h": 38,
+          "name": "Số",
+          "bg": "#f6f9fb",
+          "r": 19,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 38,
+              "h": 22,
+              "col": "#607482",
+              "text": "B",
+              "size": 15,
+              "weight": 700,
+              "align": "center",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 22,
+          "w": 44,
+          "h": 25,
+          "col": "#1d4060",
+          "text": "from",
+          "size": 17,
+          "weight": 600,
+          "align": "left",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "x": 20,
+      "y": 457,
+      "w": 350,
+      "h": 70,
+      "name": "Lựa chọn to",
+      "to": "mobExamResult",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "block",
+          "x": 16,
+          "y": 16,
+          "w": 38,
+          "h": 38,
+          "name": "Số",
+          "bg": "#f6f9fb",
+          "r": 19,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 38,
+              "h": 22,
+              "col": "#607482",
+              "text": "C",
+              "size": 15,
+              "weight": 700,
+              "align": "center",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 22,
+          "w": 22,
+          "h": 25,
+          "col": "#1d4060",
+          "text": "to",
+          "size": 17,
+          "weight": 600,
+          "align": "left",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "x": 20,
+      "y": 543,
+      "w": 350,
+      "h": 70,
+      "name": "Lựa chọn by",
+      "to": "mobExamResult",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "block",
+          "x": 16,
+          "y": 16,
+          "w": 38,
+          "h": 38,
+          "name": "Số",
+          "bg": "#f6f9fb",
+          "r": 19,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 38,
+              "h": 22,
+              "col": "#607482",
+              "text": "D",
+              "size": 15,
+              "weight": 700,
+              "align": "center",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "col": "#1d4060",
+          "text": "by",
+          "size": 17,
+          "weight": 600,
+          "align": "left",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "type": "icon",
+      "x": 21,
+      "y": 654,
+      "w": 18,
+      "h": 18,
+      "name": "Icon / flag",
+      "ic": "flag",
+      "col": "#1d4060"
+    },
+    {
+      "type": "text",
+      "x": 48,
+      "y": 652,
+      "w": 125,
+      "h": 21,
+      "col": "#1d4060",
+      "text": "Đánh dấu xem lại",
+      "size": 14,
+      "weight": 600,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "button",
+      "x": 20,
+      "y": 764,
+      "w": 164,
+      "h": 52,
+      "name": "Nút / Câu trước",
+      "to": "mobExplore",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 28.5,
+          "y": 17,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-left",
+          "ic": "arrow-left",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 54.5,
+          "y": 15,
+          "w": 81,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Câu trước",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 196,
+      "y": 764,
+      "w": 174,
+      "h": 52,
+      "name": "Nút / Kiểm tra",
+      "to": "mobExamResult",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 39.5,
+          "y": 17,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 65.5,
+          "y": 15,
+          "w": 69,
+          "h": 22,
+          "col": "#FFFFFF",
+          "text": "Kiểm tra",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    }
+  ]
+}

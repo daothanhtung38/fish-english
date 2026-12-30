@@ -1,0 +1,465 @@
+{
+  "id": "mobPath",
+  "title": "Mobile  ·  Lộ trình của tôi",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 20,
+      "y": 96,
+      "w": 150,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Giao tiếp B1",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 144,
+      "w": 178,
+      "h": 21,
+      "col": "#607482",
+      "text": "Tuần 4 / 8   •   17 / 40 bài",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "progress",
+      "x": 20,
+      "y": 185,
+      "w": 350,
+      "h": 7,
+      "name": "Tiến độ 43%",
+      "bg": "#e3eaec",
+      "r": 7,
+      "children": [
+        {
+          "type": "block",
+          "x": 0,
+          "y": 0,
+          "w": 149,
+          "h": 7,
+          "name": "Đã hoàn thành",
+          "bg": "#267886",
+          "r": 7
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 232,
+      "w": 178,
+      "h": 28,
+      "col": "#1d4060",
+      "text": "Gặp gỡ và kết bạn",
+      "size": 19,
+      "weight": 700,
+      "align": "left",
+      "line": 28
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 286,
+      "w": 350,
+      "h": 76,
+      "name": "Introduce yourself",
+      "to": "mobStory",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 13,
+          "y": 17,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu circle-check",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / circle-check",
+              "ic": "circle-check",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 14,
+          "w": 255,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Introduce yourself",
+          "size": 15,
+          "weight": 700,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 40,
+          "w": 258,
+          "h": 18,
+          "col": "#607482",
+          "text": "Đã xong  •  95%",
+          "size": 12,
+          "weight": 500,
+          "align": "left",
+          "line": 18
+        },
+        {
+          "type": "icon",
+          "x": 317,
+          "y": 29,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / chevron-right",
+          "ic": "chevron-right",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 376,
+      "w": 350,
+      "h": 76,
+      "name": "Meeting a new friend",
+      "to": "mobShadow",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 13,
+          "y": 17,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu circle-check",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / circle-check",
+              "ic": "circle-check",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 14,
+          "w": 255,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Meeting a new friend",
+          "size": 15,
+          "weight": 700,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 40,
+          "w": 258,
+          "h": 18,
+          "col": "#607482",
+          "text": "Đã xong  •  88%",
+          "size": 12,
+          "weight": 500,
+          "align": "left",
+          "line": 18
+        },
+        {
+          "type": "icon",
+          "x": 317,
+          "y": 29,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / chevron-right",
+          "ic": "chevron-right",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 466,
+      "w": 350,
+      "h": 76,
+      "name": "Coffee with a friend",
+      "to": "mobListen",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 13,
+          "y": 17,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu headphones",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / headphones",
+              "ic": "headphones",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 14,
+          "w": 255,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Coffee with a friend",
+          "size": 15,
+          "weight": 700,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 40,
+          "w": 258,
+          "h": 18,
+          "col": "#607482",
+          "text": "Câu 08 / 24",
+          "size": 12,
+          "weight": 500,
+          "align": "left",
+          "line": 18
+        },
+        {
+          "type": "icon",
+          "x": 317,
+          "y": 29,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / chevron-right",
+          "ic": "chevron-right",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 556,
+      "w": 350,
+      "h": 76,
+      "name": "Make plans for Sunday",
+      "to": "mobWrite",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 13,
+          "y": 17,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu pen-line",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / pen-line",
+              "ic": "pen-line",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 14,
+          "w": 255,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Make plans for Sunday",
+          "size": 15,
+          "weight": 700,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 40,
+          "w": 258,
+          "h": 18,
+          "col": "#607482",
+          "text": "Viết  •  6 phút",
+          "size": 12,
+          "weight": 500,
+          "align": "left",
+          "line": 18
+        },
+        {
+          "type": "icon",
+          "x": 317,
+          "y": 29,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / chevron-right",
+          "ic": "chevron-right",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 646,
+      "w": 350,
+      "h": 76,
+      "name": "Ôn từ trong hội thoại",
+      "to": "mobCard",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 13,
+          "y": 17,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu layers",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / layers",
+              "ic": "layers",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 14,
+          "w": 255,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Ôn từ trong hội thoại",
+          "size": 15,
+          "weight": 700,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 40,
+          "w": 258,
+          "h": 18,
+          "col": "#607482",
+          "text": "12 từ",
+          "size": 12,
+          "weight": 500,
+          "align": "left",
+          "line": 18
+        },
+        {
+          "type": "icon",
+          "x": 317,
+          "y": 29,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / chevron-right",
+          "ic": "chevron-right",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 20,
+      "y": 764,
+      "w": 350,
+      "h": 52,
+      "name": "Nút / Tiếp tục lộ trình",
+      "to": "mobListen",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 99.5,
+          "y": 17,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / play",
+          "ic": "play",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 125.5,
+          "y": 15,
+          "w": 125,
+          "h": 22,
+          "col": "#FFFFFF",
+          "text": "Tiếp tục lộ trình",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    }
+  ]
+}

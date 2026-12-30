@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: luma-api
+  profiles:
+    default: local
+    group:
+      production: postgres
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  session:
+    timeout: 8h
+    jdbc:
+      initialize-schema: never
+  flyway:
+    enabled: true
+server:
+  port: 8080
+  servlet:
+    session:
+      cookie:
+        name: LUMA_SESSION
+        http-only: true
+        same-site: lax
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+logging:
+  level:
+    org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer: ERROR

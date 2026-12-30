@@ -1,0 +1,111 @@
+{
+  "id": "pause",
+  "title": "Tạm dừng thi",
+  "width": 552,
+  "height": 339,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 452,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Bài thi đã tạm dừng",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 498,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "examAudio",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 488,
+      "h": 21,
+      "col": "#607482",
+      "text": "Các câu đã làm được lưu trên thiết bị của bạn.",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "text",
+      "x": 30,
+      "y": 136,
+      "w": 492,
+      "h": 53,
+      "col": "#1d4060",
+      "text": "01:36:24",
+      "size": 36,
+      "weight": 700,
+      "align": "center",
+      "line": 53
+    },
+    {
+      "type": "button",
+      "x": 30,
+      "y": 254,
+      "w": 232,
+      "h": 44,
+      "name": "Nút / Lưu và thoát",
+      "to": "history",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 69,
+          "y": 11.5,
+          "w": 94,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Lưu và thoát",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 280,
+      "y": 254,
+      "w": 240,
+      "h": 44,
+      "name": "Nút / Tiếp tục",
+      "to": "examAudio",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 88.5,
+          "y": 11.5,
+          "w": 63,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Tiếp tục",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

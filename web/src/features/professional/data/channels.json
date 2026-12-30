@@ -1,0 +1,754 @@
+{
+  "id": "channels",
+  "title": "Kênh YouTube",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Kênh YouTube",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Chọn một kênh để tìm các video đã chia sẵn theo câu.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Tạo bài học",
+      "to": "import",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 43,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 69,
+          "y": 12.5,
+          "w": 88,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Tạo bài học",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 103,
+      "w": 109,
+      "h": 40,
+      "name": "Nút / Tất cả kênh",
+      "to": "channels",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 81,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Tất cả kênh",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 118,
+      "y": 103,
+      "w": 109,
+      "h": 40,
+      "name": "Nút / Đã theo dõi",
+      "to": "channel",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 81,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Đã theo dõi",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 236,
+      "y": 103,
+      "w": 90,
+      "h": 40,
+      "name": "Nút / Phổ biến",
+      "to": "channel",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 62,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Phổ biến",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "input",
+      "x": 782,
+      "y": 100,
+      "w": 342,
+      "h": 46,
+      "name": "Ô nhập / Tìm kiếm trong danh sách",
+      "to": "channel",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 13.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / search",
+          "ic": "search",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 12,
+          "w": 282,
+          "h": 21,
+          "col": "#607482",
+          "text": "Tìm kiếm trong danh sách",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 178,
+      "w": 360,
+      "h": 210,
+      "name": "Everyday English",
+      "to": "channel",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "image",
+          "x": 22,
+          "y": 22,
+          "w": 58,
+          "h": 58,
+          "name": "Ảnh / london",
+          "r": 14,
+          "pic": "london"
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 128 bài",
+          "bg": "#e8f5f7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#1d4060",
+              "text": "128 bài",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Everyday English",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Hội thoại ngắn tại Anh",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        },
+        {
+          "type": "progress",
+          "x": 22,
+          "y": 178,
+          "w": 236,
+          "h": 7,
+          "name": "Tiến độ 56%",
+          "bg": "#e3eaec",
+          "r": 7,
+          "children": [
+            {
+              "type": "block",
+              "x": 0,
+              "y": 0,
+              "w": 132,
+              "h": 7,
+              "name": "Đã hoàn thành",
+              "bg": "#1d4060",
+              "r": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 382,
+      "y": 178,
+      "w": 360,
+      "h": 210,
+      "name": "Story Corner",
+      "to": "channel",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "image",
+          "x": 22,
+          "y": 22,
+          "w": 58,
+          "h": 58,
+          "name": "Ảnh / books",
+          "r": 14,
+          "pic": "books"
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 64 bài",
+          "bg": "#e6f0f2",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#267886",
+              "text": "64 bài",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Story Corner",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Truyện theo trình độ",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        },
+        {
+          "type": "progress",
+          "x": 22,
+          "y": 178,
+          "w": 236,
+          "h": 7,
+          "name": "Tiến độ 24%",
+          "bg": "#e3eaec",
+          "r": 7,
+          "children": [
+            {
+              "type": "block",
+              "x": 0,
+              "y": 0,
+              "w": 57,
+              "h": 7,
+              "name": "Đã hoàn thành",
+              "bg": "#1d4060",
+              "r": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 764,
+      "y": 178,
+      "w": 360,
+      "h": 210,
+      "name": "Mindful Talks",
+      "to": "channel",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "image",
+          "x": 22,
+          "y": 22,
+          "w": 58,
+          "h": 58,
+          "name": "Ảnh / microphone",
+          "r": 14,
+          "pic": "microphone"
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 52 bài",
+          "bg": "#F8F1E6",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#8F561D",
+              "text": "52 bài",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Mindful Talks",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Nhịp nói tự nhiên",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        },
+        {
+          "type": "progress",
+          "x": 22,
+          "y": 178,
+          "w": 236,
+          "h": 7,
+          "name": "Tiến độ 73%",
+          "bg": "#e3eaec",
+          "r": 7,
+          "children": [
+            {
+              "type": "block",
+              "x": 0,
+              "y": 0,
+              "w": 172,
+              "h": 7,
+              "name": "Đã hoàn thành",
+              "bg": "#1d4060",
+              "r": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 408,
+      "w": 360,
+      "h": 210,
+      "name": "The English Club",
+      "to": "channel",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "image",
+          "x": 22,
+          "y": 22,
+          "w": 58,
+          "h": 58,
+          "name": "Ảnh / study",
+          "r": 14,
+          "pic": "study"
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 45 bài",
+          "bg": "#EBF1F6",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#365A70",
+              "text": "45 bài",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "The English Club",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Giao tiếp tại trường",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 382,
+      "y": 408,
+      "w": 360,
+      "h": 210,
+      "name": "The Travel Log",
+      "to": "channel",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "image",
+          "x": 22,
+          "y": 22,
+          "w": 58,
+          "h": 58,
+          "name": "Ảnh / train",
+          "r": 14,
+          "pic": "train"
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 40 bài",
+          "bg": "#FCECE7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#AB463B",
+              "text": "40 bài",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "The Travel Log",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Những chuyến đi",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 764,
+      "y": 408,
+      "w": 360,
+      "h": 210,
+      "name": "Learn at Work",
+      "to": "channel",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        { "type": "image", "x": 22, "y": 22, "w": 58, "h": 58, "name": "Ảnh / room", "r": 14, "pic": "room" },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 36 bài",
+          "bg": "#e8f5f7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#1d4060",
+              "text": "36 bài",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Learn at Work",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Công sở và phỏng vấn",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        }
+      ]
+    }
+  ]
+}

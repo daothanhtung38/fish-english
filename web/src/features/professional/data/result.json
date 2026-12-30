@@ -1,0 +1,880 @@
+{
+  "id": "result",
+  "title": "Kết quả bài học",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Bạn đã hoàn thành bài học!",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Coffee with a friend    •    A2    •    24 câu",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Bài tiếp theo",
+      "to": "topic",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 39,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-right",
+          "ic": "arrow-right",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 65,
+          "y": 12.5,
+          "w": 96,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Bài tiếp theo",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 108,
+      "w": 267.5,
+      "h": 108,
+      "name": "Độ chính xác",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 31,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu target",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / target",
+              "ic": "target",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 19,
+          "w": 171.5,
+          "h": 19,
+          "col": "#607482",
+          "text": "Độ chính xác",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 44,
+          "w": 171.5,
+          "h": 34,
+          "col": "#1d4060",
+          "text": "87,5%",
+          "size": 23,
+          "weight": 700,
+          "align": "left",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 285.5,
+      "y": 108,
+      "w": 267.5,
+      "h": 108,
+      "name": "Câu chính xác",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 31,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu circle-check",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / circle-check",
+              "ic": "circle-check",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 19,
+          "w": 171.5,
+          "h": 19,
+          "col": "#607482",
+          "text": "Câu chính xác",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 44,
+          "w": 171.5,
+          "h": 34,
+          "col": "#1d4060",
+          "text": "21 / 24",
+          "size": 23,
+          "weight": 700,
+          "align": "left",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 571,
+      "y": 108,
+      "w": 267.5,
+      "h": 108,
+      "name": "Thời gian",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 31,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu timer",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / timer",
+              "ic": "timer",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 19,
+          "w": 171.5,
+          "h": 19,
+          "col": "#607482",
+          "text": "Thời gian",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 44,
+          "w": 171.5,
+          "h": 34,
+          "col": "#1d4060",
+          "text": "08:36",
+          "size": 23,
+          "weight": 700,
+          "align": "left",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 856.5,
+      "y": 108,
+      "w": 267.5,
+      "h": 108,
+      "name": "Thưởng hôm nay",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 31,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu zap",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / zap",
+              "ic": "zap",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 19,
+          "w": 171.5,
+          "h": 19,
+          "col": "#607482",
+          "text": "Thưởng hôm nay",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 44,
+          "w": 171.5,
+          "h": 34,
+          "col": "#1d4060",
+          "text": "+80 XP",
+          "size": 23,
+          "weight": 700,
+          "align": "left",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 244,
+      "w": 712,
+      "h": 393,
+      "name": "3 câu cần ôn lại",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 534,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "3 câu cần ôn lại",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 524,
+          "y": 27,
+          "w": 164,
+          "h": 21,
+          "to": "review",
+          "col": "#1d4060",
+          "text": "Ôn cả 3 câu",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 688,
+          "h": 103,
+          "name": "Mục / Could we get a table by the window?",
+          "to": "check",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 30.5,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "01",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 29,
+              "w": 502,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Could we get a table by the window?",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 55,
+              "w": 502,
+              "h": 19,
+              "col": "#607482",
+              "text": "Câu 08   •   Thiếu giới từ “by”",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 578,
+              "y": 41.5,
+              "w": 70,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Nghe lại",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 658,
+              "y": 42.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 102,
+              "w": 664,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 168,
+          "w": 688,
+          "h": 103,
+          "name": "Mục / I’ll have the same.",
+          "to": "check",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 30.5,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "02",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 29,
+              "w": 502,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "I’ll have the same.",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 55,
+              "w": 502,
+              "h": 19,
+              "col": "#607482",
+              "text": "Câu 12   •   Dạng rút gọn của “I will”",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 578,
+              "y": 41.5,
+              "w": 70,
+              "h": 19,
+              "col": "#267886",
+              "text": "Nghe lại",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 658,
+              "y": 42.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 102,
+              "w": 664,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 271,
+          "w": 688,
+          "h": 103,
+          "name": "Mục / Would you like anything else?",
+          "to": "check",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 30.5,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "03",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 29,
+              "w": 502,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Would you like anything else?",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 55,
+              "w": 502,
+              "h": 19,
+              "col": "#607482",
+              "text": "Câu 19   •   Nhầm “else” với “also”",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 578,
+              "y": 41.5,
+              "w": 70,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Nghe lại",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 658,
+              "y": 42.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 102,
+              "w": 664,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 732,
+      "y": 244,
+      "w": 392,
+      "h": 242,
+      "name": "Giữ nhịp 14 ngày",
+      "bg": "#17364f",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / flame",
+          "ic": "flame",
+          "col": "#d1dee1"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 346,
+          "h": 28,
+          "col": "#FFFFFF",
+          "text": "Giữ nhịp 14 ngày",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 344,
+          "h": 44,
+          "col": "#d6e7eb",
+          "text": "Bạn đã đạt mục tiêu 20 phút hôm nay.\nNhận thêm 50 kim cương khi điểm danh.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 180,
+          "w": 130,
+          "h": 40,
+          "name": "Nút / Nhận quà",
+          "to": "reward",
+          "bg": "#ebf4f6",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 19.5,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#17364f"
+            },
+            {
+              "type": "text",
+              "x": 43.5,
+              "y": 10.5,
+              "w": 67,
+              "h": 19,
+              "col": "#17364f",
+              "text": "Nhận quà",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 732,
+      "y": 506,
+      "w": 392,
+      "h": 210,
+      "name": "Thử nhại lại đoạn vừa nghe",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / mic",
+          "ic": "mic",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 346,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Thử nhại lại đoạn vừa nghe",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 344,
+          "h": 22,
+          "col": "#607482",
+          "text": "Luyện nhấn âm và nối từ với câu mẫu.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 148,
+          "w": 130,
+          "h": 40,
+          "name": "Nút / Luyện nói",
+          "to": "speak",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 19.5,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 43.5,
+              "y": 10.5,
+              "w": 67,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Luyện nói",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 668,
+      "w": 210,
+      "h": 44,
+      "name": "Nút / Làm lại bài này",
+      "to": "listenActive",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 36,
+          "y": 13,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / rotate-ccw",
+          "ic": "rotate-ccw",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 62,
+          "y": 11.5,
+          "w": 112,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Làm lại bài này",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 224,
+      "y": 668,
+      "w": 220,
+      "h": 44,
+      "name": "Nút / Ôn 3 câu sai",
+      "to": "review",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 51,
+          "y": 13,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / repeat",
+          "ic": "repeat",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 77,
+          "y": 11.5,
+          "w": 92,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Ôn 3 câu sai",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,902 @@
+{
+  "id": "category",
+  "title": "Phương pháp luyện nghe",
+  "width": 1440,
+  "height": 1260,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 78,
+      "y": 148,
+      "w": 473,
+      "h": 56,
+      "col": "#1d4060",
+      "text": "Phương pháp luyện nghe",
+      "size": 38,
+      "weight": 700,
+      "align": "left",
+      "line": 56
+    },
+    {
+      "type": "button",
+      "x": 78,
+      "y": 244,
+      "w": 74,
+      "h": 40,
+      "name": "Nút / Tất cả",
+      "to": "blog",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 46,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Tất cả",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 161,
+      "y": 244,
+      "w": 107,
+      "h": 40,
+      "name": "Nút / Luyện nghe",
+      "to": "category",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 79,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Luyện nghe",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 277,
+      "y": 244,
+      "w": 95,
+      "h": 40,
+      "name": "Nút / Luyện nói",
+      "to": "category",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 67,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Luyện nói",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 381,
+      "y": 244,
+      "w": 84,
+      "h": 40,
+      "name": "Nút / Từ vựng",
+      "to": "category",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 56,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Từ vựng",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 474,
+      "y": 244,
+      "w": 96,
+      "h": 40,
+      "name": "Nút / Ngữ pháp",
+      "to": "category",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 68,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Ngữ pháp",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 579,
+      "y": 244,
+      "w": 93,
+      "h": 40,
+      "name": "Nút / Luyện thi",
+      "to": "category",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 65,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Luyện thi",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 79,
+      "y": 343,
+      "w": 407,
+      "h": 289,
+      "name": "Nghe mỗi ngày từ đâu?",
+      "to": "article",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 407,
+          "h": 201,
+          "name": "Ảnh / tea",
+          "r": 12,
+          "pic": "tea",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 86,
+              "h": 25,
+              "name": "Cấp độ BÀI VIẾT",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 86,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "BÀI VIẾT",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 311,
+              "y": 164,
+              "w": 84,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / clock-3",
+                  "ic": "clock-3",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 55,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "4 phút",
+                  "size": 11,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 216,
+          "w": 367,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Nghe mỗi ngày từ đâu?",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 250,
+          "w": 359,
+          "h": 21,
+          "col": "#607482",
+          "text": "Ban biên tập Fish English",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 383,
+          "y": 218,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 514,
+      "y": 343,
+      "w": 407,
+      "h": 289,
+      "name": "Luyện nói khi sống một mình",
+      "to": "article",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 407,
+          "h": 201,
+          "name": "Ảnh / london",
+          "r": 12,
+          "pic": "london",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 86,
+              "h": 25,
+              "name": "Cấp độ BÀI VIẾT",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 86,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "BÀI VIẾT",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 311,
+              "y": 164,
+              "w": 84,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / clock-3",
+                  "ic": "clock-3",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 55,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "5 phút",
+                  "size": 11,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 216,
+          "w": 367,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Luyện nói khi sống một mình",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 250,
+          "w": 359,
+          "h": 21,
+          "col": "#607482",
+          "text": "Ban biên tập Fish English",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 383,
+          "y": 218,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 949,
+      "y": 343,
+      "w": 407,
+      "h": 289,
+      "name": "Ghi nhớ từ theo ngữ cảnh",
+      "to": "article",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 407,
+          "h": 201,
+          "name": "Ảnh / study",
+          "r": 12,
+          "pic": "study",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 86,
+              "h": 25,
+              "name": "Cấp độ BÀI VIẾT",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 86,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "BÀI VIẾT",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 311,
+              "y": 164,
+              "w": 84,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / clock-3",
+                  "ic": "clock-3",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 55,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "6 phút",
+                  "size": 11,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 216,
+          "w": 367,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Ghi nhớ từ theo ngữ cảnh",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 250,
+          "w": 359,
+          "h": 21,
+          "col": "#607482",
+          "text": "Ban biên tập Fish English",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 383,
+          "y": 218,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 79,
+      "y": 659,
+      "w": 407,
+      "h": 289,
+      "name": "Cách học ngữ pháp qua truyện",
+      "to": "article",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 407,
+          "h": 201,
+          "name": "Ảnh / train",
+          "r": 12,
+          "pic": "train",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 86,
+              "h": 25,
+              "name": "Cấp độ BÀI VIẾT",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 86,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "BÀI VIẾT",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 311,
+              "y": 164,
+              "w": 84,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / clock-3",
+                  "ic": "clock-3",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 55,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "7 phút",
+                  "size": 11,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 216,
+          "w": 367,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Cách học ngữ pháp qua truyện",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 250,
+          "w": 359,
+          "h": 21,
+          "col": "#607482",
+          "text": "Ban biên tập Fish English",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 383,
+          "y": 218,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 514,
+      "y": 659,
+      "w": 407,
+      "h": 289,
+      "name": "Quản lý giờ thi Reading",
+      "to": "article",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 407,
+          "h": 201,
+          "name": "Ảnh / ny",
+          "r": 12,
+          "pic": "ny",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 86,
+              "h": 25,
+              "name": "Cấp độ BÀI VIẾT",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 86,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "BÀI VIẾT",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 311,
+              "y": 164,
+              "w": 84,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / clock-3",
+                  "ic": "clock-3",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 55,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "8 phút",
+                  "size": 11,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 216,
+          "w": 367,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Quản lý giờ thi Reading",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 250,
+          "w": 359,
+          "h": 21,
+          "col": "#607482",
+          "text": "Ban biên tập Fish English",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 383,
+          "y": 218,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 949,
+      "y": 659,
+      "w": 407,
+      "h": 289,
+      "name": "Một tuần học với podcast",
+      "to": "article",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 407,
+          "h": 201,
+          "name": "Ảnh / microphone",
+          "r": 12,
+          "pic": "microphone",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 86,
+              "h": 25,
+              "name": "Cấp độ BÀI VIẾT",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 86,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "BÀI VIẾT",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 311,
+              "y": 164,
+              "w": 84,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / clock-3",
+                  "ic": "clock-3",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 55,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "9 phút",
+                  "size": 11,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 216,
+          "w": 367,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Một tuần học với podcast",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 250,
+          "w": 359,
+          "h": 21,
+          "col": "#607482",
+          "text": "Ban biên tập Fish English",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 383,
+          "y": 218,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    }
+  ]
+}

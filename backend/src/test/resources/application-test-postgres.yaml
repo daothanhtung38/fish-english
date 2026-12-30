@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: ${POSTGRES_TEST_URL}
+    username: ${POSTGRES_TEST_USER:luma}
+    password: ${POSTGRES_TEST_PASSWORD:luma_test}
+logging:
+  level:
+    root: WARN

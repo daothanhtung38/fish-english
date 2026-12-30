@@ -1,0 +1,224 @@
+{
+  "id": "mode",
+  "title": "Chọn cách luyện",
+  "width": 584,
+  "height": 452,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 484,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Coffee with a friend",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 530,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "explore",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 520,
+      "h": 21,
+      "col": "#607482",
+      "text": "Giao tiếp   •   A2   •   03:42   •   24 câu",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "block",
+      "x": 30,
+      "y": 124,
+      "w": 524,
+      "h": 93,
+      "name": "Nghe chép chính tả",
+      "to": "listenActive",
+      "bg": "#e8f5f7",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 22,
+          "w": 48,
+          "h": 48,
+          "name": "Ký hiệu headphones",
+          "bg": "#e8f5f7",
+          "r": 12,
+          "children": [
+            {
+              "type": "icon",
+              "x": 12.48,
+              "y": 12.48,
+              "w": 23.04,
+              "h": 23.04,
+              "name": "Icon / headphones",
+              "ic": "headphones",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 86,
+          "y": 19,
+          "w": 169,
+          "h": 25,
+          "col": "#1d4060",
+          "text": "Nghe chép chính tả",
+          "size": 17,
+          "weight": 700,
+          "align": "left",
+          "line": 25
+        },
+        {
+          "type": "text",
+          "x": 86,
+          "y": 49,
+          "w": 219,
+          "h": 21,
+          "col": "#607482",
+          "text": "Nghe, điền từ và sửa từng câu.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 475,
+          "y": 34,
+          "w": 23,
+          "h": 23,
+          "name": "Icon / arrow-right",
+          "ic": "arrow-right",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 30,
+      "y": 229,
+      "w": 524,
+      "h": 93,
+      "name": "Nhại giọng nói",
+      "to": "speak",
+      "bg": "#f6f9fb",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 22,
+          "w": 48,
+          "h": 48,
+          "name": "Ký hiệu mic",
+          "bg": "#e8f5f7",
+          "r": 12,
+          "children": [
+            {
+              "type": "icon",
+              "x": 12.48,
+              "y": 12.48,
+              "w": 23.04,
+              "h": 23.04,
+              "name": "Icon / mic",
+              "ic": "mic",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 86,
+          "y": 19,
+          "w": 127,
+          "h": 25,
+          "col": "#1d4060",
+          "text": "Nhại giọng nói",
+          "size": 17,
+          "weight": 700,
+          "align": "left",
+          "line": 25
+        },
+        {
+          "type": "text",
+          "x": 86,
+          "y": 49,
+          "w": 221,
+          "h": 21,
+          "col": "#607482",
+          "text": "Ghi âm và nhận góp ý phát âm.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 475,
+          "y": 34,
+          "w": 23,
+          "h": 23,
+          "name": "Icon / arrow-right",
+          "ic": "arrow-right",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "input",
+      "x": 30,
+      "y": 347,
+      "w": 524,
+      "h": 52,
+      "name": "Ô nhập / Ngôn ngữ bản dịch             ",
+      "to": "settings",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 16.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / languages",
+          "ic": "languages",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 15,
+          "w": 464,
+          "h": 21,
+          "col": "#607482",
+          "text": "Ngôn ngữ bản dịch                         Tiếng Việt",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

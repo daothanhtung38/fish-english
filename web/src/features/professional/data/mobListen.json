@@ -1,0 +1,418 @@
+{
+  "id": "mobListen",
+  "title": "Mobile  ·  Nghe chép",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    {
+      "type": "badge",
+      "x": 20,
+      "y": 84,
+      "w": 39,
+      "h": 26,
+      "name": "Nhãn / A2",
+      "bg": "#e8f5f7",
+      "r": 6,
+      "children": [
+        {
+          "type": "text",
+          "x": 4,
+          "y": 4,
+          "w": 31,
+          "h": 18,
+          "col": "#1d4060",
+          "text": "A2",
+          "size": 12,
+          "weight": 600,
+          "align": "center",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 76,
+      "y": 84,
+      "w": 176,
+      "h": 25,
+      "col": "#1d4060",
+      "text": "Coffee with a friend",
+      "size": 17,
+      "weight": 700,
+      "align": "left",
+      "line": 25
+    },
+    {
+      "type": "text",
+      "x": 287,
+      "y": 87,
+      "w": 83,
+      "h": 19,
+      "col": "#607482",
+      "text": "08 / 24",
+      "size": 13,
+      "weight": 600,
+      "align": "right",
+      "line": 19
+    },
+    {
+      "type": "progress",
+      "x": 20,
+      "y": 128,
+      "w": 350,
+      "h": 7,
+      "name": "Tiến độ 34%",
+      "bg": "#e3eaec",
+      "r": 7,
+      "children": [
+        {
+          "type": "block",
+          "x": 0,
+          "y": 0,
+          "w": 119,
+          "h": 7,
+          "name": "Đã hoàn thành",
+          "bg": "#1d4060",
+          "r": 7
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "x": 20,
+      "y": 157,
+      "w": 350,
+      "h": 201,
+      "name": "Ảnh / tea",
+      "to": "mobCheck",
+      "r": 12,
+      "pic": "tea",
+      "children": [
+        {
+          "type": "block",
+          "x": 144,
+          "y": 69.5,
+          "w": 62,
+          "h": 62,
+          "name": "Phát",
+          "to": "mobCheck",
+          "bg": "#FFFFFF",
+          "r": 32,
+          "children": [
+            {
+              "type": "icon",
+              "x": 19,
+              "y": 17,
+              "w": 28,
+              "h": 28,
+              "name": "Icon / play",
+              "ic": "play",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 13,
+          "y": 147,
+          "w": 324,
+          "h": 42,
+          "name": "Điều khiển phát",
+          "to": "mobCheck",
+          "bg": "#17364f",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14,
+              "y": 12,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / play",
+              "ic": "play",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 42,
+              "y": 12,
+              "w": 38,
+              "h": 18,
+              "col": "#FFFFFF",
+              "text": "01:08",
+              "size": 12,
+              "weight": 500,
+              "align": "left",
+              "line": 18
+            },
+            {
+              "type": "progress",
+              "x": 93,
+              "y": 18,
+              "w": 85,
+              "h": 5,
+              "name": "Tiến độ 31%",
+              "bg": "#5c7d82",
+              "r": 5,
+              "children": [
+                {
+                  "type": "block",
+                  "x": 0,
+                  "y": 0,
+                  "w": 26,
+                  "h": 5,
+                  "name": "Đã hoàn thành",
+                  "bg": "#a3d2d9",
+                  "r": 5
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 194,
+              "y": 12,
+              "w": 41,
+              "h": 18,
+              "col": "#FFFFFF",
+              "text": "03:42",
+              "size": 12,
+              "weight": 500,
+              "align": "left",
+              "line": 18
+            },
+            {
+              "type": "icon",
+              "x": 251,
+              "y": 11,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / volume-2",
+              "ic": "volume-2",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "icon",
+              "x": 288,
+              "y": 12,
+              "w": 17,
+              "h": 17,
+              "name": "Icon / maximize",
+              "ic": "maximize",
+              "col": "#FFFFFF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "icon",
+      "x": 26,
+      "y": 386,
+      "w": 21,
+      "h": 21,
+      "name": "Icon / skip-back",
+      "to": "mobListen",
+      "ic": "skip-back",
+      "col": "#1d4060"
+    },
+    {
+      "type": "icon",
+      "x": 80,
+      "y": 386,
+      "w": 21,
+      "h": 21,
+      "name": "Icon / rotate-ccw",
+      "to": "mobListen",
+      "ic": "rotate-ccw",
+      "col": "#1d4060"
+    },
+    {
+      "type": "icon",
+      "x": 134,
+      "y": 386,
+      "w": 21,
+      "h": 21,
+      "name": "Icon / skip-forward",
+      "to": "mobListen",
+      "ic": "skip-forward",
+      "col": "#1d4060"
+    },
+    {
+      "type": "button",
+      "x": 264,
+      "y": 377,
+      "w": 106,
+      "h": 38,
+      "name": "Nút / 0.75x",
+      "to": "mobListen",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 7,
+      "children": [
+        {
+          "type": "icon",
+          "x": 19.5,
+          "y": 11,
+          "w": 16,
+          "h": 16,
+          "name": "Icon / gauge",
+          "ic": "gauge",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 43.5,
+          "y": 9.5,
+          "w": 43,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "0.75x",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 450,
+      "w": 162,
+      "h": 24,
+      "col": "#1d4060",
+      "text": "Gõ lại câu vừa nghe",
+      "size": 16,
+      "weight": 700,
+      "align": "left",
+      "line": 24
+    },
+    {
+      "type": "text",
+      "x": 258,
+      "y": 451,
+      "w": 111,
+      "h": 21,
+      "to": "mobCheck",
+      "col": "#1d4060",
+      "text": "Gợi ý  1 / 3",
+      "size": 14,
+      "weight": 600,
+      "align": "right",
+      "line": 21
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 493,
+      "w": 350,
+      "h": 109,
+      "name": "Câu trả lời",
+      "to": "mobCheck",
+      "bg": "#FFFFFF",
+      "border": "#1d4060",
+      "r": 13,
+      "children": [
+        {
+          "type": "text",
+          "x": 15,
+          "y": 15,
+          "w": 320,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "Could we get a table the window?",
+          "size": 16,
+          "weight": 500,
+          "align": "left",
+          "line": 24
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 635,
+      "w": 216,
+      "h": 21,
+      "col": "#607482",
+      "text": "Bấm nghe lại nếu bạn chưa rõ.",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "button",
+      "x": 20,
+      "y": 687,
+      "w": 170,
+      "h": 44,
+      "name": "Nút / Nghe lại",
+      "to": "mobListen",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 41,
+          "y": 13,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / rotate-ccw",
+          "ic": "rotate-ccw",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 11.5,
+          "w": 62,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Nghe lại",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 20,
+      "y": 764,
+      "w": 350,
+      "h": 52,
+      "name": "Nút / Kiểm tra",
+      "to": "mobCheck",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 127.5,
+          "y": 17,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 153.5,
+          "y": 15,
+          "w": 69,
+          "h": 22,
+          "col": "#FFFFFF",
+          "text": "Kiểm tra",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    }
+  ]
+}

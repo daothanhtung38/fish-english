@@ -1,0 +1,215 @@
+{
+  "id": "mobExamResult",
+  "title": "Mobile  ·  Giải thích đáp án",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    {
+      "type": "badge",
+      "x": 20,
+      "y": 100,
+      "w": 92,
+      "h": 26,
+      "name": "Nhãn / CHÍNH XÁC",
+      "bg": "#e6f0f2",
+      "r": 6,
+      "children": [
+        {
+          "type": "text",
+          "x": 4,
+          "y": 4,
+          "w": 84,
+          "h": 18,
+          "col": "#267886",
+          "text": "CHÍNH XÁC",
+          "size": 12,
+          "weight": 600,
+          "align": "center",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 161,
+      "w": 298,
+      "h": 64,
+      "col": "#1d4060",
+      "text": "The café will be closed for\nrenovations until Friday.",
+      "size": 22,
+      "weight": 700,
+      "align": "left",
+      "line": 32
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 265,
+      "w": 268,
+      "h": 44,
+      "col": "#607482",
+      "text": "Quán sẽ đóng cửa để sửa chữa cho\nđến thứ Sáu.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 356,
+      "w": 350,
+      "h": 206,
+      "name": "Giải thích",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 22,
+          "w": 44,
+          "h": 44,
+          "name": "Ký hiệu check",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.440000000000001,
+              "y": 11.440000000000001,
+              "w": 21.119999999999997,
+              "h": 21.119999999999997,
+              "name": "Icon / check",
+              "ic": "check",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 78,
+          "y": 29,
+          "w": 92,
+          "h": 28,
+          "col": "#267886",
+          "text": "A    /    for",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 20,
+          "y": 92,
+          "w": 312,
+          "h": 78,
+          "col": "#1d4060",
+          "text": "“For” đứng trước một danh từ để nêu\nlý do. Cụm “closed for renovations”\ncó nghĩa là đóng cửa để sửa chữa.",
+          "size": 15,
+          "weight": 400,
+          "align": "left",
+          "line": 26
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 596,
+      "w": 350,
+      "h": 64,
+      "name": "Ôn từ trong câu",
+      "to": "mobCard",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 13,
+          "y": 11,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu layers",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / layers",
+              "ic": "layers",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 21,
+          "w": 255,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Ôn từ trong câu",
+          "size": 15,
+          "weight": 700,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "icon",
+          "x": 317,
+          "y": 23,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / chevron-right",
+          "ic": "chevron-right",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 20,
+      "y": 764,
+      "w": 350,
+      "h": 52,
+      "name": "Nút / Về trang chủ",
+      "to": "mobHome",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 111.5,
+          "y": 17,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / house",
+          "ic": "house",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 137.5,
+          "y": 15,
+          "w": 101,
+          "h": 22,
+          "col": "#FFFFFF",
+          "text": "Về trang chủ",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    }
+  ]
+}

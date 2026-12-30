@@ -1,0 +1,692 @@
+{
+  "id": "g1",
+  "title": "Gõ từ • Lượt chơi",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Gõ từ",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Gõ đúng trước khi từ chạm đáy",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Đổi trò chơi",
+      "to": "games",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 43,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / gamepad-2",
+          "ic": "gamepad-2",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 69,
+          "y": 12.5,
+          "w": 88,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Đổi trò chơi",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 110,
+      "w": 780,
+      "h": 733,
+      "name": "Sân chơi",
+      "bg": "#17364f",
+      "r": 14,
+      "children": [
+        {
+          "type": "badge",
+          "x": 27,
+          "y": 24,
+          "w": 115,
+          "h": 26,
+          "name": "Nhãn / VÒNG 03   /   10",
+          "bg": "#395c62",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 107,
+              "h": 18,
+              "col": "#FFFFFF",
+              "text": "VÒNG 03   /   10",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 530,
+          "y": 24,
+          "w": 217,
+          "h": 24,
+          "col": "#E4BD7F",
+          "text": "01:24    •    860 điểm",
+          "size": 16,
+          "weight": 700,
+          "align": "right",
+          "line": 24
+        },
+        {
+          "type": "progress",
+          "x": 26,
+          "y": 81,
+          "w": 728,
+          "h": 6,
+          "name": "Tiến độ 55%",
+          "bg": "#4f7176",
+          "r": 6,
+          "children": [
+            {
+              "type": "block",
+              "x": 0,
+              "y": 0,
+              "w": 400,
+              "h": 6,
+              "name": "Đã hoàn thành",
+              "bg": "#E4BD7F",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 75,
+          "y": 166,
+          "w": 153,
+          "h": 58,
+          "name": "Mục tiêu window",
+          "to": "won",
+          "bg": "#f6f9fa",
+          "r": 14,
+          "children": [
+            {
+              "type": "text",
+              "x": 5,
+              "y": 15,
+              "w": 143,
+              "h": 27,
+              "col": "#1d4060",
+              "text": "window",
+              "size": 18,
+              "weight": 600,
+              "align": "center",
+              "line": 27
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 326,
+          "y": 120,
+          "w": 153,
+          "h": 58,
+          "name": "Mục tiêu menu",
+          "to": "won",
+          "bg": "#f6f9fa",
+          "r": 14,
+          "children": [
+            {
+              "type": "text",
+              "x": 5,
+              "y": 15,
+              "w": 143,
+              "h": 27,
+              "col": "#1d4060",
+              "text": "menu",
+              "size": 18,
+              "weight": 600,
+              "align": "center",
+              "line": 27
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 560,
+          "y": 213,
+          "w": 153,
+          "h": 58,
+          "name": "Mục tiêu order",
+          "to": "won",
+          "bg": "#f6f9fa",
+          "r": 14,
+          "children": [
+            {
+              "type": "text",
+              "x": 5,
+              "y": 15,
+              "w": 143,
+              "h": 27,
+              "col": "#1d4060",
+              "text": "order",
+              "size": 18,
+              "weight": 600,
+              "align": "center",
+              "line": 27
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 177,
+          "y": 308,
+          "w": 153,
+          "h": 58,
+          "name": "Mục tiêu table",
+          "to": "won",
+          "bg": "#f6f9fa",
+          "r": 14,
+          "children": [
+            {
+              "type": "text",
+              "x": 5,
+              "y": 15,
+              "w": 143,
+              "h": 27,
+              "col": "#1d4060",
+              "text": "table",
+              "size": 18,
+              "weight": 600,
+              "align": "center",
+              "line": 27
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 445,
+          "y": 356,
+          "w": 153,
+          "h": 58,
+          "name": "Mục tiêu receipt",
+          "to": "won",
+          "bg": "#f6f9fa",
+          "r": 14,
+          "children": [
+            {
+              "type": "text",
+              "x": 5,
+              "y": 15,
+              "w": 143,
+              "h": 27,
+              "col": "#1d4060",
+              "text": "receipt",
+              "size": 18,
+              "weight": 600,
+              "align": "center",
+              "line": 27
+            }
+          ]
+        },
+        {
+          "type": "input",
+          "x": 100,
+          "y": 507,
+          "w": 580,
+          "h": 59,
+          "name": "Ô nhập / tabl…",
+          "to": "won",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 16,
+              "y": 20,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / keyboard",
+              "ic": "keyboard",
+              "col": "#607482"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 18.5,
+              "w": 520,
+              "h": 21,
+              "col": "#607482",
+              "text": "tabl…",
+              "size": 14,
+              "weight": 500,
+              "align": "left",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 222,
+          "y": 637,
+          "w": 336,
+          "h": 52,
+          "name": "Nút / Tiếp tục",
+          "to": "won",
+          "bg": "#ebf4f6",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 121,
+              "y": 17,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#17364f"
+            },
+            {
+              "type": "text",
+              "x": 147,
+              "y": 15,
+              "w": 68,
+              "h": 22,
+              "col": "#17364f",
+              "text": "Tiếp tục",
+              "size": 15,
+              "weight": 600,
+              "align": "center",
+              "line": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 801,
+      "y": 110,
+      "w": 323,
+      "h": 318,
+      "name": "Lượt chơi",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 275,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Lượt chơi",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 299,
+          "h": 78,
+          "name": "Mục / Giao tiếp",
+          "to": "deck",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu layers",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / layers",
+                  "ic": "layers",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 181,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Giao tiếp",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 181,
+              "h": 19,
+              "col": "#607482",
+              "text": "Bộ thẻ hiện tại",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 269,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 275,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 143,
+          "w": 299,
+          "h": 78,
+          "name": "Mục / 3 mạng",
+          "to": "games",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu heart",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / heart",
+                  "ic": "heart",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 181,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "3 mạng",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 181,
+              "h": 19,
+              "col": "#607482",
+              "text": "Chưa mất mạng",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 269,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 275,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 221,
+          "w": 299,
+          "h": 78,
+          "name": "Mục / 1.240 điểm",
+          "to": "rank",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu trophy",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / trophy",
+                  "ic": "trophy",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 181,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "1.240 điểm",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 181,
+              "h": 19,
+              "col": "#607482",
+              "text": "Thành tích tốt nhất",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 269,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 275,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 801,
+      "y": 470,
+      "w": 323,
+      "h": 225,
+      "name": "Quy tắc",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / gamepad-2",
+          "ic": "gamepad-2",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 277,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Quy tắc",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 275,
+          "h": 44,
+          "col": "#607482",
+          "text": "Hoàn thành thử thách trong\nthời gian quy định.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 163,
+          "w": 122,
+          "h": 40,
+          "name": "Nút / Kết thúc",
+          "to": "won",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 19,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 43,
+              "y": 10.5,
+              "w": 60,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Kết thúc",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

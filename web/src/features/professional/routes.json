@@ -1,0 +1,405 @@
+{
+  "home": { "path": "/dashboard", "title": "Trang chủ", "kind": "live", "active": "home" },
+  "path": { "path": "/learning-path", "title": "Lộ trình cá nhân", "kind": "study", "active": "path" },
+  "explore": { "path": "/topics", "title": "Khám phá bài học", "kind": "live", "active": "explore" },
+  "listen": { "path": "/dictation", "title": "Nghe chép chính tả", "kind": "live", "active": "listen" },
+  "shadow": { "path": "/shadowing", "title": "Shadowing", "kind": "live", "active": "shadow" },
+  "topic": { "path": "/topics/daily", "title": "Giao tiếp hằng ngày", "kind": "study", "active": "explore" },
+  "ugc": { "path": "/community-lessons", "title": "Bài học cộng đồng", "kind": "study", "active": "explore" },
+  "mode": {
+    "path": "/topics?dialog=mode",
+    "title": "Chọn cách luyện",
+    "kind": "dialog",
+    "active": "explore"
+  },
+  "filter": {
+    "path": "/topics?dialog=filter",
+    "title": "Bộ lọc bài học",
+    "kind": "dialog",
+    "active": "explore"
+  },
+  "import": {
+    "path": "/topics?dialog=import",
+    "title": "Tạo bài học",
+    "kind": "dialog",
+    "active": "explore"
+  },
+  "processing": {
+    "path": "/topics?dialog=processing",
+    "title": "Đang tạo phụ đề",
+    "kind": "dialog",
+    "active": "explore"
+  },
+  "listenActive": {
+    "path": "/lessons/dictation/coffee",
+    "title": "Phòng nghe chép",
+    "kind": "study",
+    "active": "listen"
+  },
+  "check": {
+    "path": "/lessons/dictation/coffee/check",
+    "title": "Chữa câu nghe",
+    "kind": "study",
+    "active": "listen"
+  },
+  "speak": {
+    "path": "/lessons/shadowing/coffee",
+    "title": "Nhại giọng nói",
+    "kind": "study",
+    "active": "shadow"
+  },
+  "speech": {
+    "path": "/lessons/shadowing/coffee/feedback",
+    "title": "Kết quả phát âm",
+    "kind": "study",
+    "active": "shadow"
+  },
+  "result": {
+    "path": "/lessons/coffee/result",
+    "title": "Kết quả bài học",
+    "kind": "study",
+    "active": "listen"
+  },
+  "channels": {
+    "path": "/community-lessons/channels",
+    "title": "Kênh YouTube",
+    "kind": "study",
+    "active": "explore"
+  },
+  "channel": {
+    "path": "/community-lessons/channels/everyday",
+    "title": "Everyday English",
+    "kind": "study",
+    "active": "explore"
+  },
+  "tags": {
+    "path": "/community-lessons/tags",
+    "title": "Chủ đề cộng đồng",
+    "kind": "study",
+    "active": "explore"
+  },
+  "tagPage": {
+    "path": "/community-lessons/tags/school",
+    "title": "Học tập & trường lớp",
+    "kind": "study",
+    "active": "explore"
+  },
+  "mine": { "path": "/community-lessons/mine", "title": "Bài của tôi", "kind": "study", "active": "explore" },
+  "edit": { "path": "/my-lessons/coffee/edit", "title": "Sửa phụ đề", "kind": "study", "active": "explore" },
+  "vocab": { "path": "/vocabulary", "title": "Từ vựng", "kind": "study", "active": "vocab" },
+  "deck": {
+    "path": "/vocabulary/conversation",
+    "title": "Giao tiếp hằng ngày",
+    "kind": "study",
+    "active": "vocab"
+  },
+  "notebook": { "path": "/my-vocabulary", "title": "Sổ tay của tôi", "kind": "study", "active": "vocab" },
+  "decks": {
+    "path": "/vocabulary/community",
+    "title": "Bộ thẻ cộng đồng",
+    "kind": "study",
+    "active": "vocab"
+  },
+  "dict": { "path": "/dictionary", "title": "Từ điển Anh – Việt", "kind": "study", "active": "vocab" },
+  "newWord": {
+    "path": "/my-vocabulary?dialog=newWord",
+    "title": "Thêm từ mới",
+    "kind": "dialog",
+    "active": "vocab"
+  },
+  "review": { "path": "/review", "title": "Trung tâm ôn tập", "kind": "study" },
+  "flash": { "path": "/review/cards", "title": "Học flashcard", "kind": "study" },
+  "back": { "path": "/review/cards/back", "title": "Mặt sau thẻ", "kind": "study" },
+  "grammar": { "path": "/grammar", "title": "Giáo trình ngữ pháp", "kind": "study", "active": "grammar" },
+  "gram": {
+    "path": "/grammar/subject-pronouns",
+    "title": "Bài ngữ pháp",
+    "kind": "study",
+    "active": "grammar"
+  },
+  "quiz": {
+    "path": "/grammar/subject-pronouns/practice",
+    "title": "Bài tập ngữ pháp",
+    "kind": "study",
+    "active": "grammar"
+  },
+  "stories": { "path": "/stories", "title": "Truyện song ngữ", "kind": "study", "active": "stories" },
+  "pod": { "path": "/podcasts", "title": "Podcast", "kind": "study", "active": "stories" },
+  "story": {
+    "path": "/stories/the-hidden-path",
+    "title": "Đọc truyện",
+    "kind": "study",
+    "active": "stories"
+  },
+  "episode": { "path": "/podcasts/pause", "title": "Nghe podcast", "kind": "study", "active": "stories" },
+  "shorts": { "path": "/shorts", "title": "Nghe thụ động", "kind": "study", "active": "stories" },
+  "reading": { "path": "/reading", "title": "Luyện đọc hiểu", "kind": "study", "active": "stories" },
+  "write": { "path": "/writing", "title": "Luyện viết", "kind": "study", "active": "write" },
+  "paragraph": { "path": "/writing/paragraph", "title": "Dịch đoạn văn", "kind": "study", "active": "write" },
+  "email": { "path": "/writing/email", "title": "TOEIC Writing", "kind": "study", "active": "write" },
+  "essay": { "path": "/writing/ielts", "title": "IELTS Writing", "kind": "study", "active": "write" },
+  "translate": { "path": "/writing/translate", "title": "Dịch từng câu", "kind": "study", "active": "write" },
+  "paragraphDo": {
+    "path": "/writing/paragraph/practice",
+    "title": "Ghép đoạn văn",
+    "kind": "study",
+    "active": "write"
+  },
+  "emailDo": {
+    "path": "/writing/email/practice",
+    "title": "Reschedule a meeting",
+    "kind": "study",
+    "active": "write"
+  },
+  "essayDo": {
+    "path": "/writing/ielts/practice",
+    "title": "Should exams be replaced?",
+    "kind": "study",
+    "active": "write"
+  },
+  "own": { "path": "/writing/custom", "title": "Đề viết của bạn", "kind": "study", "active": "write" },
+  "written": { "path": "/writing/result", "title": "Góp ý bài viết", "kind": "study", "active": "write" },
+  "exams": { "path": "/exams/toeic", "title": "Kho đề TOEIC", "kind": "study", "active": "exams" },
+  "toeicSet": {
+    "path": "/exams/toeic/sets/2026",
+    "title": "Bộ đề TOEIC",
+    "kind": "study",
+    "active": "exams"
+  },
+  "ielts": { "path": "/exams/ielts", "title": "Kho đề IELTS", "kind": "study", "active": "exams" },
+  "ieltsSet": {
+    "path": "/exams/ielts/sets/2026",
+    "title": "Bộ đề IELTS",
+    "kind": "study",
+    "active": "exams"
+  },
+  "test": { "path": "/exams/toeic/test-1", "title": "Cấu hình TOEIC", "kind": "study", "active": "exams" },
+  "itest": {
+    "path": "/exams/ielts/test-1",
+    "title": "Cấu hình IELTS Listening",
+    "kind": "study",
+    "active": "exams"
+  },
+  "rtest": {
+    "path": "/exams/ielts/test-1/reading",
+    "title": "Cấu hình IELTS Reading",
+    "kind": "study",
+    "active": "exams"
+  },
+  "examAudio": { "path": "/exam/listening", "title": "Thi nghe", "kind": "exam" },
+  "examRead": { "path": "/exam/reading", "title": "Thi đọc", "kind": "exam" },
+  "pause": { "path": "/exam/listening?dialog=pause", "title": "Tạm dừng thi", "kind": "dialog" },
+  "submit": { "path": "/exam/listening?dialog=submit", "title": "Xác nhận nộp", "kind": "dialog" },
+  "examResult": {
+    "path": "/exams/results",
+    "title": "Phân tích bài thi",
+    "kind": "study",
+    "active": "exams"
+  },
+  "solution": {
+    "path": "/exams/results/review",
+    "title": "Đáp án và giải thích",
+    "kind": "study",
+    "active": "exams"
+  },
+  "games": { "path": "/games", "title": "Trò chơi", "kind": "study", "active": "games" },
+  "battle": { "path": "/vocab-battle", "title": "Đấu từ 1–1", "kind": "study", "active": "games" },
+  "g0": {
+    "path": "/vocab-battle/play",
+    "title": "Đấu từ 1–1 • Lượt chơi",
+    "kind": "study",
+    "active": "games"
+  },
+  "g1": {
+    "path": "/vocabulary/typing-game",
+    "title": "Gõ từ • Lượt chơi",
+    "kind": "study",
+    "active": "games"
+  },
+  "g2": {
+    "path": "/vocabulary/word-rain",
+    "title": "Mưa từ • Lượt chơi",
+    "kind": "study",
+    "active": "games"
+  },
+  "g3": {
+    "path": "/vocabulary/spelling-bee",
+    "title": "Nghe chính tả • Lượt chơi",
+    "kind": "study",
+    "active": "games"
+  },
+  "g4": {
+    "path": "/vocabulary/fruit-toss",
+    "title": "Ném quả • Lượt chơi",
+    "kind": "study",
+    "active": "games"
+  },
+  "g5": {
+    "path": "/vocabulary/sky-runner",
+    "title": "Ba làn • Lượt chơi",
+    "kind": "study",
+    "active": "games"
+  },
+  "g6": {
+    "path": "/vocabulary/bridge-builder",
+    "title": "Xây cầu • Lượt chơi",
+    "kind": "study",
+    "active": "games"
+  },
+  "g7": {
+    "path": "/vocabulary/word-match",
+    "title": "Nối cặp • Lượt chơi",
+    "kind": "study",
+    "active": "games"
+  },
+  "g8": {
+    "path": "/vocabulary/quiz-meteor",
+    "title": "Thiên thạch • Lượt chơi",
+    "kind": "study",
+    "active": "games"
+  },
+  "g9": {
+    "path": "/vocabulary/word-guess",
+    "title": "Đoán từ • Lượt chơi",
+    "kind": "study",
+    "active": "games"
+  },
+  "g10": {
+    "path": "/vocabulary/bubble-pop",
+    "title": "Bong bóng • Lượt chơi",
+    "kind": "study",
+    "active": "games"
+  },
+  "won": { "path": "/games?dialog=won", "title": "Kết quả trò chơi", "kind": "dialog", "active": "games" },
+  "voice": {
+    "path": "/practice-speaking",
+    "title": "Luyện nói cộng đồng",
+    "kind": "study",
+    "active": "voice"
+  },
+  "room": {
+    "path": "/practice-speaking?dialog=room",
+    "title": "Tạo phòng thoại",
+    "kind": "dialog",
+    "active": "voice"
+  },
+  "mic": {
+    "path": "/practice-speaking?dialog=mic",
+    "title": "Quyền sử dụng mic",
+    "kind": "dialog",
+    "active": "voice"
+  },
+  "pair": {
+    "path": "/practice-speaking?dialog=pair",
+    "title": "Đang ghép bạn",
+    "kind": "dialog",
+    "active": "voice"
+  },
+  "call": { "path": "/voice/room", "title": "Cuộc gọi", "kind": "study", "active": "voice" },
+  "community": { "path": "/community", "title": "Bảng tin", "kind": "study", "active": "community" },
+  "post": {
+    "path": "/community/post",
+    "title": "Chi tiết thảo luận",
+    "kind": "study",
+    "active": "community"
+  },
+  "compose": {
+    "path": "/community?dialog=compose",
+    "title": "Viết bài mới",
+    "kind": "dialog",
+    "active": "community"
+  },
+  "report": {
+    "path": "/community/post?dialog=report",
+    "title": "Báo cáo và chặn",
+    "kind": "dialog",
+    "active": "community"
+  },
+  "chat": { "path": "/chat", "title": "Tin nhắn", "kind": "study" },
+  "rank": { "path": "/leaderboard", "title": "Xếp hạng", "kind": "study", "active": "rank" },
+  "reward": { "path": "/rewards", "title": "Mốc thưởng", "kind": "study", "active": "home" },
+  "shop": { "path": "/shop", "title": "Cửa hàng", "kind": "study", "active": "shop" },
+  "inventory": { "path": "/shop/inventory", "title": "Kho đồ", "kind": "study", "active": "shop" },
+  "buy": { "path": "/shop?dialog=buy", "title": "Xác nhận đổi", "kind": "dialog", "active": "shop" },
+  "progress": { "path": "/progress", "title": "Tiến bộ", "kind": "study", "active": "home" },
+  "history": { "path": "/history", "title": "Lịch sử luyện tập", "kind": "study", "active": "home" },
+  "settings": { "path": "/settings", "title": "Cài đặt", "kind": "live", "active": "home" },
+  "menu": { "path": "/menu", "title": "Tất cả tính năng", "kind": "study", "active": "home" },
+  "notify": { "path": "/notify", "title": "Thông báo", "kind": "study", "active": "home" },
+  "profile": { "path": "/profile", "title": "Hồ sơ cá nhân", "kind": "live", "active": "home" },
+  "controls": {
+    "path": "/lessons/dictation/coffee?dialog=controls",
+    "title": "Cài đặt bài học",
+    "kind": "dialog",
+    "active": "listen"
+  },
+  "notes": {
+    "path": "/lessons/dictation/coffee?dialog=notes",
+    "title": "Ghi chú cá nhân",
+    "kind": "dialog",
+    "active": "listen"
+  },
+  "comments": {
+    "path": "/lessons/dictation/coffee?dialog=comments",
+    "title": "Bình luận",
+    "kind": "dialog",
+    "active": "listen"
+  },
+  "price": { "path": "/pricing", "title": "Bảng giá", "kind": "study" },
+  "code": { "path": "/pricing?dialog=code", "title": "Mã kích hoạt", "kind": "dialog" },
+  "pay": { "path": "/checkout", "title": "Đơn hàng", "kind": "study" },
+  "paid": { "path": "/checkout?dialog=paid", "title": "Hoàn tất thanh toán", "kind": "dialog" },
+  "referral": { "path": "/affiliate", "title": "Mời bạn học", "kind": "study" },
+  "landing": { "path": "/", "title": "Trang giới thiệu", "kind": "live" },
+  "login": { "path": "/login", "title": "Đăng nhập", "kind": "live" },
+  "register": { "path": "/register", "title": "Tạo tài khoản", "kind": "live" },
+  "otp": { "path": "/auth/otp", "title": "Kiểm tra email", "kind": "public" },
+  "goals": { "path": "/onboarding", "title": "Thiết lập mục tiêu", "kind": "live" },
+  "blog": { "path": "/blog/blog", "title": "Góc học tiếng Anh", "kind": "public" },
+  "category": { "path": "/blog/category", "title": "Phương pháp luyện nghe", "kind": "public" },
+  "article": { "path": "/blog/luyen-nghe", "title": "Nghe mỗi ngày từ đâu?", "kind": "public" },
+  "about": { "path": "/about-us", "title": "Về Fish English", "kind": "public" },
+  "author": { "path": "/authors", "title": "Ban biên tập", "kind": "public" },
+  "advisors": { "path": "/about-us/advisors", "title": "Cố vấn chuyên môn", "kind": "public" },
+  "policy": { "path": "/privacy-policy", "title": "Quyền riêng tư", "kind": "public" },
+  "terms": { "path": "/terms-of-service", "title": "Điều khoản sử dụng", "kind": "public" },
+  "contact": { "path": "/contact-us", "title": "Liên hệ", "kind": "public" },
+  "feedback": { "path": "/feedbacks", "title": "Góp ý từ người học", "kind": "study", "active": "community" },
+  "reviewForm": {
+    "path": "/feedbacks?dialog=reviewForm",
+    "title": "Viết đánh giá",
+    "kind": "dialog",
+    "active": "community"
+  },
+  "mobHome": { "path": "/dashboard", "title": "Mobile  ·  Trang chủ", "kind": "mobile" },
+  "mobExplore": { "path": "/topics", "title": "Mobile  ·  Khám phá", "kind": "mobile" },
+  "mobListen": { "path": "/lessons/dictation/coffee", "title": "Mobile  ·  Nghe chép", "kind": "mobile" },
+  "mobCheck": {
+    "path": "/lessons/dictation/coffee/check",
+    "title": "Mobile  ·  Nghe chép",
+    "kind": "mobile"
+  },
+  "mobShadow": { "path": "/lessons/shadowing/coffee", "title": "Mobile  ·  Shadowing", "kind": "mobile" },
+  "mobFeedback": {
+    "path": "/lessons/shadowing/coffee/feedback",
+    "title": "Mobile  ·  Shadowing",
+    "kind": "mobile"
+  },
+  "mobCard": { "path": "/review/cards", "title": "Mobile  ·  Ôn từ vựng", "kind": "mobile" },
+  "mobBack": { "path": "/review/cards/back", "title": "Mobile  ·  Ôn từ vựng", "kind": "mobile" },
+  "mobWrite": { "path": "/writing/paragraph/practice", "title": "Mobile  ·  Luyện viết", "kind": "mobile" },
+  "mobWriteResult": { "path": "/writing/result", "title": "Mobile  ·  Gợi ý sửa câu", "kind": "mobile" },
+  "mobExam": { "path": "/exam/reading", "title": "Mobile  ·  TOEIC  ·  Part 5", "kind": "mobile" },
+  "mobExamResult": {
+    "path": "/exams/results/review",
+    "title": "Mobile  ·  Giải thích đáp án",
+    "kind": "mobile"
+  },
+  "mobStory": { "path": "/stories/the-hidden-path", "title": "Mobile  ·  Đọc song ngữ", "kind": "mobile" },
+  "mobCommunity": { "path": "/community", "title": "Mobile  ·  Kết nối", "kind": "mobile" },
+  "mobVoice": { "path": "/voice/room", "title": "Mobile  ·  Phòng luyện nói", "kind": "mobile" },
+  "mobChat": { "path": "/chat", "title": "Mobile  ·  Minh Anh", "kind": "mobile" },
+  "mobProfile": { "path": "/profile", "title": "Mobile  ·  Cá nhân", "kind": "mobile" },
+  "mobPath": { "path": "/learning-path", "title": "Mobile  ·  Lộ trình của tôi", "kind": "mobile" },
+  "style": { "path": "/design-system", "title": "Màu sắc, chữ và thành phần", "kind": "public" }
+}

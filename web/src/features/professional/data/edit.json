@@ -1,0 +1,767 @@
+{
+  "id": "edit",
+  "title": "Sửa phụ đề",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Chỉnh sửa bài học",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Coffee with a friend    •    Riêng tư    •    Đã lưu bản nháp",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Lưu và xem bài",
+      "to": "mode",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 31.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / save",
+          "ic": "save",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 57.5,
+          "y": 12.5,
+          "w": 111,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Lưu và xem bài",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "x": 0,
+      "y": 114,
+      "w": 550,
+      "h": 323,
+      "name": "Ảnh / tea",
+      "to": "listenActive",
+      "r": 12,
+      "pic": "tea",
+      "children": [
+        {
+          "type": "block",
+          "x": 244,
+          "y": 130.5,
+          "w": 62,
+          "h": 62,
+          "name": "Phát",
+          "to": "listenActive",
+          "bg": "#FFFFFF",
+          "r": 32,
+          "children": [
+            {
+              "type": "icon",
+              "x": 19,
+              "y": 17,
+              "w": 28,
+              "h": 28,
+              "name": "Icon / play",
+              "ic": "play",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 13,
+          "y": 269,
+          "w": 524,
+          "h": 42,
+          "name": "Điều khiển phát",
+          "to": "listenActive",
+          "bg": "#17364f",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14,
+              "y": 12,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / play",
+              "ic": "play",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 42,
+              "y": 12,
+              "w": 38,
+              "h": 18,
+              "col": "#FFFFFF",
+              "text": "01:08",
+              "size": 12,
+              "weight": 500,
+              "align": "left",
+              "line": 18
+            },
+            {
+              "type": "progress",
+              "x": 93,
+              "y": 18,
+              "w": 285,
+              "h": 5,
+              "name": "Tiến độ 31%",
+              "bg": "#5c7d82",
+              "r": 5,
+              "children": [
+                {
+                  "type": "block",
+                  "x": 0,
+                  "y": 0,
+                  "w": 88,
+                  "h": 5,
+                  "name": "Đã hoàn thành",
+                  "bg": "#a3d2d9",
+                  "r": 5
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 394,
+              "y": 12,
+              "w": 41,
+              "h": 18,
+              "col": "#FFFFFF",
+              "text": "03:42",
+              "size": 12,
+              "weight": 500,
+              "align": "left",
+              "line": 18
+            },
+            {
+              "type": "icon",
+              "x": 451,
+              "y": 11,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / volume-2",
+              "ic": "volume-2",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "icon",
+              "x": 488,
+              "y": 12,
+              "w": 17,
+              "h": 17,
+              "name": "Icon / maximize",
+              "ic": "maximize",
+              "col": "#FFFFFF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "input",
+      "x": 0,
+      "y": 462,
+      "w": 550,
+      "h": 48,
+      "name": "Ô nhập / Coffee with a friend",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 14.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / pen-line",
+          "ic": "pen-line",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 13,
+          "w": 490,
+          "h": 21,
+          "col": "#607482",
+          "text": "Coffee with a friend",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 534,
+      "w": 48,
+      "h": 40,
+      "name": "Nút / A1",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 20,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "A1",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 57,
+      "y": 534,
+      "w": 51,
+      "h": 40,
+      "name": "Nút / A2",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 23,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "A2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 117,
+      "y": 534,
+      "w": 48,
+      "h": 40,
+      "name": "Nút / B1",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 20,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "B1",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 174,
+      "y": 534,
+      "w": 51,
+      "h": 40,
+      "name": "Nút / B2",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 23,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "B2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 234,
+      "y": 534,
+      "w": 48,
+      "h": 40,
+      "name": "Nút / C1",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 20,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "C1",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 291,
+      "y": 534,
+      "w": 51,
+      "h": 40,
+      "name": "Nút / C2",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 23,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "C2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 613,
+      "w": 550,
+      "h": 200,
+      "name": "Phạm vi chia sẻ",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / lock",
+          "ic": "lock",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 504,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Phạm vi chia sẻ",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 502,
+          "h": 22,
+          "col": "#607482",
+          "text": "Chỉ mình tôi được xem bài học này.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 138,
+          "w": 125,
+          "h": 40,
+          "name": "Nút / Thay đổi",
+          "to": "import",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 19.5,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 43.5,
+              "y": 10.5,
+              "w": 62,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Thay đổi",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 570,
+      "y": 114,
+      "w": 554,
+      "h": 700,
+      "name": "Căn thời gian",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 25,
+          "y": 22,
+          "w": 365,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Phụ đề theo câu",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 356,
+          "y": 28,
+          "w": 164,
+          "h": 21,
+          "to": "edit",
+          "col": "#1d4060",
+          "text": "+ Thêm câu",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 83,
+          "w": 216,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "01     00:00.00     –     00:03.00",
+          "size": 14,
+          "weight": 600,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "input",
+          "x": 25,
+          "y": 120,
+          "w": 503,
+          "h": 48,
+          "name": "Ô nhập / Are you free this afternoon?",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 16,
+              "y": 14.5,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / pen-line",
+              "ic": "pen-line",
+              "col": "#607482"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 13,
+              "w": 443,
+              "h": 21,
+              "col": "#607482",
+              "text": "Are you free this afternoon?",
+              "size": 14,
+              "weight": 500,
+              "align": "left",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "input",
+          "x": 25,
+          "y": 179,
+          "w": 503,
+          "h": 48,
+          "name": "Ô nhập / Chiều nay bạn rảnh chứ?",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 16,
+              "y": 14.5,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / languages",
+              "ic": "languages",
+              "col": "#607482"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 13,
+              "w": 443,
+              "h": 21,
+              "col": "#607482",
+              "text": "Chiều nay bạn rảnh chứ?",
+              "size": 14,
+              "weight": 500,
+              "align": "left",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 275,
+          "w": 219,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "02     00:03.00     –     00:06.00",
+          "size": 14,
+          "weight": 600,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "input",
+          "x": 25,
+          "y": 312,
+          "w": 503,
+          "h": 48,
+          "name": "Ô nhập / I finish work at three.",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 16,
+              "y": 14.5,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / pen-line",
+              "ic": "pen-line",
+              "col": "#607482"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 13,
+              "w": 443,
+              "h": 21,
+              "col": "#607482",
+              "text": "I finish work at three.",
+              "size": 14,
+              "weight": 500,
+              "align": "left",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "input",
+          "x": 25,
+          "y": 371,
+          "w": 503,
+          "h": 48,
+          "name": "Ô nhập / Tôi tan làm lúc ba giờ.",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 16,
+              "y": 14.5,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / languages",
+              "ic": "languages",
+              "col": "#607482"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 13,
+              "w": 443,
+              "h": 21,
+              "col": "#607482",
+              "text": "Tôi tan làm lúc ba giờ.",
+              "size": 14,
+              "weight": 500,
+              "align": "left",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 467,
+          "w": 220,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "03     00:06.00     –     00:09.00",
+          "size": 14,
+          "weight": 600,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "input",
+          "x": 25,
+          "y": 504,
+          "w": 503,
+          "h": 48,
+          "name": "Ô nhập / Let’s try that new café.",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 16,
+              "y": 14.5,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / pen-line",
+              "ic": "pen-line",
+              "col": "#607482"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 13,
+              "w": 443,
+              "h": 21,
+              "col": "#607482",
+              "text": "Let’s try that new café.",
+              "size": 14,
+              "weight": 500,
+              "align": "left",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "input",
+          "x": 25,
+          "y": 563,
+          "w": 503,
+          "h": 48,
+          "name": "Ô nhập / Thử quán mới nhé.",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 16,
+              "y": 14.5,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / languages",
+              "ic": "languages",
+              "col": "#607482"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 13,
+              "w": 443,
+              "h": 21,
+              "col": "#607482",
+              "text": "Thử quán mới nhé.",
+              "size": 14,
+              "weight": 500,
+              "align": "left",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

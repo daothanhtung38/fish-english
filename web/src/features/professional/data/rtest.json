@@ -1,0 +1,626 @@
+{
+  "id": "rtest",
+  "title": "Cấu hình IELTS Reading",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "IELTS Reading Test 01",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "40 câu    •    60 phút    •    Miễn phí",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Xem bộ đề",
+      "to": "ieltsSet",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 47,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / files",
+          "ic": "files",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 12.5,
+          "w": 80,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Xem bộ đề",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 104,
+      "w": 675,
+      "h": 348,
+      "name": "Cấu trúc đề",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 497,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Cấu trúc đề",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 487,
+          "y": 27,
+          "w": 164,
+          "h": 21,
+          "to": "rtest",
+          "col": "#1d4060",
+          "text": "Chọn tất cả",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 651,
+          "h": 88,
+          "name": "Mục / Part 1    Bài đọc 1",
+          "to": "examRead",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 23,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu square-check",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / square-check",
+                  "ic": "square-check",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 21.5,
+              "w": 476,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Part 1    Bài đọc 1",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 47.5,
+              "w": 476,
+              "h": 19,
+              "col": "#607482",
+              "text": "IELTS Reading",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 552,
+              "y": 34,
+              "w": 59,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "13 câu",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 621,
+              "y": 35,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 87,
+              "w": 627,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 153,
+          "w": 651,
+          "h": 88,
+          "name": "Mục / Part 2    Bài đọc 2",
+          "to": "examRead",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 23,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu square-check",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / square-check",
+                  "ic": "square-check",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 21.5,
+              "w": 476,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Part 2    Bài đọc 2",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 47.5,
+              "w": 476,
+              "h": 19,
+              "col": "#607482",
+              "text": "IELTS Reading",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 552,
+              "y": 34,
+              "w": 59,
+              "h": 19,
+              "col": "#267886",
+              "text": "13 câu",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 621,
+              "y": 35,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 87,
+              "w": 627,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 241,
+          "w": 651,
+          "h": 88,
+          "name": "Mục / Part 3    Bài đọc 3",
+          "to": "examRead",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 23,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu square-check",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / square-check",
+                  "ic": "square-check",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 21.5,
+              "w": 476,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Part 3    Bài đọc 3",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 47.5,
+              "w": 476,
+              "h": 19,
+              "col": "#607482",
+              "text": "IELTS Reading",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 552,
+              "y": 34,
+              "w": 59,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "14 câu",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 621,
+              "y": 35,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 87,
+              "w": 627,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 696,
+      "y": 104,
+      "w": 428,
+      "h": 620,
+      "name": "Cài đặt làm bài",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 27,
+          "w": 377,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Chế độ làm bài",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "choice",
+          "x": 22,
+          "y": 86,
+          "w": 383,
+          "h": 60,
+          "name": "Đáp án Thi thử  •  Ẩn đáp án",
+          "to": "rtest",
+          "bg": "#e8f5f7",
+          "border": "#1d4060",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#1d4060",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#FFFFFF",
+                  "text": "A",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 301,
+              "h": 22,
+              "col": "#245570",
+              "text": "Thi thử  •  Ẩn đáp án",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "x": 22,
+          "y": 158,
+          "w": 383,
+          "h": 60,
+          "name": "Đáp án Luyện tập  •  Xem lời giải",
+          "to": "examRead",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "B",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 301,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Luyện tập  •  Xem lời giải",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 260,
+          "w": 100,
+          "h": 21,
+          "col": "#607482",
+          "text": "Phần đã chọn",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 213,
+          "y": 258,
+          "w": 181,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "3 / 3 phần",
+          "size": 16,
+          "weight": 700,
+          "align": "right",
+          "line": 24
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 315,
+          "w": 70,
+          "h": 21,
+          "col": "#607482",
+          "text": "Thời gian",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 216,
+          "y": 314,
+          "w": 178,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "60 phút",
+          "size": 16,
+          "weight": 700,
+          "align": "right",
+          "line": 24
+        },
+        {
+          "type": "divider",
+          "x": 24,
+          "y": 368,
+          "w": 379,
+          "h": 1,
+          "name": "Đường phân cách",
+          "bg": "#dce7ec"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 397,
+          "w": 263,
+          "h": 42,
+          "col": "#607482",
+          "text": "Hệ thống tự nộp khi hết giờ.\nBạn có thể tạm dừng và tiếp tục sau.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 23,
+          "y": 512,
+          "w": 381,
+          "h": 53,
+          "name": "Nút / Bắt đầu làm bài",
+          "to": "examRead",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 115.5,
+              "y": 17.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / play",
+              "ic": "play",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 141.5,
+              "y": 15.5,
+              "w": 124,
+              "h": 22,
+              "col": "#FFFFFF",
+              "text": "Bắt đầu làm bài",
+              "size": 15,
+              "weight": 600,
+              "align": "center",
+              "line": 22
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

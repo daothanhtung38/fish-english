@@ -1,0 +1,573 @@
+{
+  "id": "about",
+  "title": "Về Fish English",
+  "width": 1440,
+  "height": 1260,
+  "blocks": [
+    {
+      "type": "block",
+      "x": 78,
+      "y": 138,
+      "w": 835,
+      "h": 828,
+      "name": "Nội dung",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 34,
+          "y": 30,
+          "w": 259,
+          "h": 45,
+          "col": "#1d4060",
+          "text": "Về Fish English",
+          "size": 31,
+          "weight": 700,
+          "align": "left",
+          "line": 45
+        },
+        {
+          "type": "text",
+          "x": 34,
+          "y": 89,
+          "w": 317,
+          "h": 22,
+          "col": "#607482",
+          "text": "Một nơi để thực hành tiếng Anh mỗi ngày.",
+          "size": 15,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "image",
+          "x": 32,
+          "y": 146,
+          "w": 770,
+          "h": 198,
+          "name": "Ảnh / friends",
+          "r": 14,
+          "pic": "friends"
+        },
+        {
+          "type": "text",
+          "x": 33,
+          "y": 377,
+          "w": 251,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "Từ một câu nghe chưa rõ",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "text",
+          "x": 33,
+          "y": 422,
+          "w": 764,
+          "h": 54,
+          "col": "#607482",
+          "text": "Fish English giúp người tự học đi từ nghe hiểu đến nói thành câu, qua những\ntình huống như gọi món, hỏi đường và hẹn gặp bạn bè.",
+          "size": 16,
+          "weight": 400,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 33,
+          "y": 518,
+          "w": 299,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "Cách chúng mình xây bài học",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "text",
+          "x": 33,
+          "y": 563,
+          "w": 764,
+          "h": 54,
+          "col": "#607482",
+          "text": "Mỗi bài có bản chép theo thời gian, bản dịch, phát âm mẫu và từ cần\nnhớ. Người học có thể xem lại câu mình từng sai.",
+          "size": 16,
+          "weight": 400,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 33,
+          "y": 659,
+          "w": 80,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "Đội ngũ",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "text",
+          "x": 33,
+          "y": 704,
+          "w": 764,
+          "h": 27,
+          "col": "#607482",
+          "text": "Giáo viên, biên tập viên và người học cùng phát triển nội dung.",
+          "size": 16,
+          "weight": 400,
+          "align": "left",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 941,
+      "y": 138,
+      "w": 419,
+      "h": 396,
+      "name": "Liên kết liên quan",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 371,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Liên kết liên quan",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 395,
+          "h": 78,
+          "name": "Mục / Về Fish English",
+          "to": "about",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "01",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 277,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Về Fish English",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 277,
+              "h": 19,
+              "col": "#607482",
+              "text": "Đội ngũ và sứ mệnh",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 365,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 371,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 143,
+          "w": 395,
+          "h": 78,
+          "name": "Mục / Tác giả",
+          "to": "author",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "02",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 277,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Tác giả",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 277,
+              "h": 19,
+              "col": "#607482",
+              "text": "Ban biên tập",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 365,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 371,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 221,
+          "w": 395,
+          "h": 78,
+          "name": "Mục / Điều khoản",
+          "to": "terms",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "03",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 277,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Điều khoản",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 277,
+              "h": 19,
+              "col": "#607482",
+              "text": "Tài khoản và dịch vụ",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 365,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 371,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 299,
+          "w": 395,
+          "h": 78,
+          "name": "Mục / Quyền riêng tư",
+          "to": "policy",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "04",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 277,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Quyền riêng tư",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 277,
+              "h": 19,
+              "col": "#607482",
+              "text": "Dữ liệu và quyền truy cập",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 365,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 371,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 941,
+      "y": 559,
+      "w": 419,
+      "h": 223,
+      "name": "Khám phá thêm",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / sparkles",
+          "ic": "sparkles",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 373,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Khám phá thêm",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 371,
+          "h": 22,
+          "col": "#607482",
+          "text": "Tiếp tục khám phá Fish English.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 161,
+          "w": 144,
+          "h": 40,
+          "name": "Nút / Xem cố vấn",
+          "to": "advisors",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 19.5,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 43.5,
+              "y": 10.5,
+              "w": 81,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Xem cố vấn",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

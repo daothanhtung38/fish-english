@@ -1,0 +1,184 @@
+{
+  "id": "buy",
+  "title": "Xác nhận đổi",
+  "width": 570,
+  "height": 390,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 470,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Đổi khung Bình minh?",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 516,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "shop",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 506,
+      "h": 21,
+      "col": "#607482",
+      "text": "Vật phẩm sẽ xuất hiện trong kho đồ của bạn.",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "row",
+      "x": 20,
+      "y": 127,
+      "w": 530,
+      "h": 76,
+      "name": "Mục / Khung Bình minh",
+      "r": 12,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 12,
+          "y": 17,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu gem",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / gem",
+              "ic": "gem",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 15.5,
+          "w": 370,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Khung Bình minh",
+          "size": 15,
+          "weight": 600,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 41.5,
+          "w": 370,
+          "h": 19,
+          "col": "#607482",
+          "text": "Khung ảnh đại diện",
+          "size": 13,
+          "weight": 400,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 446,
+          "y": 28,
+          "w": 44,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "800",
+          "size": 13,
+          "weight": 600,
+          "align": "right",
+          "line": 19
+        },
+        { "type": "divider", "x": 12, "y": 75, "w": 506, "h": 1, "name": "Đường phân cách", "bg": "#dce7ec" }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 246,
+      "w": 259,
+      "h": 22,
+      "col": "#1d4060",
+      "text": "Số dư sau khi đổi    450 kim cương",
+      "size": 15,
+      "weight": 600,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 309,
+      "w": 198,
+      "h": 44,
+      "name": "Nút / Hủy",
+      "to": "shop",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 83,
+          "y": 11.5,
+          "w": 32,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Hủy",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 243,
+      "y": 309,
+      "w": 295,
+      "h": 44,
+      "name": "Nút / Xác nhận đổi",
+      "to": "inventory",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 98.5,
+          "y": 11.5,
+          "w": 98,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Xác nhận đổi",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "id": "gram",
+  "title": "Bài ngữ pháp",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Subject pronouns",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "A1   •   Đại từ nhân xưng làm chủ ngữ   •   7 phút",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Luyện tập 11 câu",
+      "to": "quiz",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 26.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-right",
+          "ic": "arrow-right",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 52.5,
+          "y": 12.5,
+          "w": 121,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Luyện tập 11 câu",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 101,
+      "w": 729,
+      "h": 770,
+      "name": "Subject pronouns",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 29,
+          "y": 29,
+          "w": 663,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "Dùng đại từ nào?",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 71,
+          "w": 665,
+          "h": 54,
+          "col": "#1d4060",
+          "text": "Đại từ làm chủ ngữ cho biết ai hoặc điều gì thực hiện hành động.\nDùng đại từ để tránh nhắc lại tên người hay sự vật.",
+          "size": 16,
+          "weight": 400,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 137,
+          "w": 662,
+          "h": 23,
+          "col": "#267886",
+          "text": "Anna lives in Hue. She works in a café.",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 23
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 192,
+          "w": 663,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "01    Một người hoặc một vật",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 234,
+          "w": 665,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "I, you, he, she và it thay cho chủ ngữ số ít. I luôn viết hoa.",
+          "size": 16,
+          "weight": 400,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 273,
+          "w": 662,
+          "h": 23,
+          "col": "#267886",
+          "text": "I love tea.    /    He likes coffee.    /    It smells good.",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 23
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 328,
+          "w": 663,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "02    Nhiều người hoặc nhiều vật",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 370,
+          "w": 665,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "We gồm người nói. You chỉ một hoặc nhiều người nghe. They chỉ nhóm khác.",
+          "size": 16,
+          "weight": 400,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 409,
+          "w": 662,
+          "h": 23,
+          "col": "#267886",
+          "text": "Mai and An are friends. They study English together.",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 23
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 464,
+          "w": 663,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "Lỗi thường gặp",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 506,
+          "w": 665,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Tránh lặp chủ ngữ trong câu “My sister she works here.”",
+          "size": 16,
+          "weight": 400,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 545,
+          "w": 662,
+          "h": 23,
+          "col": "#267886",
+          "text": "Câu đúng    My sister works here.",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 750,
+      "y": 101,
+      "w": 374,
+      "h": 404,
+      "name": "Trong bài",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 326,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Trong bài",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 350,
+          "h": 80,
+          "name": "Mục / Quy tắc",
+          "to": "gram",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 19,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "01",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 17.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Quy tắc",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 43.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "Đại từ chủ ngữ",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 31,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 79,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 145,
+          "w": 350,
+          "h": 80,
+          "name": "Mục / Ví dụ có âm thanh",
+          "to": "gram",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 19,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "02",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 17.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Ví dụ có âm thanh",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 43.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "6 câu",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 31,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 79,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 225,
+          "w": 350,
+          "h": 80,
+          "name": "Mục / Lỗi thường gặp",
+          "to": "gram",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 19,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "03",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 17.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Lỗi thường gặp",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 43.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "3 ví dụ",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 31,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 79,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 305,
+          "w": 350,
+          "h": 80,
+          "name": "Mục / Thêm vào ôn tập",
+          "to": "review",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 19,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "04",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 17.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Thêm vào ôn tập",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 43.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "Nhắc lại sau 1 ngày",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 31,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 79,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 750,
+      "y": 524,
+      "w": 374,
+      "h": 235,
+      "name": "Kiểm tra kiến thức",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / sparkles",
+          "ic": "sparkles",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 328,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Kiểm tra kiến thức",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 326,
+          "h": 22,
+          "col": "#607482",
+          "text": "11 câu   •   Khoảng 5 phút",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 173,
+          "w": 179,
+          "h": 40,
+          "name": "Nút / Luyện tập 11 câu",
+          "to": "quiz",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 21.5,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 45.5,
+              "y": 10.5,
+              "w": 112,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Luyện tập 11 câu",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

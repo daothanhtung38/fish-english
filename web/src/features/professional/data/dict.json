@@ -1,0 +1,907 @@
+{
+  "id": "dict",
+  "title": "Từ điển Anh – Việt",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Tra từ và cụm từ",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Tra nghĩa theo ngữ cảnh rồi lưu vào sổ tay.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Sổ tay từ vựng",
+      "to": "notebook",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 33.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / notebook",
+          "ic": "notebook",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 59.5,
+          "y": 12.5,
+          "w": 107,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Sổ tay từ vựng",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "input",
+      "x": 0,
+      "y": 108,
+      "w": 911,
+      "h": 56,
+      "name": "Ô nhập / window",
+      "to": "dict",
+      "bg": "#e8f5f7",
+      "border": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 18.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / search",
+          "ic": "search",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 17,
+          "w": 851,
+          "h": 21,
+          "col": "#245570",
+          "text": "window",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 927,
+      "y": 108,
+      "w": 197,
+      "h": 56,
+      "name": "Nút / Tra nghĩa",
+      "to": "dict",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 47,
+          "y": 19,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / search",
+          "ic": "search",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 17,
+          "w": 77,
+          "h": 22,
+          "col": "#FFFFFF",
+          "text": "Tra nghĩa",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 193,
+      "w": 721,
+      "h": 620,
+      "name": "Các nghĩa",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 31,
+          "y": 24,
+          "w": 139,
+          "h": 50,
+          "col": "#1d4060",
+          "text": "window",
+          "size": 34,
+          "weight": 700,
+          "align": "left",
+          "line": 50
+        },
+        {
+          "type": "badge",
+          "x": 215,
+          "y": 37,
+          "w": 67,
+          "h": 26,
+          "name": "Nhãn / danh từ",
+          "bg": "#e8f5f7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 59,
+              "h": 18,
+              "col": "#1d4060",
+              "text": "danh từ",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 536,
+          "y": 30,
+          "w": 155,
+          "h": 44,
+          "name": "Nút / Lưu từ",
+          "to": "notebook",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 40,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / bookmark",
+              "ic": "bookmark",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 66,
+              "y": 11.5,
+              "w": 49,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Lưu từ",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 32,
+          "y": 99,
+          "w": 183,
+          "h": 44,
+          "name": "Nút / UK    /ˈwɪndəʊ/",
+          "to": "dict",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 25,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / volume-2",
+              "ic": "volume-2",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 51,
+              "y": 11.5,
+              "w": 107,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "UK    /ˈwɪndəʊ/",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 236,
+          "y": 99,
+          "w": 183,
+          "h": 44,
+          "name": "Nút / US    /ˈwɪndoʊ/",
+          "to": "dict",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 24,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / volume-2",
+              "ic": "volume-2",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 50,
+              "y": 11.5,
+              "w": 109,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "US    /ˈwɪndoʊ/",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "divider",
+          "x": 32,
+          "y": 169,
+          "w": 655,
+          "h": 1,
+          "name": "Đường phân cách",
+          "bg": "#dce7ec"
+        },
+        {
+          "type": "text",
+          "x": 32,
+          "y": 188,
+          "w": 93,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "1.   Cửa sổ",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 32,
+          "y": 226,
+          "w": 610,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "Could we get a table by the window?",
+          "size": 16,
+          "weight": 500,
+          "align": "left",
+          "line": 24
+        },
+        {
+          "type": "text",
+          "x": 32,
+          "y": 258,
+          "w": 322,
+          "h": 21,
+          "col": "#607482",
+          "text": "Chúng tôi ngồi bàn cạnh cửa sổ được không?",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 642,
+          "y": 192,
+          "w": 21,
+          "h": 21,
+          "name": "Icon / bookmark-plus",
+          "to": "notebook",
+          "ic": "bookmark-plus",
+          "col": "#1d4060"
+        },
+        {
+          "type": "divider",
+          "x": 32,
+          "y": 308,
+          "w": 655,
+          "h": 1,
+          "name": "Đường phân cách",
+          "bg": "#dce7ec"
+        },
+        {
+          "type": "text",
+          "x": 32,
+          "y": 327,
+          "w": 274,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "2.   Khoảng thời gian thuận lợi",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 32,
+          "y": 365,
+          "w": 610,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "There is a short window of opportunity.",
+          "size": 16,
+          "weight": 500,
+          "align": "left",
+          "line": 24
+        },
+        {
+          "type": "text",
+          "x": 32,
+          "y": 397,
+          "w": 269,
+          "h": 21,
+          "col": "#607482",
+          "text": "Chúng ta chỉ có một cơ hội ngắn ngủi.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 642,
+          "y": 331,
+          "w": 21,
+          "h": 21,
+          "name": "Icon / bookmark-plus",
+          "to": "notebook",
+          "ic": "bookmark-plus",
+          "col": "#1d4060"
+        },
+        {
+          "type": "divider",
+          "x": 32,
+          "y": 447,
+          "w": 655,
+          "h": 1,
+          "name": "Đường phân cách",
+          "bg": "#dce7ec"
+        },
+        {
+          "type": "text",
+          "x": 32,
+          "y": 466,
+          "w": 225,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "3.   Cửa sổ trên màn hình",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 32,
+          "y": 504,
+          "w": 610,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "Open the file in a new window.",
+          "size": 16,
+          "weight": 500,
+          "align": "left",
+          "line": 24
+        },
+        {
+          "type": "text",
+          "x": 32,
+          "y": 536,
+          "w": 210,
+          "h": 21,
+          "col": "#607482",
+          "text": "Mở tệp trong một cửa sổ mới.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 642,
+          "y": 470,
+          "w": 21,
+          "h": 21,
+          "name": "Icon / bookmark-plus",
+          "to": "notebook",
+          "ic": "bookmark-plus",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 744,
+      "y": 193,
+      "w": 380,
+      "h": 396,
+      "name": "Tra gần đây",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 332,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Tra gần đây",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 356,
+          "h": 78,
+          "name": "Mục / order",
+          "to": "dict",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu history",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / history",
+                  "ic": "history",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 238,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "order",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 238,
+              "h": 19,
+              "col": "#607482",
+              "text": "gọi món",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 326,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 332,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 143,
+          "w": 356,
+          "h": 78,
+          "name": "Mục / takeaway",
+          "to": "dict",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu history",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / history",
+                  "ic": "history",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 238,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "takeaway",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 238,
+              "h": 19,
+              "col": "#607482",
+              "text": "đồ ăn mang đi",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 326,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 332,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 221,
+          "w": 356,
+          "h": 78,
+          "name": "Mục / receipt",
+          "to": "dict",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu history",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / history",
+                  "ic": "history",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 238,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "receipt",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 238,
+              "h": 19,
+              "col": "#607482",
+              "text": "hoá đơn",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 326,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 332,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 299,
+          "w": 356,
+          "h": 78,
+          "name": "Mục / regular",
+          "to": "dict",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu history",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / history",
+                  "ic": "history",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 238,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "regular",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 238,
+              "h": 19,
+              "col": "#607482",
+              "text": "khách quen",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 326,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 332,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 744,
+      "y": 607,
+      "w": 380,
+      "h": 206,
+      "name": "Câu trong video",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / headphones",
+          "ic": "headphones",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 334,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Câu trong video",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 332,
+          "h": 22,
+          "col": "#607482",
+          "text": "Coffee with a friend   •   Câu 08",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 144,
+          "w": 137,
+          "h": 40,
+          "name": "Nút / Về bài học",
+          "to": "speak",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 19.5,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 43.5,
+              "y": 10.5,
+              "w": 74,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Về bài học",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

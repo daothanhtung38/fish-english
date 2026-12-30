@@ -1,0 +1,111 @@
+{
+  "id": "submit",
+  "title": "Xác nhận nộp",
+  "width": 552,
+  "height": 339,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 452,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Nộp bài thi?",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 498,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "examAudio",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 488,
+      "h": 21,
+      "col": "#607482",
+      "text": "Bạn đã trả lời 32/200 câu. Còn 168 câu chưa làm.",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "text",
+      "x": 30,
+      "y": 136,
+      "w": 492,
+      "h": 53,
+      "col": "#1d4060",
+      "text": "32 / 200",
+      "size": 36,
+      "weight": 700,
+      "align": "center",
+      "line": 53
+    },
+    {
+      "type": "button",
+      "x": 30,
+      "y": 254,
+      "w": 232,
+      "h": 44,
+      "name": "Nút / Tiếp tục làm",
+      "to": "examAudio",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 69.5,
+          "y": 11.5,
+          "w": 93,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Tiếp tục làm",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 280,
+      "y": 254,
+      "w": 240,
+      "h": 44,
+      "name": "Nút / Nộp bài",
+      "to": "examResult",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 90,
+          "y": 11.5,
+          "w": 60,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Nộp bài",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

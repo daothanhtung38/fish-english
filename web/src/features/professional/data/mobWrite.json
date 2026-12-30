@@ -1,0 +1,203 @@
+{
+  "id": "mobWrite",
+  "title": "Mobile  ·  Luyện viết",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    {
+      "type": "badge",
+      "x": 20,
+      "y": 89,
+      "w": 125,
+      "h": 26,
+      "name": "Nhãn / B1   /   ĐOẠN VĂN",
+      "bg": "#e8f5f7",
+      "r": 6,
+      "children": [
+        {
+          "type": "text",
+          "x": 4,
+          "y": 4,
+          "w": 117,
+          "h": 18,
+          "col": "#1d4060",
+          "text": "B1   /   ĐOẠN VĂN",
+          "size": 12,
+          "weight": 600,
+          "align": "center",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 249,
+      "y": 93,
+      "w": 121,
+      "h": 21,
+      "col": "#607482",
+      "text": "80–100 từ",
+      "size": 14,
+      "weight": 600,
+      "align": "right",
+      "line": 21
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 142,
+      "w": 219,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "My favourite café",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 192,
+      "w": 322,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Describe your favourite café. Where is it?\nWhat do you usually order there?",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 269,
+      "w": 350,
+      "h": 367,
+      "name": "Trình soạn thảo",
+      "to": "mobWriteResult",
+      "bg": "#FFFFFF",
+      "border": "#1d4060",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 18,
+          "y": 20,
+          "w": 314,
+          "h": 140,
+          "col": "#1d4060",
+          "text": "There is a small coffee shop near my\nhome. I go there every Saturday with\nmy sister. It have a lovely view of the\nriver. We usually order two cups of\ncoffee and a slice of lemon cake.",
+          "size": 15,
+          "weight": 400,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "divider",
+          "x": 16,
+          "y": 307,
+          "w": 318,
+          "h": 1,
+          "name": "Đường phân cách",
+          "bg": "#dce7ec"
+        },
+        {
+          "type": "icon",
+          "x": 17,
+          "y": 326,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / lightbulb",
+          "ic": "lightbulb",
+          "col": "#8F561D"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 326,
+          "w": 40,
+          "h": 21,
+          "col": "#8F561D",
+          "text": "Gợi ý",
+          "size": 14,
+          "weight": 600,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 207,
+          "y": 327,
+          "w": 125,
+          "h": 19,
+          "col": "#607482",
+          "text": "38 / 100 từ",
+          "size": 13,
+          "weight": 500,
+          "align": "right",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "icon",
+      "x": 20,
+      "y": 665,
+      "w": 19,
+      "h": 19,
+      "name": "Icon / cloud-check",
+      "ic": "cloud-check",
+      "col": "#267886"
+    },
+    {
+      "type": "text",
+      "x": 47,
+      "y": 664,
+      "w": 118,
+      "h": 21,
+      "col": "#267886",
+      "text": "Đã lưu bản nháp",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "button",
+      "x": 20,
+      "y": 764,
+      "w": 350,
+      "h": 52,
+      "name": "Nút / Kiểm tra ngữ pháp",
+      "to": "mobWriteResult",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 90.5,
+          "y": 17,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / sparkles",
+          "ic": "sparkles",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 116.5,
+          "y": 15,
+          "w": 143,
+          "h": 22,
+          "col": "#FFFFFF",
+          "text": "Kiểm tra ngữ pháp",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    }
+  ]
+}

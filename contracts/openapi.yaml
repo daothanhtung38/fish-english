@@ -1,0 +1,264 @@
+openapi: 3.1.0
+info:
+  title: Study API
+  version: 0.3.0
+  description: Giai đoạn 1–3. Các đường dẫn dùng cùng origin với React, xác thực qua cookie phiên JDBC và CSRF cho mọi thao tác ghi.
+servers:
+  - url: /api/v1
+security:
+  - session: []
+paths:
+  /auth/csrf:
+    get:
+      operationId: getCsrf
+      security: []
+      responses:
+        '200':
+          description: Token dùng cho header X-CSRF-TOKEN. Tải lại token sau đăng nhập và đăng xuất.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [token, headerName]
+                properties:
+                  token: { type: string }
+                  headerName: { type: string }
+  /auth/register:
+    post:
+      operationId: register
+      security: []
+      parameters:
+        - $ref: '#/components/parameters/csrf'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [displayName, email, password]
+              properties:
+                displayName: { type: string, minLength: 1, maxLength: 80 }
+                email: { type: string, format: email, maxLength: 254 }
+                password: { type: string, minLength: 10, maxLength: 72, description: Tối đa 72 byte UTF-8. }
+      responses:
+        '201':
+          description: Đã tạo tài khoản LEARNER, chưa đăng nhập. Gọi login tiếp theo.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/User' }
+        '400': { $ref: '#/components/responses/Invalid' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '409': { $ref: '#/components/responses/Conflict' }
+  /auth/login:
+    post:
+      operationId: login
+      security: []
+      parameters:
+        - $ref: '#/components/parameters/csrf'
+      requestBody:
+        required: true
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required: [email, password]
+              properties:
+                email: { type: string }
+                password: { type: string }
+      responses:
+        '200':
+          description: Đã tạo phiên, cookie LUMA_SESSION HttpOnly. Gọi GET /me để lấy hồ sơ.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [authenticated]
+                properties:
+                  authenticated: { type: boolean }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+  /auth/logout:
+    post:
+      operationId: logout
+      parameters:
+        - $ref: '#/components/parameters/csrf'
+      responses:
+        '204': { description: Phiên đã bị xóa. Xóa cache phía React và lấy lại CSRF khi cần. }
+        '403': { $ref: '#/components/responses/Forbidden' }
+  /me:
+    get:
+      operationId: getMe
+      responses:
+        '200':
+          description: Hồ sơ tài khoản đang đăng nhập.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/User' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+  /me/preferences:
+    patch:
+      operationId: updatePreferences
+      parameters:
+        - $ref: '#/components/parameters/csrf'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/PreferencesPatch' }
+      responses:
+        '200':
+          description: Hồ sơ cùng version mới. Dữ liệu tùy chọn không gửi lên được giữ nguyên.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/User' }
+        '400': { $ref: '#/components/responses/Invalid' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '409': { $ref: '#/components/responses/Conflict' }
+  /admin/status:
+    get:
+      operationId: getAdminStatus
+      responses:
+        '200':
+          description: Chỉ ADMIN được truy cập.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [role]
+                properties:
+                  role: { type: string, enum: [ADMIN] }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+  /editor/status:
+    get:
+      operationId: getEditorStatus
+      responses:
+        '200':
+          description: EDITOR hoặc ADMIN được truy cập.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [role]
+                properties:
+                  role: { type: string, enum: [EDITOR] }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+  /topics: {"get":{"operationId":"getTopics","description":"","security":[],"parameters":[],"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"type":"array","items":{"$ref":"#/components/schemas/CatalogTaxon"}}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /tags: {"get":{"operationId":"getTags","description":"","security":[],"parameters":[],"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"type":"array","items":{"$ref":"#/components/schemas/CatalogTaxon"}}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /lessons: {"get":{"operationId":"getLessons","description":"Chỉ trả bản đang xuất bản của bài chưa lưu trữ. cursor là offset dạng số. Mỗi bài xuất hiện một lần khi có nhiều thẻ.","security":[],"parameters":[{"name":"q","in":"query","schema":{"type":"string","maxLength":100}},{"name":"level","in":"query","schema":{"type":"string","enum":["A1","A2","B1","B2","C1","C2"]}},{"name":"topic","in":"query","schema":{"type":"string"}},{"name":"tag","in":"query","schema":{"type":"string"}},{"name":"mode","in":"query","schema":{"type":"string","enum":["dictation","shadowing"]}},{"name":"tier","in":"query","schema":{"type":"string","enum":["FREE","PLUS"]}},{"name":"sort","in":"query","schema":{"type":"string","enum":["newest","shortest","title"],"default":"newest"}},{"name":"cursor","in":"query","schema":{"type":"integer","minimum":0,"maximum":1000000,"default":0}},{"name":"limit","in":"query","schema":{"type":"integer","minimum":1,"maximum":24,"default":12}},{"name":"duration","in":"query","schema":{"type":"string","enum":["under-5","5-10","over-10"]},"description":"Lọc thời lượng: dưới 5 phút, từ 5 đến dưới 10 phút, từ 10 phút."},{"name":"ids","in":"query","schema":{"type":"string","maxLength":1900},"description":"Tối đa 50 UUID phân cách dấu phẩy, dùng chọn các bài đã lưu trên thiết bị. Vẫn áp dụng quyền nội dung và trạng thái xuất bản."}],"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogPage"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /lessons/{slug}: {"get":{"operationId":"getLesson","description":"Mặc định trả chi tiết thư viện. mode=dictation yêu cầu đăng nhập, chỉ trả StudyLesson với mốc câu và độ dài từ, không trả lời giải.","security":[],"parameters":[{"name":"slug","in":"path","required":true,"schema":{"type":"string"}},{"name":"mode","in":"query","schema":{"type":"string","enum":["dictation"]}}],"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"oneOf":[{"$ref":"#/components/schemas/CatalogDetail"},{"$ref":"#/components/schemas/StudyLesson"}]}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /editor/lessons: {"get":{"operationId":"getEditorLessons","description":"","security":[{"session":[]}],"parameters":[],"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"type":"array","items":{"$ref":"#/components/schemas/CatalogEditorRow"}}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}},"post":{"operationId":"createLessonDraft","description":"EDITOR hoặc ADMIN. Tạo bài và bản nháp đầu tiên trong cùng transaction.","security":[{"session":[]}],"parameters":[{"$ref":"#/components/parameters/csrf"}],"requestBody":{"required":true,"content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogDraft"}}}},"responses":{"201":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogEditorDetail"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /editor/revisions/{id}: {"get":{"operationId":"getEditorialRevision","description":"","security":[{"session":[]}],"parameters":[{"name":"id","in":"path","required":true,"schema":{"type":"string","format":"uuid"}}],"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogEditorDetail"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}},"put":{"operationId":"saveLessonDraft","description":"Chỉ sửa DRAFT. Gửi version mới nhất. Slug giữ cố định. Bản PUBLISHED bất biến.","security":[{"session":[]}],"parameters":[{"name":"id","in":"path","required":true,"schema":{"type":"string","format":"uuid"}},{"$ref":"#/components/parameters/csrf"}],"requestBody":{"required":true,"content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogDraft"}}}},"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogEditorDetail"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /editor/revisions/{id}/publish: {"post":{"operationId":"publishLessonRevision","description":"Kiểm tra mô tả, bìa, chủ đề, nguồn/quyền, media, phụ đề/dịch, mốc không chồng lấn và trong thời lượng. Đổi phiên bản hiển thị bằng transaction.","security":[{"session":[]}],"parameters":[{"name":"id","in":"path","required":true,"schema":{"type":"string","format":"uuid"}},{"$ref":"#/components/parameters/csrf"}],"requestBody":{"required":true,"content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogVersion"}}}},"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogEditorDetail"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /editor/lessons/{id}/revisions: {"post":{"operationId":"createLessonRevision","description":"Clone bản đang xuất bản thành DRAFT mới. Mỗi bài tối đa một DRAFT.","security":[{"session":[]}],"parameters":[{"name":"id","in":"path","required":true,"schema":{"type":"string","format":"uuid"}},{"$ref":"#/components/parameters/csrf"}],"requestBody":{"required":true,"content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogBaseRevision"}}}},"responses":{"201":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogEditorDetail"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /editor/lessons/{id}/archive: {"post":{"operationId":"archiveLesson","description":"","security":[{"session":[]}],"parameters":[{"name":"id","in":"path","required":true,"schema":{"type":"string","format":"uuid"}},{"$ref":"#/components/parameters/csrf"}],"requestBody":{"required":true,"content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogVersion"}}}},"responses":{"204":{"description":"Thành công."},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /editor/lessons/{id}/restore: {"post":{"operationId":"restoreLesson","description":"","security":[{"session":[]}],"parameters":[{"name":"id","in":"path","required":true,"schema":{"type":"string","format":"uuid"}},{"$ref":"#/components/parameters/csrf"}],"requestBody":{"required":true,"content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogVersion"}}}},"responses":{"204":{"description":"Thành công."},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /editor/topics: {"post":{"operationId":"createCatalogTopic","description":"","security":[{"session":[]}],"parameters":[{"$ref":"#/components/parameters/csrf"}],"requestBody":{"required":true,"content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogTaxonInput"}}}},"responses":{"201":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogTaxon"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /editor/tags: {"post":{"operationId":"createCatalogTag","description":"","security":[{"session":[]}],"parameters":[{"$ref":"#/components/parameters/csrf"}],"requestBody":{"required":true,"content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogTaxonInput"}}}},"responses":{"201":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/CatalogTaxon"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy học liệu hoặc học liệu chưa được xuất bản.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /sessions: {"post":{"operationId":"openStudy","description":"Mở hoặc tiếp tục phiên theo bản phát hành đã lưu. Khóa mở phiên riêng theo tài khoản.","parameters":[{"$ref":"#/components/parameters/csrf"}],"requestBody":{"required":true,"content":{"application/json":{"schema":{"$ref":"#/components/schemas/StudyOpen"}}}},"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/StudySession"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy bài hoặc phiên của học viên.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /sessions/{id}: {"get":{"operationId":"readStudy","description":"Đọc phiên của chính mình. cursor là số câu tính từ 1.","parameters":[{"name":"id","in":"path","required":true,"schema":{"type":"string","format":"uuid"}}],"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/StudySession"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy bài hoặc phiên của học viên.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /sessions/{id}/attempts: {"post":{"operationId":"submitDictation","description":"Gửi lại cùng clientKey và nội dung trả kết quả cũ. Đổi nội dung với khóa cũ trả 409. Vị trí từ tính từ 0.","parameters":[{"$ref":"#/components/parameters/csrf"},{"name":"id","in":"path","required":true,"schema":{"type":"string","format":"uuid"}}],"requestBody":{"required":true,"content":{"application/json":{"schema":{"$ref":"#/components/schemas/StudySubmit"}}}},"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/StudyResult"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy bài hoặc phiên của học viên.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /sessions/{id}/hints: {"post":{"operationId":"revealWord","description":"Mở một từ cho lần thử hiện hành. Mỗi vị trí chỉ tính một lần.","parameters":[{"$ref":"#/components/parameters/csrf"},{"name":"id","in":"path","required":true,"schema":{"type":"string","format":"uuid"}}],"requestBody":{"required":true,"content":{"application/json":{"schema":{"$ref":"#/components/schemas/StudyHintRequest"}}}},"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/StudyHint"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy bài hoặc phiên của học viên.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+  /sessions/{id}/note: {"put":{"operationId":"saveStudyNote","description":"Ghi chú riêng theo người và câu. Để trống để xóa.","parameters":[{"$ref":"#/components/parameters/csrf"},{"name":"id","in":"path","required":true,"schema":{"type":"string","format":"uuid"}}],"requestBody":{"required":true,"content":{"application/json":{"schema":{"$ref":"#/components/schemas/StudyNote"}}}},"responses":{"200":{"description":"Thành công.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/StudyNote"}}}},"400":{"$ref":"#/components/responses/Invalid"},"401":{"$ref":"#/components/responses/Unauthorized"},"403":{"$ref":"#/components/responses/Forbidden"},"404":{"description":"Không tìm thấy bài hoặc phiên của học viên.","content":{"application/json":{"schema":{"$ref":"#/components/schemas/Error"}}}},"409":{"$ref":"#/components/responses/Conflict"}}}}
+components:
+  securitySchemes:
+    session: { type: apiKey, in: cookie, name: LUMA_SESSION }
+  parameters:
+    csrf:
+      in: header
+      name: X-CSRF-TOKEN
+      required: true
+      schema: { type: string }
+  schemas:
+    StudyOpen: {"type":"object","required":["lessonId","revisionId","mode","resume","clientKey"],"properties":{"lessonId":{"type":"string","format":"uuid"},"revisionId":{"type":"string","format":"uuid"},"mode":{"type":"string","enum":["dictation"]},"resume":{"type":"boolean"},"clientKey":{"type":"string","minLength":1,"maxLength":100}}}
+    StudyCue: {"type":"object","required":["id","seq","startMs","endMs","speaker","wordLengths"],"properties":{"id":{"type":"string","format":"uuid"},"seq":{"type":"integer"},"startMs":{"type":"integer"},"endMs":{"type":"integer"},"speaker":{"type":"string"},"wordLengths":{"type":"array","items":{"type":"integer"}}}}
+    StudyLesson: {"type":"object","required":["lessonId","revisionId","slug","title","cefr","coverUrl","media","segments"],"properties":{"lessonId":{"type":"string","format":"uuid"},"revisionId":{"type":"string","format":"uuid"},"slug":{"type":"string"},"title":{"type":"string"},"cefr":{"type":"string"},"coverUrl":{"type":"string"},"media":{"$ref":"#/components/schemas/CatalogMedia"},"segments":{"type":"array","items":{"$ref":"#/components/schemas/StudyCue"}}}}
+    StudySubmit: {"type":"object","required":["segmentId","answer","revealedIndices","clientKey"],"properties":{"segmentId":{"type":"string","format":"uuid"},"answer":{"type":"string","minLength":1,"maxLength":3000},"revealedIndices":{"type":"array","items":{"type":"integer","minimum":0}},"clientKey":{"type":"string","minLength":1,"maxLength":100},"durationMs":{"type":"integer","minimum":0,"maximum":86400000}}}
+    StudyHintRequest: {"type":"object","required":["segmentId","index"],"properties":{"segmentId":{"type":"string","format":"uuid"},"index":{"type":"integer","minimum":0}}}
+    StudyHint: {"type":"object","required":["segmentId","index","word"],"properties":{"segmentId":{"type":"string","format":"uuid"},"index":{"type":"integer"},"word":{"type":"string"}}}
+    StudyNote: {"type":"object","required":["segmentId","body"],"properties":{"segmentId":{"type":"string","format":"uuid"},"body":{"type":"string","maxLength":3000}}}
+    StudyChange: {"type":"object","required":["kind","index","inputIndex","word","typed"],"properties":{"kind":{"type":"string","enum":["correct","missing","extra","wrong","hint"]},"index":{"type":"integer"},"inputIndex":{"type":"integer"},"word":{"type":"string"},"typed":{"type":"string"}}}
+    StudyResult: {"type":"object","required":["id","segmentId","score","formula","answer","reference","translationVi","revealedIndices","diff","missing","done","total","progressPct"],"properties":{"id":{"type":"string","format":"uuid"},"segmentId":{"type":"string","format":"uuid"},"score":{"type":"integer"},"formula":{"type":"string"},"answer":{"type":"string"},"reference":{"type":"string"},"translationVi":{"type":"string"},"revealedIndices":{"type":"array","items":{"type":"integer","minimum":0}},"diff":{"type":"array","items":{"$ref":"#/components/schemas/StudyChange"}},"missing":{"type":"array","items":{"type":"object","required":["index","word"],"properties":{"index":{"type":"integer"},"word":{"type":"string"}}}},"done":{"type":"integer"},"total":{"type":"integer"},"progressPct":{"type":"integer"}}}
+    StudyScore: {"type":"object","required":["segmentId","first","best","count","latest"],"properties":{"segmentId":{"type":"string","format":"uuid"},"first":{"type":"integer"},"best":{"type":"integer"},"count":{"type":"integer"},"latest":{"$ref":"#/components/schemas/StudyResult"}}}
+    StudySession: {"type":"object","required":["sessionId","lesson","mode","cursor","done","total","progressPct","scores","hints","notes"],"properties":{"sessionId":{"type":"string","format":"uuid"},"lesson":{"$ref":"#/components/schemas/StudyLesson"},"mode":{"type":"string","enum":["dictation"]},"cursor":{"type":"integer"},"done":{"type":"integer"},"total":{"type":"integer"},"progressPct":{"type":"integer"},"scores":{"type":"array","items":{"$ref":"#/components/schemas/StudyScore"}},"hints":{"type":"array","items":{"$ref":"#/components/schemas/StudyHint"}},"notes":{"type":"array","items":{"$ref":"#/components/schemas/StudyNote"}}}}
+    Preferences:
+      type: object
+      required: [version, locale, translationLocale, timezone, cefr, goal, dailyMinutes, onboardingCompleted]
+      properties:
+        version: { type: integer, format: int64 }
+        locale: { type: string, enum: [vi, en] }
+        translationLocale: { type: string, enum: [vi, en] }
+        timezone: { type: string, description: IANA timezone được Java ZoneId chấp nhận. }
+        cefr: { type: string, enum: [A1, A2, B1, B2, C1, C2] }
+        goal: { type: string, enum: [COMMUNICATION, WORK, TRAVEL, IELTS, TOEIC] }
+        dailyMinutes: { type: integer, enum: [10, 15, 20, 30, 45, 60] }
+        onboardingCompleted: { type: boolean }
+    PreferencesPatch:
+      type: object
+      required: [version]
+      properties:
+        version: { type: integer, format: int64 }
+        displayName: { type: string, minLength: 1, maxLength: 80 }
+        locale: { type: string, enum: [vi, en] }
+        translationLocale: { type: string, enum: [vi, en] }
+        timezone: { type: string, maxLength: 80 }
+        cefr: { type: string, enum: [A1, A2, B1, B2, C1, C2] }
+        goal: { type: string, enum: [COMMUNICATION, WORK, TRAVEL, IELTS, TOEIC] }
+        dailyMinutes: { type: integer, enum: [10, 15, 20, 30, 45, 60] }
+        onboardingCompleted: { type: boolean }
+    User:
+      type: object
+      required: [id, displayName, email, roles, preferences]
+      properties:
+        id: { type: string, format: uuid }
+        displayName: { type: string }
+        email: { type: string, format: email }
+        roles:
+          type: array
+          items: { type: string, enum: [LEARNER, EDITOR, ADMIN] }
+        preferences: { $ref: '#/components/schemas/Preferences' }
+    CatalogTaxon: {"type":"object","required":["id","slug","title","description","lessonCount"],"properties":{"id":{"type":"string","format":"uuid"},"slug":{"type":"string"},"title":{"type":"string"},"description":{"type":"string"},"lessonCount":{"type":"integer"}}}
+    CatalogTaxonInput: {"type":"object","required":["slug","title","description"],"properties":{"slug":{"type":"string","pattern":"^[a-z0-9]+(?:-[a-z0-9]+)*$","maxLength":100},"title":{"type":"string","minLength":1,"maxLength":100},"description":{"type":"string","maxLength":500}}}
+    CatalogMedia: {"type":"object","required":["kind","url","durationMs","sourceNote"],"properties":{"kind":{"type":"string","enum":["audio","video"]},"url":{"type":"string","maxLength":2000,"description":"HTTPS, hoặc /media/{fileName} có sẵn. Không tải nội dung từ URL về server."},"durationMs":{"type":"integer","minimum":0,"maximum":14400000},"sourceNote":{"type":"string","maxLength":1500}}}
+    CatalogSegmentInput: {"type":"object","required":["startMs","endMs","textEn","translationVi","speaker"],"properties":{"startMs":{"type":"integer","minimum":0},"endMs":{"type":"integer","minimum":0},"textEn":{"type":"string","minLength":1,"maxLength":3000},"translationVi":{"type":"string","maxLength":3000},"speaker":{"type":"string","maxLength":100}}}
+    CatalogDraft: {"type":"object","required":["slug","title","summary","cefr","tier","coverUrl","modes","topicSlugs","tagSlugs","media","segments","version"],"properties":{"slug":{"type":"string","maxLength":120,"pattern":"^[a-z0-9]+(?:-[a-z0-9]+)*$"},"title":{"type":"string","minLength":1,"maxLength":160},"summary":{"type":"string","maxLength":1200},"cefr":{"type":"string","enum":["A1","A2","B1","B2","C1","C2"]},"tier":{"type":"string","enum":["FREE","PLUS"]},"coverUrl":{"type":"string","maxLength":2000},"modes":{"type":"array","items":{"type":"string","enum":["dictation","shadowing"]},"minItems":1,"maxItems":2},"topicSlugs":{"type":"array","items":{"type":"string"},"maxItems":20},"tagSlugs":{"type":"array","items":{"type":"string"},"maxItems":30},"media":{"$ref":"#/components/schemas/CatalogMedia"},"segments":{"type":"array","items":{"$ref":"#/components/schemas/CatalogSegmentInput"},"maxItems":500},"version":{"type":"integer","format":"int64","minimum":0}}}
+    CatalogCard: {"type":"object","required":["id","slug","revisionId","title","summary","cefr","tier","coverUrl","durationMs","segmentCount","modes","locked","topicSlugs"],"properties":{"id":{"type":"string","format":"uuid"},"slug":{"type":"string"},"revisionId":{"type":"string","format":"uuid"},"title":{"type":"string"},"summary":{"type":"string"},"cefr":{"type":"string","enum":["A1","A2","B1","B2","C1","C2"]},"tier":{"type":"string","enum":["FREE","PLUS"]},"coverUrl":{"type":"string"},"durationMs":{"type":"integer"},"segmentCount":{"type":"integer"},"modes":{"type":"array","items":{"type":"string","enum":["dictation","shadowing"]}},"locked":{"type":"boolean"},"topicSlugs":{"type":"array","items":{"type":"string"}}}}
+    CatalogPage: {"type":"object","required":["items","nextCursor","hasMore","total"],"properties":{"items":{"type":"array","items":{"$ref":"#/components/schemas/CatalogCard"}},"nextCursor":{"anyOf":[{"type":"string"},{"type":"null"}]},"hasMore":{"type":"boolean"},"total":{"type":"integer"}}}
+    CatalogSegment: {"allOf":[{"$ref":"#/components/schemas/CatalogSegmentInput"},{"type":"object","required":["id","seq"],"properties":{"id":{"type":"string","format":"uuid"},"seq":{"type":"integer"}}}]}
+    CatalogDetail: {"type":"object","required":["lesson","revisionNo","media","segments","topics","tags","lockReason"],"properties":{"lesson":{"$ref":"#/components/schemas/CatalogCard"},"revisionNo":{"type":"integer"},"media":{"anyOf":[{"$ref":"#/components/schemas/CatalogMedia"},{"type":"null"}]},"segments":{"type":"array","items":{"$ref":"#/components/schemas/CatalogSegment"}},"topics":{"type":"array","items":{"$ref":"#/components/schemas/CatalogTaxon"}},"tags":{"type":"array","items":{"$ref":"#/components/schemas/CatalogTaxon"}},"lockReason":{"anyOf":[{"type":"string"},{"type":"null"}]}}}
+    CatalogEditorRow: {"type":"object","required":["id","slug","title","cefr","tier","archived","publishedRevisionId","draftRevisionId","version","revisionNo"],"properties":{"id":{"type":"string","format":"uuid"},"slug":{"type":"string"},"title":{"type":"string"},"cefr":{"type":"string","enum":["A1","A2","B1","B2","C1","C2"]},"tier":{"type":"string","enum":["FREE","PLUS"]},"archived":{"type":"boolean"},"publishedRevisionId":{"anyOf":[{"type":"string","format":"uuid"},{"type":"null"}]},"draftRevisionId":{"anyOf":[{"type":"string","format":"uuid"},{"type":"null"}]},"version":{"type":"integer"},"revisionNo":{"type":"integer"}}}
+    CatalogEditorDetail: {"type":"object","required":["lessonId","slug","revisionId","revisionNo","status","archived","lessonVersion","draft"],"properties":{"lessonId":{"type":"string","format":"uuid"},"slug":{"type":"string"},"revisionId":{"type":"string","format":"uuid"},"revisionNo":{"type":"integer"},"status":{"type":"string","enum":["DRAFT","PUBLISHED"]},"archived":{"type":"boolean"},"lessonVersion":{"type":"integer"},"draft":{"$ref":"#/components/schemas/CatalogDraft"}}}
+    CatalogVersion: {"type":"object","required":["version"],"properties":{"version":{"type":"integer","minimum":0}}}
+    CatalogBaseRevision: {"type":"object","required":["baseRevisionId"],"properties":{"baseRevisionId":{"type":"string","format":"uuid"}}}
+    Error:
+      type: object
+      required: [code, message, fields]
+      properties:
+        code: { type: string }
+        message: { type: string }
+        fields:
+          type: object
+          additionalProperties: { type: string }
+  responses:
+    Invalid:
+      description: Dữ liệu không hợp lệ.
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+    Unauthorized:
+      description: Chưa đăng nhập hoặc thông tin đăng nhập sai.
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+    Forbidden:
+      description: Thiếu quyền hoặc token CSRF không hợp lệ.
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+    Conflict:
+      description: Email trùng, phiên bản cũ, câu khác phiên bản hoặc khóa đã dùng với nội dung khác.
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }

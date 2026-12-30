@@ -1,0 +1,107 @@
+{
+  "id": "code",
+  "title": "Mã kích hoạt",
+  "width": 556,
+  "height": 340,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 456,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Kích hoạt Fish Plus",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 502,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "price",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 492,
+      "h": 21,
+      "col": "#607482",
+      "text": "Nhập mã được cấp để kiểm tra thời hạn gói.",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "input",
+      "x": 32,
+      "y": 129,
+      "w": 492,
+      "h": 48,
+      "name": "Ô nhập / Mã kích hoạt",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 14.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / ticket",
+          "ic": "ticket",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 13,
+          "w": 432,
+          "h": 21,
+          "col": "#607482",
+          "text": "Mã kích hoạt",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 249,
+      "w": 492,
+      "h": 44,
+      "name": "Nút / Kiểm tra mã",
+      "to": "pay",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 201,
+          "y": 11.5,
+          "w": 90,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Kiểm tra mã",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

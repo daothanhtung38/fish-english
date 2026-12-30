@@ -1,0 +1,177 @@
+{
+  "id": "compose",
+  "title": "Viết bài mới",
+  "width": 635,
+  "height": 550,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 535,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Chia sẻ với cộng đồng",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 581,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "community",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 571,
+      "h": 21,
+      "col": "#607482",
+      "text": "Tác giả    Tùng Đào    •    Hiển thị công khai",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "input",
+      "x": 32,
+      "y": 120,
+      "w": 571,
+      "h": 48,
+      "name": "Ô nhập / Góc chia sẻ",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 14.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / hash",
+          "ic": "hash",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 13,
+          "w": 511,
+          "h": 21,
+          "col": "#607482",
+          "text": "Góc chia sẻ",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "input",
+      "x": 32,
+      "y": 184,
+      "w": 571,
+      "h": 48,
+      "name": "Ô nhập / Tiêu đề bài viết",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 16,
+          "y": 13,
+          "w": 541,
+          "h": 21,
+          "col": "#607482",
+          "text": "Tiêu đề bài viết",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 32,
+      "y": 250,
+      "w": 571,
+      "h": 153,
+      "name": "Soạn bài",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 11
+    },
+    {
+      "type": "text",
+      "x": 48,
+      "y": 268,
+      "w": 187,
+      "h": 21,
+      "col": "#607482",
+      "text": "Bạn muốn chia sẻ điều gì?",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "icon",
+      "x": 48,
+      "y": 362,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / image",
+      "ic": "image",
+      "col": "#1d4060"
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 447,
+      "w": 571,
+      "h": 44,
+      "name": "Nút / Đăng bài",
+      "to": "post",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 238,
+          "y": 13,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / send",
+          "ic": "send",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 264,
+          "y": 11.5,
+          "w": 69,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Đăng bài",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

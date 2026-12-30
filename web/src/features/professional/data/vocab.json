@@ -1,0 +1,1205 @@
+{
+  "id": "vocab",
+  "title": "Từ vựng",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Từ vựng",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Lưu từ khi xem bài, học theo bộ thẻ và ôn trước khi quên.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Sổ tay của tôi",
+      "to": "notebook",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 35.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 61.5,
+          "y": 12.5,
+          "w": 103,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Sổ tay của tôi",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 103,
+      "w": 74,
+      "h": 40,
+      "name": "Nút / Tất cả",
+      "to": "vocab",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 46,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Tất cả",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 83,
+      "y": 103,
+      "w": 82,
+      "h": 40,
+      "name": "Nút / A1 – A2",
+      "to": "deck",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 54,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "A1 – A2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 174,
+      "y": 103,
+      "w": 81,
+      "h": 40,
+      "name": "Nút / B1 – B2",
+      "to": "deck",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 53,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "B1 – B2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 264,
+      "y": 103,
+      "w": 69,
+      "h": 40,
+      "name": "Nút / IELTS",
+      "to": "deck",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 41,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "IELTS",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 342,
+      "y": 103,
+      "w": 74,
+      "h": 40,
+      "name": "Nút / TOEIC",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 46,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "TOEIC",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 425,
+      "y": 103,
+      "w": 105,
+      "h": 40,
+      "name": "Nút / Cộng đồng",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 77,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Cộng đồng",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "input",
+      "x": 782,
+      "y": 100,
+      "w": 342,
+      "h": 46,
+      "name": "Ô nhập / Tìm kiếm trong danh sách",
+      "to": "deck",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 13.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / search",
+          "ic": "search",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 12,
+          "w": 282,
+          "h": 21,
+          "col": "#607482",
+          "text": "Tìm kiếm trong danh sách",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 178,
+      "w": 360,
+      "h": 210,
+      "name": "Giao tiếp hằng ngày",
+      "to": "deck",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 22,
+          "y": 21,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu messages-square",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / messages-square",
+              "ic": "messages-square",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 326 thẻ",
+          "bg": "#e8f5f7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#1d4060",
+              "text": "326 thẻ",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Giao tiếp hằng ngày",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "5 nhóm đã học   •   A1 – A2",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        },
+        {
+          "type": "progress",
+          "x": 22,
+          "y": 178,
+          "w": 236,
+          "h": 7,
+          "name": "Tiến độ 56%",
+          "bg": "#e3eaec",
+          "r": 7,
+          "children": [
+            {
+              "type": "block",
+              "x": 0,
+              "y": 0,
+              "w": 132,
+              "h": 7,
+              "name": "Đã hoàn thành",
+              "bg": "#1d4060",
+              "r": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 382,
+      "y": 178,
+      "w": 360,
+      "h": 210,
+      "name": "IELTS theo chủ đề",
+      "to": "deck",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 22,
+          "y": 21,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu graduation-cap",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / graduation-cap",
+              "ic": "graduation-cap",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 600 thẻ",
+          "bg": "#e6f0f2",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#267886",
+              "text": "600 thẻ",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "IELTS theo chủ đề",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Học thuật và môi trường",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        },
+        {
+          "type": "progress",
+          "x": 22,
+          "y": 178,
+          "w": 236,
+          "h": 7,
+          "name": "Tiến độ 24%",
+          "bg": "#e3eaec",
+          "r": 7,
+          "children": [
+            {
+              "type": "block",
+              "x": 0,
+              "y": 0,
+              "w": 57,
+              "h": 7,
+              "name": "Đã hoàn thành",
+              "bg": "#1d4060",
+              "r": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 764,
+      "y": 178,
+      "w": 360,
+      "h": 210,
+      "name": "TOEIC thiết yếu",
+      "to": "deck",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 22,
+          "y": 21,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu briefcase-business",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / briefcase-business",
+              "ic": "briefcase-business",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 622 thẻ",
+          "bg": "#F8F1E6",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#8F561D",
+              "text": "622 thẻ",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "TOEIC thiết yếu",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Họp, lịch hẹn, email",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        },
+        {
+          "type": "progress",
+          "x": 22,
+          "y": 178,
+          "w": 236,
+          "h": 7,
+          "name": "Tiến độ 73%",
+          "bg": "#e3eaec",
+          "r": 7,
+          "children": [
+            {
+              "type": "block",
+              "x": 0,
+              "y": 0,
+              "w": 172,
+              "h": 7,
+              "name": "Đã hoàn thành",
+              "bg": "#1d4060",
+              "r": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 408,
+      "w": 360,
+      "h": 210,
+      "name": "Cụm động từ",
+      "to": "deck",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 22,
+          "y": 21,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu clapperboard",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / clapperboard",
+              "ic": "clapperboard",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 220 thẻ",
+          "bg": "#EBF1F6",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#365A70",
+              "text": "220 thẻ",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Cụm động từ",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Từ phim và hội thoại",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 382,
+      "y": 408,
+      "w": 360,
+      "h": 210,
+      "name": "Du lịch tự túc",
+      "to": "deck",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 22,
+          "y": 21,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu luggage",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / luggage",
+              "ic": "luggage",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 144 thẻ",
+          "bg": "#FCECE7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#AB463B",
+              "text": "144 thẻ",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Du lịch tự túc",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Sân bay và khách sạn",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 764,
+      "y": 408,
+      "w": 360,
+      "h": 210,
+      "name": "Oxford cơ bản",
+      "to": "deck",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 22,
+          "y": 21,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu book-open",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / book-open",
+              "ic": "book-open",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 759 thẻ",
+          "bg": "#e8f5f7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#1d4060",
+              "text": "759 thẻ",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Oxford cơ bản",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Từ hay gặp ở trình độ A1",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 638,
+      "w": 360,
+      "h": 210,
+      "name": "Bộ thẻ cộng đồng",
+      "to": "decks",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 22,
+          "y": 21,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu users",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / users",
+              "ic": "users",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 82 bộ",
+          "bg": "#e6f0f2",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#267886",
+              "text": "82 bộ",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Bộ thẻ cộng đồng",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Bộ từ được chia sẻ nhiều",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 382,
+      "y": 638,
+      "w": 360,
+      "h": 210,
+      "name": "Chơi để nhớ",
+      "to": "games",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 22,
+          "y": 21,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu gamepad-2",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / gamepad-2",
+              "ic": "gamepad-2",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 11 trò",
+          "bg": "#F8F1E6",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#8F561D",
+              "text": "11 trò",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Chơi để nhớ",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Luyện phản xạ với từ đã học",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 764,
+      "y": 638,
+      "w": 360,
+      "h": 210,
+      "name": "Từ của tôi",
+      "to": "notebook",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 22,
+          "y": 21,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu notebook",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / notebook",
+              "ic": "notebook",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 239,
+          "y": 26,
+          "w": 99,
+          "h": 26,
+          "name": "Nhãn / 128 từ",
+          "bg": "#EBF1F6",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 91,
+              "h": 18,
+              "col": "#365A70",
+              "text": "128 từ",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 98,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Từ của tôi",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 22,
+          "y": 135,
+          "w": 316,
+          "h": 21,
+          "col": "#607482",
+          "text": "Ôn cả câu và nguồn bài học",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 309,
+          "y": 172,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-up-right",
+          "ic": "arrow-up-right",
+          "col": "#1d4060"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1891 @@
+{
+  "id": "examRead",
+  "title": "Thi đọc",
+  "width": 1440,
+  "height": 1024,
+  "blocks": [
+    {
+      "type": "block",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 89,
+      "name": "Thanh thi thử",
+      "bg": "#FFFFFF",
+      "children": [
+        {
+          "type": "block",
+          "x": 38,
+          "y": 22,
+          "w": 188,
+          "h": 48,
+          "name": "Fish English",
+          "to": "home",
+          "children": [
+            {
+              "type": "icon",
+              "x": 4,
+              "y": 2,
+              "w": 48,
+              "h": 43.2,
+              "name": "Tranh / openBook",
+              "ic": "@openBook",
+              "col": "#21303d"
+            },
+            {
+              "type": "text",
+              "x": 59,
+              "y": -0.5,
+              "w": 80,
+              "h": 42,
+              "col": "#163853",
+              "text": "study",
+              "size": 32,
+              "weight": 900,
+              "align": "left",
+              "line": 42
+            },
+            {
+              "type": "icon",
+              "x": 140,
+              "y": 3,
+              "w": 24,
+              "h": 24,
+              "name": "Tranh / flower",
+              "ic": "@flower",
+              "col": "#21303d"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 282,
+          "y": 31,
+          "w": 259,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "IELTS Reading   /   Passage 1",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "icon",
+          "x": 904,
+          "y": 33,
+          "w": 23,
+          "h": 23,
+          "name": "Icon / timer",
+          "ic": "timer",
+          "col": "#AB463B"
+        },
+        {
+          "type": "text",
+          "x": 942,
+          "y": 30,
+          "w": 91,
+          "h": 29,
+          "col": "#AB463B",
+          "text": "00:51:18",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "button",
+          "x": 1065,
+          "y": 21,
+          "w": 158,
+          "h": 44,
+          "name": "Nút / Tạm dừng",
+          "to": "pause",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 29,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / pause",
+              "ic": "pause",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 55,
+              "y": 11.5,
+              "w": 74,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Tạm dừng",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 1236,
+          "y": 21,
+          "w": 163,
+          "h": 44,
+          "name": "Nút / Nộp bài",
+          "to": "submit",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 38.5,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / check",
+              "ic": "check",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 64.5,
+              "y": 11.5,
+              "w": 60,
+              "h": 21,
+              "col": "#FFFFFF",
+              "text": "Nộp bài",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 35,
+      "y": 123,
+      "w": 627,
+      "h": 851,
+      "name": "Ngữ liệu",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "badge",
+          "x": 27,
+          "y": 28,
+          "w": 149,
+          "h": 26,
+          "name": "Nhãn / READING    /    01 – 13",
+          "bg": "#e8f5f7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 141,
+              "h": 18,
+              "col": "#1d4060",
+              "text": "READING    /    01 – 13",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 96,
+          "w": 380,
+          "h": 40,
+          "col": "#1d4060",
+          "text": "The changing public library",
+          "size": 27,
+          "weight": 700,
+          "align": "left",
+          "line": 40
+        },
+        {
+          "type": "text",
+          "x": 30,
+          "y": 166,
+          "w": 565,
+          "h": 416,
+          "col": "#1d4060",
+          "text": "A    A few years ago, visitors came to the library to borrow\nbooks and read quietly. Now they come to record a podcast,\njoin a discussion or learn a new language.\n\nB    When the town council first proposed a recording studio,\nsome residents worried that music would interrupt readers.\nThe team installed a soundproof room on the ground floor\nand kept a separate reading area upstairs.\n\nC    The library now runs workshops on three evenings each\nweek. Students and retired teachers work together to record\nlocal history. A volunteer helps them edit the recordings\nso that other people can hear their stories.",
+          "size": 17,
+          "weight": 400,
+          "align": "left",
+          "line": 32
+        },
+        {
+          "type": "button",
+          "x": 28,
+          "y": 673,
+          "w": 188,
+          "h": 44,
+          "name": "Nút / Tô sáng đoạn",
+          "to": "examRead",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 31,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / highlighter",
+              "ic": "highlighter",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 57,
+              "y": 11.5,
+              "w": 100,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Tô sáng đoạn",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 27,
+          "y": 775,
+          "w": 172,
+          "h": 44,
+          "name": "Nút / Phần trước",
+          "to": "test",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 31.5,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / arrow-left",
+              "ic": "arrow-left",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 57.5,
+              "y": 11.5,
+              "w": 83,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Phần trước",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 412,
+          "y": 775,
+          "w": 185,
+          "h": 44,
+          "name": "Nút / Phần sau",
+          "to": "submit",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 45,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 71,
+              "y": 11.5,
+              "w": 69,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Phần sau",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 682,
+      "y": 123,
+      "w": 450,
+      "h": 851,
+      "name": "Trả lời",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 23,
+          "y": 28,
+          "w": 72,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "Câu 01",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "icon",
+          "x": 398,
+          "y": 29,
+          "w": 21,
+          "h": 21,
+          "name": "Icon / flag",
+          "ic": "flag",
+          "col": "#8F561D"
+        },
+        {
+          "type": "text",
+          "x": 23,
+          "y": 91,
+          "w": 322,
+          "h": 62,
+          "col": "#1d4060",
+          "text": "Why was the recording studio\nsoundproofed?",
+          "size": 21,
+          "weight": 600,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "choice",
+          "x": 22,
+          "y": 208,
+          "w": 404,
+          "h": 60,
+          "name": "Đáp án To protect the quiet reading area",
+          "to": "examRead",
+          "bg": "#e8f5f7",
+          "border": "#1d4060",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#1d4060",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#FFFFFF",
+                  "text": "A",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 322,
+              "h": 22,
+              "col": "#245570",
+              "text": "To protect the quiet reading area",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "x": 22,
+          "y": 294,
+          "w": 404,
+          "h": 60,
+          "name": "Đáp án To reduce heating costs",
+          "to": "examRead",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "B",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 322,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "To reduce heating costs",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "x": 22,
+          "y": 380,
+          "w": 404,
+          "h": 60,
+          "name": "Đáp án To replace the upstairs library",
+          "to": "examRead",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "C",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 322,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "To replace the upstairs library",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "x": 22,
+          "y": 466,
+          "w": 404,
+          "h": 60,
+          "name": "Đáp án To create space for more books",
+          "to": "examRead",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "D",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 322,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "To create space for more books",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 22,
+          "y": 603,
+          "w": 404,
+          "h": 44,
+          "name": "Nút / Đánh dấu xem lại",
+          "to": "examRead",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 126,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / flag",
+              "ic": "flag",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 152,
+              "y": 11.5,
+              "w": 126,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Đánh dấu xem lại",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 22,
+          "y": 774,
+          "w": 177,
+          "h": 44,
+          "name": "Nút / Câu trước",
+          "to": "examRead",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 37.5,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-left",
+              "ic": "chevron-left",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 63.5,
+              "y": 11.5,
+              "w": 76,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Câu trước",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 211,
+          "y": 774,
+          "w": 213,
+          "h": 44,
+          "name": "Nút / Câu tiếp",
+          "to": "submit",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 61,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 87,
+              "y": 11.5,
+              "w": 65,
+              "h": 21,
+              "col": "#FFFFFF",
+              "text": "Câu tiếp",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 1152,
+      "y": 123,
+      "w": 254,
+      "h": 851,
+      "name": "Số câu",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 21,
+          "y": 26,
+          "w": 119,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Phiếu trả lời",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 72,
+          "w": 96,
+          "h": 21,
+          "col": "#607482",
+          "text": "1 / 40 đã làm",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "progress",
+          "x": 22,
+          "y": 107,
+          "w": 210,
+          "h": 7,
+          "name": "Tiến độ 3%",
+          "bg": "#e3eaec",
+          "r": 7,
+          "children": [
+            {
+              "type": "block",
+              "x": 0,
+              "y": 0,
+              "w": 5,
+              "h": 7,
+              "name": "Đã hoàn thành",
+              "bg": "#1d4060",
+              "r": 7
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 19,
+          "y": 148,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 1",
+          "to": "examRead",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "1",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 63,
+          "y": 148,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 2",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "2",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 107,
+          "y": 148,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 3",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "3",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 151,
+          "y": 148,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 4",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "4",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 195,
+          "y": 148,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 5",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "5",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 19,
+          "y": 199,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 6",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "6",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 63,
+          "y": 199,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 7",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "7",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 107,
+          "y": 199,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 8",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "8",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 151,
+          "y": 199,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 9",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "9",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 195,
+          "y": 199,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 10",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "10",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 19,
+          "y": 250,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 11",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "11",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 63,
+          "y": 250,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 12",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "12",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 107,
+          "y": 250,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 13",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "13",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 151,
+          "y": 250,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 14",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "14",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 195,
+          "y": 250,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 15",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "15",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 19,
+          "y": 301,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 16",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "16",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 63,
+          "y": 301,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 17",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "17",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 107,
+          "y": 301,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 18",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "18",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 151,
+          "y": 301,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 19",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "19",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 195,
+          "y": 301,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 20",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "20",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 19,
+          "y": 352,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 21",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "21",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 63,
+          "y": 352,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 22",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "22",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 107,
+          "y": 352,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 23",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "23",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 151,
+          "y": 352,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 24",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "24",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 195,
+          "y": 352,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 25",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "25",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 19,
+          "y": 403,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 26",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "26",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 63,
+          "y": 403,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 27",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "27",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 107,
+          "y": 403,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 28",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "28",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 151,
+          "y": 403,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 29",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "29",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 195,
+          "y": 403,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 30",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "30",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 19,
+          "y": 454,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 31",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "31",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 63,
+          "y": 454,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 32",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "32",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 107,
+          "y": 454,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 33",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "33",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 151,
+          "y": 454,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 34",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "34",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 195,
+          "y": 454,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 35",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "35",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 19,
+          "y": 505,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 36",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "36",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 63,
+          "y": 505,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 37",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "37",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 107,
+          "y": 505,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 38",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "38",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 151,
+          "y": 505,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 39",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "39",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 195,
+          "y": 505,
+          "w": 36,
+          "h": 36,
+          "name": "Câu 40",
+          "to": "examRead",
+          "bg": "#f6f9fb",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 8,
+              "w": 36,
+              "h": 19,
+              "col": "#607482",
+              "text": "40",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        { "type": "block", "x": 23, "y": 598, "w": 16, "h": 16, "name": "Khối", "bg": "#e6f0f2", "r": 4 },
+        {
+          "type": "text",
+          "x": 53,
+          "y": 594,
+          "w": 69,
+          "h": 21,
+          "col": "#607482",
+          "text": "Đã trả lời",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        { "type": "block", "x": 23, "y": 636, "w": 16, "h": 16, "name": "Khối", "bg": "#1d4060", "r": 4 },
+        {
+          "type": "text",
+          "x": 53,
+          "y": 632,
+          "w": 80,
+          "h": 21,
+          "col": "#607482",
+          "text": "Đang chọn",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        { "type": "block", "x": 23, "y": 674, "w": 16, "h": 16, "name": "Khối", "bg": "#f6f9fb", "r": 4 },
+        {
+          "type": "text",
+          "x": 53,
+          "y": 670,
+          "w": 70,
+          "h": 21,
+          "col": "#607482",
+          "text": "Chưa làm",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 19,
+          "y": 775,
+          "w": 216,
+          "h": 44,
+          "name": "Nút / Kiểm tra bài",
+          "to": "submit",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 49.5,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / list-checks",
+              "ic": "list-checks",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 75.5,
+              "y": 11.5,
+              "w": 91,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Kiểm tra bài",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

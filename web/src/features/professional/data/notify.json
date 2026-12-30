@@ -1,0 +1,765 @@
+{
+  "id": "notify",
+  "title": "Thông báo",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Thông báo",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Theo dõi hoạt động mới.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Cài đặt thông báo",
+      "to": "settings",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 20,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-right",
+          "ic": "arrow-right",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 12.5,
+          "w": 134,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Cài đặt thông báo",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 101,
+      "w": 712,
+      "h": 624,
+      "name": "Gần đây",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 664,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Gần đây",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 688,
+          "h": 108,
+          "name": "Mục / 12 mục đã đến hạn",
+          "to": "review",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 33,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu bell",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / bell",
+                  "ic": "bell",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 31.5,
+              "w": 570,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "12 mục đã đến hạn",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 57.5,
+              "w": 570,
+              "h": 19,
+              "col": "#607482",
+              "text": "Vừa xong",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 658,
+              "y": 45,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 107,
+              "w": 664,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 173,
+          "w": 688,
+          "h": 108,
+          "name": "Mục / Minh Anh đã trả lời bạn",
+          "to": "post",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 33,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu message-circle",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / message-circle",
+                  "ic": "message-circle",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 31.5,
+              "w": 570,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Minh Anh đã trả lời bạn",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 57.5,
+              "w": 570,
+              "h": 19,
+              "col": "#607482",
+              "text": "10 phút trước",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 658,
+              "y": 45,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 107,
+              "w": 664,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 281,
+          "w": 688,
+          "h": 108,
+          "name": "Mục / Bạn vừa đạt chuỗi 14 ngày",
+          "to": "reward",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 33,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu flame",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / flame",
+                  "ic": "flame",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 31.5,
+              "w": 570,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Bạn vừa đạt chuỗi 14 ngày",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 57.5,
+              "w": 570,
+              "h": 19,
+              "col": "#607482",
+              "text": "2 giờ trước",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 658,
+              "y": 45,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 107,
+              "w": 664,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 389,
+          "w": 688,
+          "h": 108,
+          "name": "Mục / Đã tạo xong bài học",
+          "to": "mine",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 33,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu video",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / video",
+                  "ic": "video",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 31.5,
+              "w": 570,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Đã tạo xong bài học",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 57.5,
+              "w": 570,
+              "h": 19,
+              "col": "#607482",
+              "text": "How coffee travels",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 658,
+              "y": 45,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 107,
+              "w": 664,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 497,
+          "w": 688,
+          "h": 108,
+          "name": "Mục / Đã có kết quả chấm bài",
+          "to": "written",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 33,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu pen-line",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / pen-line",
+                  "ic": "pen-line",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 31.5,
+              "w": 570,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Đã có kết quả chấm bài",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 57.5,
+              "w": 570,
+              "h": 19,
+              "col": "#607482",
+              "text": "IELTS Writing Task 2",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 658,
+              "y": 45,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 107,
+              "w": 664,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 733,
+      "y": 101,
+      "w": 391,
+      "h": 258,
+      "name": "Tuỳ chọn",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 343,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Tuỳ chọn",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 367,
+          "h": 87,
+          "name": "Mục / Nhắc học",
+          "to": "settings",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22.5,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "01",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 21,
+              "w": 249,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Nhắc học",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 47,
+              "w": 249,
+              "h": 19,
+              "col": "#607482",
+              "text": "Hằng ngày 20:00",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 337,
+              "y": 34.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 86,
+              "w": 343,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 152,
+          "w": 367,
+          "h": 87,
+          "name": "Mục / Tin nhắn",
+          "to": "chat",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22.5,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "02",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 21,
+              "w": 249,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Tin nhắn",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 47,
+              "w": 249,
+              "h": 19,
+              "col": "#607482",
+              "text": "Đã bật",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 337,
+              "y": 34.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 86,
+              "w": 343,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 733,
+      "y": 382,
+      "w": 391,
+      "h": 213,
+      "name": "Cài đặt thông báo",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / sparkles",
+          "ic": "sparkles",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 345,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Cài đặt thông báo",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 343,
+          "h": 22,
+          "col": "#607482",
+          "text": "Theo dõi hoạt động mới.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 151,
+          "w": 192,
+          "h": 40,
+          "name": "Nút / Cài đặt thông báo",
+          "to": "settings",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 22,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 10.5,
+              "w": 124,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Cài đặt thông báo",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

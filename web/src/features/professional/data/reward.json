@@ -1,0 +1,1011 @@
+{
+  "id": "reward",
+  "title": "Mốc thưởng",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "14 ngày liên tiếp",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Tích luỹ kim cương từ mục tiêu nhỏ mỗi ngày.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Đến cửa hàng",
+      "to": "shop",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 36,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / gift",
+          "ic": "gift",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 62,
+          "y": 12.5,
+          "w": 102,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Đến cửa hàng",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "x": 0,
+      "y": 100,
+      "w": 720,
+      "h": 235,
+      "name": "Ảnh / travel",
+      "to": "shop",
+      "r": 14,
+      "pic": "travel",
+      "children": [
+        {
+          "type": "shade",
+          "x": 0,
+          "y": 0,
+          "w": 720,
+          "h": 235,
+          "name": "Tương phản nền",
+          "r": 14,
+          "gradient": {
+            "stops": [
+              [0, 0.94],
+              [0.28, 0.81],
+              [0.51, 0.57],
+              [0.78, 0.09],
+              [1, 0.03]
+            ],
+            "dir": "right",
+            "colour": "#09151f"
+          }
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 28,
+          "w": 652,
+          "h": 18,
+          "col": "#daeaed",
+          "text": "ĐIỂM DANH",
+          "size": 12,
+          "weight": 600,
+          "align": "left",
+          "line": 18
+        },
+        {
+          "type": "text",
+          "x": 27,
+          "y": 66,
+          "w": 645,
+          "h": 43,
+          "col": "#FFFFFF",
+          "text": "Hôm nay nhận 50",
+          "size": 29,
+          "weight": 700,
+          "align": "left",
+          "line": 43
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 115,
+          "w": 650,
+          "h": 21,
+          "col": "#e9f0f1",
+          "text": "Giữ chuỗi 14 ngày    •    Học đủ 20 phút",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 28,
+          "y": 164,
+          "w": 162,
+          "h": 44,
+          "name": "Nút / Nhận quà",
+          "to": "shop",
+          "bg": "#FFFFFF",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 32,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 58,
+              "y": 11.5,
+              "w": 72,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Nhận quà",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 356,
+      "w": 720,
+      "h": 474,
+      "name": "Mốc thưởng theo chuỗi",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 672,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Mốc thưởng theo chuỗi",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 696,
+          "h": 78,
+          "name": "Mục / 7 ngày",
+          "to": "shop",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu award",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / award",
+                  "ic": "award",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 509,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "7 ngày",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 509,
+              "h": 19,
+              "col": "#607482",
+              "text": "100 kim cương",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 585,
+              "y": 29,
+              "w": 71,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Đã nhận",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 666,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 672,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 143,
+          "w": 696,
+          "h": 78,
+          "name": "Mục / 14 ngày",
+          "to": "shop",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu award",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / award",
+                  "ic": "award",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 494,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "14 ngày",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 494,
+              "h": 19,
+              "col": "#607482",
+              "text": "200 kim cương",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 570,
+              "y": 29,
+              "w": 86,
+              "h": 19,
+              "col": "#267886",
+              "text": "Nhận ngay",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 666,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 672,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 221,
+          "w": 696,
+          "h": 78,
+          "name": "Mục / 21 ngày",
+          "to": "shop",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu award",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / award",
+                  "ic": "award",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 502,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "21 ngày",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 502,
+              "h": 19,
+              "col": "#607482",
+              "text": "300 kim cương",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 578,
+              "y": 29,
+              "w": 78,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Chưa đạt",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 666,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 672,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 299,
+          "w": 696,
+          "h": 78,
+          "name": "Mục / 30 ngày",
+          "to": "shop",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu award",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / award",
+                  "ic": "award",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 502,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "30 ngày",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 502,
+              "h": 19,
+              "col": "#607482",
+              "text": "500 kim cương",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 578,
+              "y": 29,
+              "w": 78,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Chưa đạt",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 666,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 672,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 377,
+          "w": 696,
+          "h": 78,
+          "name": "Mục / 60 ngày",
+          "to": "shop",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu award",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / award",
+                  "ic": "award",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 502,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "60 ngày",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 502,
+              "h": 19,
+              "col": "#607482",
+              "text": "1000 kim cương",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 578,
+              "y": 29,
+              "w": 78,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Chưa đạt",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 666,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 672,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 742,
+      "y": 100,
+      "w": 382,
+      "h": 246,
+      "name": "Bảo vệ chuỗi",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / shield",
+          "ic": "shield",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 336,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Bảo vệ chuỗi",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 334,
+          "h": 44,
+          "col": "#607482",
+          "text": "Bạn có 2 lượt bảo vệ chuỗi.\nTự động dùng khi bỏ lỡ một ngày.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 184,
+          "w": 132,
+          "h": 40,
+          "name": "Nút / Mua thêm",
+          "to": "shop",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 19.5,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 43.5,
+              "y": 10.5,
+              "w": 69,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Mua thêm",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 742,
+      "y": 368,
+      "w": 382,
+      "h": 318,
+      "name": "Huy hiệu của bạn",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 334,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Huy hiệu của bạn",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 358,
+          "h": 78,
+          "name": "Mục / Chăm chỉ",
+          "to": "profile",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu medal",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / medal",
+                  "ic": "medal",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 240,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Chăm chỉ",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 240,
+              "h": 19,
+              "col": "#607482",
+              "text": "Cấp 1",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 328,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 334,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 143,
+          "w": 358,
+          "h": 78,
+          "name": "Mục / Giọng nói tự tin",
+          "to": "profile",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu medal",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / medal",
+                  "ic": "medal",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 240,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Giọng nói tự tin",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 240,
+              "h": 19,
+              "col": "#607482",
+              "text": "Cấp 2",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 328,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 334,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 221,
+          "w": 358,
+          "h": 78,
+          "name": "Mục / Bậc thầy từ vựng",
+          "to": "profile",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu medal",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / medal",
+                  "ic": "medal",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 240,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Bậc thầy từ vựng",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 240,
+              "h": 19,
+              "col": "#607482",
+              "text": "Cấp 3",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 328,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 334,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

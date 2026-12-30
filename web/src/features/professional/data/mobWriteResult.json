@@ -1,0 +1,214 @@
+{
+  "id": "mobWriteResult",
+  "title": "Mobile  ·  Gợi ý sửa câu",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 20,
+      "y": 100,
+      "w": 219,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "My favourite café",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 148,
+      "w": 194,
+      "h": 21,
+      "col": "#607482",
+      "text": "1 lỗi ngữ pháp   •   Bản nháp",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 209,
+      "w": 350,
+      "h": 306,
+      "name": "Sửa lỗi",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "badge",
+          "x": 18,
+          "y": 20,
+          "w": 190,
+          "h": 26,
+          "name": "Nhãn / Hoà hợp chủ ngữ và động từ",
+          "bg": "#FCECE7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 182,
+              "h": 18,
+              "col": "#AB463B",
+              "text": "Hoà hợp chủ ngữ và động từ",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 18,
+          "y": 70,
+          "w": 265,
+          "h": 24,
+          "col": "#AB463B",
+          "text": "It have a lovely view of the river.",
+          "size": 16,
+          "weight": 600,
+          "align": "left",
+          "line": 24
+        },
+        {
+          "type": "icon",
+          "x": 18,
+          "y": 119,
+          "w": 22,
+          "h": 22,
+          "name": "Icon / arrow-down",
+          "ic": "arrow-down",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 18,
+          "y": 165,
+          "w": 255,
+          "h": 24,
+          "col": "#267886",
+          "text": "It has a lovely view of the river.",
+          "size": 16,
+          "weight": 600,
+          "align": "left",
+          "line": 24
+        },
+        {
+          "type": "divider",
+          "x": 18,
+          "y": 210,
+          "w": 314,
+          "h": 1,
+          "name": "Đường phân cách",
+          "bg": "#dce7ec"
+        },
+        {
+          "type": "text",
+          "x": 18,
+          "y": 230,
+          "w": 240,
+          "h": 44,
+          "col": "#607482",
+          "text": "“It” là chủ ngữ ngôi thứ ba số ít.\nDùng “has” ở thì hiện tại đơn.",
+          "size": 15,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 540,
+      "w": 350,
+      "h": 164,
+      "name": "Viết thêm về cảm xúc",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / lightbulb",
+          "ic": "lightbulb",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 304,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Viết thêm về cảm xúc",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 302,
+          "h": 44,
+          "col": "#607482",
+          "text": "Bạn cảm thấy thế nào khi ngồi ở đó?\nDùng “I feel…” để mở đầu câu.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 20,
+      "y": 764,
+      "w": 350,
+      "h": 52,
+      "name": "Nút / Quay lại bài viết",
+      "to": "mobWrite",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 98,
+          "y": 17,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / pen-line",
+          "ic": "pen-line",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 124,
+          "y": 15,
+          "w": 128,
+          "h": 22,
+          "col": "#FFFFFF",
+          "text": "Quay lại bài viết",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    }
+  ]
+}

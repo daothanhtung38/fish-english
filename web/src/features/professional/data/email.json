@@ -1,0 +1,1054 @@
+{
+  "id": "email",
+  "title": "TOEIC Writing",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "TOEIC Writing",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Mục tiêu 650+   •   Tình huống thực tế và thư công việc.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Tự ra đề",
+      "to": "own",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 56,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / plus",
+          "ic": "plus",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 12.5,
+          "w": 62,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Tự ra đề",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 105,
+      "w": 107,
+      "h": 40,
+      "name": "Nút / 450+  •  A2",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 79,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "450+  •  A2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 116,
+      "y": 105,
+      "w": 103,
+      "h": 40,
+      "name": "Nút / 650+  •  B1",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 75,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "650+  •  B1",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 228,
+      "y": 105,
+      "w": 106,
+      "h": 40,
+      "name": "Nút / 850+  •  B2",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 78,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "850+  •  B2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 173,
+      "w": 74,
+      "h": 40,
+      "name": "Nút / Tất cả",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 46,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Tất cả",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 83,
+      "y": 173,
+      "w": 117,
+      "h": 40,
+      "name": "Nút / Hỏi thông tin",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 89,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Hỏi thông tin",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 209,
+      "y": 173,
+      "w": 84,
+      "h": 40,
+      "name": "Nút / Đặt lịch",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 56,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Đặt lịch",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 302,
+      "y": 173,
+      "w": 74,
+      "h": 40,
+      "name": "Nút / Xin lỗi",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 46,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Xin lỗi",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 385,
+      "y": 173,
+      "w": 91,
+      "h": 40,
+      "name": "Nút / Đã chấm",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 63,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Đã chấm",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 247,
+      "w": 733,
+      "h": 600,
+      "name": "Chọn đề luyện",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 555,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Chọn đề luyện",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 545,
+          "y": 27,
+          "w": 164,
+          "h": 21,
+          "to": "emailDo",
+          "col": "#1d4060",
+          "text": "6 đề",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 709,
+          "h": 86,
+          "name": "Mục / Reschedule a meeting",
+          "to": "emailDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "01",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20.5,
+              "w": 525,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Reschedule a meeting",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46.5,
+              "w": 525,
+              "h": 19,
+              "col": "#607482",
+              "text": "Hỏi thông tin    •    90 – 120 từ    •    10 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 601,
+              "y": 33,
+              "w": 68,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Viết bài",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 679,
+              "y": 34,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 85,
+              "w": 685,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 151,
+          "w": 709,
+          "h": 86,
+          "name": "Mục / Request a refund",
+          "to": "emailDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "02",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20.5,
+              "w": 525,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Request a refund",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46.5,
+              "w": 525,
+              "h": 19,
+              "col": "#607482",
+              "text": "Đặt lịch    •    90 – 120 từ    •    10 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 601,
+              "y": 33,
+              "w": 68,
+              "h": 19,
+              "col": "#267886",
+              "text": "Viết bài",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 679,
+              "y": 34,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 85,
+              "w": 685,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 237,
+          "w": 709,
+          "h": 86,
+          "name": "Mục / A language course",
+          "to": "emailDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "03",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20.5,
+              "w": 525,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "A language course",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46.5,
+              "w": 525,
+              "h": 19,
+              "col": "#607482",
+              "text": "Xin lỗi    •    90 – 120 từ    •    10 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 601,
+              "y": 33,
+              "w": 68,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Viết bài",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 679,
+              "y": 34,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 85,
+              "w": 685,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 323,
+          "w": 709,
+          "h": 86,
+          "name": "Mục / Invite a colleague",
+          "to": "emailDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "04",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20.5,
+              "w": 525,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Invite a colleague",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46.5,
+              "w": 525,
+              "h": 19,
+              "col": "#607482",
+              "text": "Hỏi thông tin    •    90 – 120 từ    •    10 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 601,
+              "y": 33,
+              "w": 68,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Viết bài",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 679,
+              "y": 34,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 85,
+              "w": 685,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 409,
+          "w": 709,
+          "h": 86,
+          "name": "Mục / Follow up on an order",
+          "to": "emailDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "05",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20.5,
+              "w": 525,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Follow up on an order",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46.5,
+              "w": 525,
+              "h": 19,
+              "col": "#607482",
+              "text": "Đặt lịch    •    90 – 120 từ    •    10 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 601,
+              "y": 33,
+              "w": 68,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Viết bài",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 679,
+              "y": 34,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 85,
+              "w": 685,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 495,
+          "w": 709,
+          "h": 86,
+          "name": "Mục / Reply to a customer",
+          "to": "emailDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "06",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20.5,
+              "w": 525,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Reply to a customer",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46.5,
+              "w": 525,
+              "h": 19,
+              "col": "#607482",
+              "text": "Xin lỗi    •    90 – 120 từ    •    10 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 601,
+              "y": 33,
+              "w": 68,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Viết bài",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 679,
+              "y": 34,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 85,
+              "w": 685,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 754,
+      "y": 247,
+      "w": 370,
+      "h": 236,
+      "name": "Luyện theo mẫu",
+      "bg": "#17364f",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / book-open",
+          "ic": "book-open",
+          "col": "#d1dee1"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 324,
+          "h": 28,
+          "col": "#FFFFFF",
+          "text": "Luyện theo mẫu",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 322,
+          "h": 44,
+          "col": "#d6e7eb",
+          "text": "Xem dàn ý và học cụm từ cần thiết\ntrước khi bắt đầu viết.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 174,
+          "w": 155,
+          "h": 40,
+          "name": "Nút / Dịch bài mẫu",
+          "to": "translate",
+          "bg": "#ebf4f6",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 20.5,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#17364f"
+            },
+            {
+              "type": "text",
+              "x": 44.5,
+              "y": 10.5,
+              "w": 90,
+              "h": 19,
+              "col": "#17364f",
+              "text": "Dịch bài mẫu",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 754,
+      "y": 503,
+      "w": 370,
+      "h": 236,
+      "name": "So sánh hai lần viết",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / history",
+          "ic": "history",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 324,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "So sánh hai lần viết",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 322,
+          "h": 44,
+          "col": "#607482",
+          "text": "Xem các câu đã sửa và gợi ý\ncho bài tiếp theo.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 174,
+          "w": 150,
+          "h": 40,
+          "name": "Nút / Xem kết quả",
+          "to": "written",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 20,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 44,
+              "y": 10.5,
+              "w": 86,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Xem kết quả",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

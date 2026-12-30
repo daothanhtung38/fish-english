@@ -1,0 +1,413 @@
+{
+  "id": "mobExplore",
+  "title": "Mobile  ·  Khám phá",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 20,
+      "y": 85,
+      "w": 194,
+      "h": 34,
+      "col": "#1d4060",
+      "text": "Thư viện bài học",
+      "size": 23,
+      "weight": 700,
+      "align": "left",
+      "line": 34
+    },
+    {
+      "type": "input",
+      "x": 20,
+      "y": 142,
+      "w": 350,
+      "h": 46,
+      "name": "Ô nhập / Tìm bài học…",
+      "to": "mobStory",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 13.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / search",
+          "ic": "search",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 12,
+          "w": 290,
+          "h": 21,
+          "col": "#607482",
+          "text": "Tìm bài học…",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 209,
+      "w": 169,
+      "h": 60,
+      "name": "Nghe chép",
+      "to": "mobListen",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 15,
+          "y": 20,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / headphones",
+          "ic": "headphones",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 20,
+          "w": 79,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Nghe chép",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 201,
+      "y": 209,
+      "w": 169,
+      "h": 60,
+      "name": "Shadowing",
+      "to": "mobShadow",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 15,
+          "y": 20,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / mic",
+          "ic": "mic",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 20,
+          "w": 84,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Shadowing",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 280,
+      "w": 169,
+      "h": 60,
+      "name": "Đọc truyện",
+      "to": "mobStory",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 15,
+          "y": 20,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / book-open",
+          "ic": "book-open",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 20,
+          "w": 81,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Đọc truyện",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 201,
+      "y": 280,
+      "w": 169,
+      "h": 60,
+      "name": "Luyện viết",
+      "to": "mobWrite",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 15,
+          "y": 20,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / pen-line",
+          "ic": "pen-line",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 20,
+          "w": 77,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Luyện viết",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 351,
+      "w": 169,
+      "h": 60,
+      "name": "Từ vựng",
+      "to": "mobCard",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 15,
+          "y": 20,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / layers",
+          "ic": "layers",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 20,
+          "w": 59,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Từ vựng",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 201,
+      "y": 351,
+      "w": 169,
+      "h": 60,
+      "name": "Luyện thi",
+      "to": "mobExam",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 15,
+          "y": 20,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / list-checks",
+          "ic": "list-checks",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 20,
+          "w": 68,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Luyện thi",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 447,
+      "w": 159,
+      "h": 28,
+      "col": "#1d4060",
+      "text": "Chủ đề tuần này",
+      "size": 19,
+      "weight": 700,
+      "align": "left",
+      "line": 28
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 490,
+      "w": 350,
+      "h": 254,
+      "name": "A weekend in London",
+      "to": "mobStory",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 350,
+          "h": 166,
+          "name": "Ảnh / london",
+          "r": 12,
+          "pic": "london",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 40,
+              "h": 25,
+              "name": "Cấp độ B1",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 40,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "B1",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 274,
+              "y": 129,
+              "w": 64,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / play",
+                  "ic": "play",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 35,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "06:20",
+                  "size": 10.5,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 181,
+          "w": 310,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "A weekend in London",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 215,
+          "w": 302,
+          "h": 21,
+          "col": "#607482",
+          "text": "Du lịch & văn hoá",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 326,
+          "y": 183,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "mobCard",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    }
+  ]
+}

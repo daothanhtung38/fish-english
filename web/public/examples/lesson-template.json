@@ -1,0 +1,34 @@
+{
+  "slug": "my-first-lesson",
+  "title": "My first lesson",
+  "summary": "Một cuộc hẹn cà phê và cuộc trò chuyện bên cửa sổ.",
+  "cefr": "A2",
+  "tier": "FREE",
+  "coverUrl": "/assets/tea.jpg",
+  "modes": ["dictation", "shadowing"],
+  "topicSlugs": ["daily"],
+  "tagSlugs": ["short", "conversation"],
+  "media": {
+    "kind": "audio",
+    "url": "/media/coffee-with-a-friend.wav",
+    "durationMs": 7614,
+    "sourceNote": "Nội dung tiếng Anh và bản dịch do Fish English tự biên soạn. Audio tổng hợp cục bộ bằng Windows Speech để minh họa, không dùng bản ghi bên ngoài."
+  },
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 2594,
+      "textEn": "Would you like a cup of coffee?",
+      "translationVi": "Bạn có muốn uống một tách cà phê không?",
+      "speaker": "A"
+    },
+    {
+      "startMs": 2844,
+      "endMs": 7614,
+      "textEn": "Yes, please. Let us sit by the window.",
+      "translationVi": "Có, cho tôi một tách nhé. Chúng ta ngồi cạnh cửa sổ đi.",
+      "speaker": "B"
+    }
+  ],
+  "version": 0
+}

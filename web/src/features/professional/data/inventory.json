@@ -1,0 +1,662 @@
+{
+  "id": "inventory",
+  "title": "Kho đồ",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Kho đồ của tôi",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Số dư 1.250 kim cương    •    Tích luỹ thêm bằng cách luyện tập mỗi ngày.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Nhận thêm quà",
+      "to": "reward",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 31.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / gem",
+          "ic": "gem",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 57.5,
+          "y": 12.5,
+          "w": 111,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Nhận thêm quà",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 99,
+      "w": 95,
+      "h": 40,
+      "name": "Nút / Cửa hàng",
+      "to": "shop",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 67,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Cửa hàng",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 104,
+      "y": 99,
+      "w": 128,
+      "h": 40,
+      "name": "Nút / Kho đồ của tôi",
+      "to": "inventory",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 100,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Kho đồ của tôi",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 173,
+      "w": 360,
+      "h": 302,
+      "name": "Bảo vệ chuỗi",
+      "to": "profile",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "block",
+          "x": 12,
+          "y": 12,
+          "w": 336,
+          "h": 148,
+          "name": "Xem trước",
+          "bg": "#e8f5f7",
+          "r": 12,
+          "children": [
+            {
+              "type": "icon",
+              "x": 123,
+              "y": 30,
+              "w": 89,
+              "h": 89,
+              "name": "Icon / shield-check",
+              "ic": "shield-check",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 179,
+          "w": 121,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Bảo vệ chuỗi",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 229,
+          "w": 73,
+          "h": 21,
+          "col": "#607482",
+          "text": "Đã sở hữu",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 211,
+          "y": 217,
+          "w": 128,
+          "h": 44,
+          "name": "Nút / Sử dụng",
+          "to": "profile",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 33.5,
+              "y": 11.5,
+              "w": 61,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Sử dụng",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 382,
+      "y": 173,
+      "w": 360,
+      "h": 302,
+      "name": "Khung Bình minh",
+      "to": "profile",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "block",
+          "x": 12,
+          "y": 12,
+          "w": 336,
+          "h": 148,
+          "name": "Xem trước",
+          "bg": "#e6f0f2",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 109,
+              "y": 15,
+              "w": 118,
+              "h": 118,
+              "name": "Khối",
+              "bg": "#267886",
+              "r": 64
+            },
+            {
+              "type": "image",
+              "x": 116,
+              "y": 22,
+              "w": 104,
+              "h": 104,
+              "name": "Ảnh / p2",
+              "r": 54,
+              "pic": "p2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 179,
+          "w": 154,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Khung Bình minh",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 229,
+          "w": 73,
+          "h": 21,
+          "col": "#607482",
+          "text": "Đã sở hữu",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 211,
+          "y": 217,
+          "w": 128,
+          "h": 44,
+          "name": "Nút / Sử dụng",
+          "to": "profile",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 33.5,
+              "y": 11.5,
+              "w": 61,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Sử dụng",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 764,
+      "y": 173,
+      "w": 360,
+      "h": 302,
+      "name": "Khung Xanh ngọc",
+      "to": "profile",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "block",
+          "x": 12,
+          "y": 12,
+          "w": 336,
+          "h": 148,
+          "name": "Xem trước",
+          "bg": "#F8F1E6",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 109,
+              "y": 15,
+              "w": 118,
+              "h": 118,
+              "name": "Khối",
+              "bg": "#8F561D",
+              "r": 64
+            },
+            {
+              "type": "image",
+              "x": 116,
+              "y": 22,
+              "w": 104,
+              "h": 104,
+              "name": "Ảnh / p2",
+              "r": 54,
+              "pic": "p2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 179,
+          "w": 163,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Khung Xanh ngọc",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 229,
+          "w": 73,
+          "h": 21,
+          "col": "#607482",
+          "text": "Đã sở hữu",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 211,
+          "y": 217,
+          "w": 128,
+          "h": 44,
+          "name": "Nút / Sử dụng",
+          "to": "profile",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 33.5,
+              "y": 11.5,
+              "w": 61,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Sử dụng",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 495,
+      "w": 360,
+      "h": 302,
+      "name": "Mùa hè",
+      "to": "profile",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "block",
+          "x": 12,
+          "y": 12,
+          "w": 336,
+          "h": 148,
+          "name": "Xem trước",
+          "bg": "#EBF1F6",
+          "r": 12,
+          "children": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 336,
+              "h": 148,
+              "name": "Ảnh / beach",
+              "r": 12,
+              "pic": "beach"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 179,
+          "w": 69,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Mùa hè",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 229,
+          "w": 73,
+          "h": 21,
+          "col": "#607482",
+          "text": "Đã sở hữu",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 211,
+          "y": 217,
+          "w": 128,
+          "h": 44,
+          "name": "Nút / Sử dụng",
+          "to": "profile",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 33.5,
+              "y": 11.5,
+              "w": 61,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Sử dụng",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 382,
+      "y": 495,
+      "w": 360,
+      "h": 302,
+      "name": "Thành phố đêm",
+      "to": "profile",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "block",
+          "x": 12,
+          "y": 12,
+          "w": 336,
+          "h": 148,
+          "name": "Xem trước",
+          "bg": "#FCECE7",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 0, "y": 0, "w": 336, "h": 148, "name": "Ảnh / ny", "r": 12, "pic": "ny" }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 179,
+          "w": 144,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Thành phố đêm",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 229,
+          "w": 73,
+          "h": 21,
+          "col": "#607482",
+          "text": "Đã sở hữu",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 211,
+          "y": 217,
+          "w": 128,
+          "h": 44,
+          "name": "Nút / Sử dụng",
+          "to": "profile",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 33.5,
+              "y": 11.5,
+              "w": 61,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Sử dụng",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 764,
+      "y": 495,
+      "w": 360,
+      "h": 302,
+      "name": "Rừng ban mai",
+      "to": "profile",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "block",
+          "x": 12,
+          "y": 12,
+          "w": 336,
+          "h": 148,
+          "name": "Xem trước",
+          "bg": "#e8f5f7",
+          "r": 12,
+          "children": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 336,
+              "h": 148,
+              "name": "Ảnh / woods",
+              "r": 12,
+              "pic": "woods"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 179,
+          "w": 127,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Rừng ban mai",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 21,
+          "y": 229,
+          "w": 73,
+          "h": 21,
+          "col": "#607482",
+          "text": "Đã sở hữu",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 211,
+          "y": 217,
+          "w": 128,
+          "h": 44,
+          "name": "Nút / Sử dụng",
+          "to": "profile",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 33.5,
+              "y": 11.5,
+              "w": 61,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Sử dụng",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

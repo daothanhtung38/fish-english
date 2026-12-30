@@ -1,0 +1,159 @@
+{
+  "id": "mobCard",
+  "title": "Mobile  ·  Ôn từ vựng",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 20,
+      "y": 88,
+      "w": 209,
+      "h": 27,
+      "col": "#1d4060",
+      "text": "Coffee & conversation",
+      "size": 18,
+      "weight": 700,
+      "align": "left",
+      "line": 27
+    },
+    {
+      "type": "text",
+      "x": 280,
+      "y": 91,
+      "w": 90,
+      "h": 21,
+      "col": "#607482",
+      "text": "03 / 12",
+      "size": 14,
+      "weight": 600,
+      "align": "right",
+      "line": 21
+    },
+    {
+      "type": "progress",
+      "x": 20,
+      "y": 134,
+      "w": 350,
+      "h": 7,
+      "name": "Tiến độ 25%",
+      "bg": "#e3eaec",
+      "r": 7,
+      "children": [
+        { "type": "block", "x": 0, "y": 0, "w": 88, "h": 7, "name": "Đã hoàn thành", "bg": "#1d4060", "r": 7 }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 172,
+      "w": 350,
+      "h": 443,
+      "name": "Thẻ ghi nhớ",
+      "to": "mobBack",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        { "type": "image", "x": 14, "y": 14, "w": 322, "h": 175, "name": "Ảnh / tea", "r": 12, "pic": "tea" },
+        {
+          "type": "text",
+          "x": 10,
+          "y": 214,
+          "w": 330,
+          "h": 41,
+          "col": "#1d4060",
+          "text": "takeaway",
+          "size": 28,
+          "weight": 700,
+          "align": "center",
+          "line": 41
+        },
+        {
+          "type": "text",
+          "x": 15,
+          "y": 264,
+          "w": 320,
+          "h": 24,
+          "col": "#607482",
+          "text": "/ˈteɪk.ə.weɪ/",
+          "size": 16,
+          "weight": 500,
+          "align": "center",
+          "line": 24
+        },
+        {
+          "type": "symbol",
+          "x": 152,
+          "y": 312,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu volume-2",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / volume-2",
+              "ic": "volume-2",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 10,
+          "y": 386,
+          "w": 330,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Chạm để lật thẻ",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 20,
+      "y": 647,
+      "w": 350,
+      "h": 54,
+      "name": "Nút / Xem nghĩa",
+      "to": "mobBack",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 119.5,
+          "y": 18,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / rotate-ccw",
+          "ic": "rotate-ccw",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 145.5,
+          "y": 16,
+          "w": 85,
+          "h": 22,
+          "col": "#FFFFFF",
+          "text": "Xem nghĩa",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    }
+  ]
+}

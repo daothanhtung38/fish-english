@@ -1,0 +1,167 @@
+{
+  "id": "processing",
+  "title": "Đang tạo phụ đề",
+  "width": 570,
+  "height": 385,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 470,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Đang xử lý video",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 516,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "explore",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 506,
+      "h": 21,
+      "col": "#607482",
+      "text": "Bạn có thể rời cửa sổ này và quay lại trong Bài của tôi.",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "row",
+      "x": 23,
+      "y": 120,
+      "w": 524,
+      "h": 76,
+      "name": "Mục / How coffee travels",
+      "r": 12,
+      "children": [
+        {
+          "type": "image",
+          "x": 12,
+          "y": 15,
+          "w": 46,
+          "h": 46,
+          "name": "Ảnh / coffee",
+          "r": 10,
+          "pic": "coffee"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 15.5,
+          "w": 362,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "How coffee travels",
+          "size": 15,
+          "weight": 600,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 41.5,
+          "w": 362,
+          "h": 19,
+          "col": "#607482",
+          "text": "04:12   •   Tách câu và căn thời gian",
+          "size": 13,
+          "weight": 400,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 438,
+          "y": 28,
+          "w": 46,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "64%",
+          "size": 13,
+          "weight": 600,
+          "align": "right",
+          "line": 19
+        },
+        { "type": "divider", "x": 12, "y": 75, "w": 500, "h": 1, "name": "Đường phân cách", "bg": "#dce7ec" }
+      ]
+    },
+    {
+      "type": "progress",
+      "x": 34,
+      "y": 211,
+      "w": 495,
+      "h": 7,
+      "name": "Tiến độ 64%",
+      "bg": "#e3eaec",
+      "r": 7,
+      "children": [
+        {
+          "type": "block",
+          "x": 0,
+          "y": 0,
+          "w": 317,
+          "h": 7,
+          "name": "Đã hoàn thành",
+          "bg": "#1d4060",
+          "r": 7
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 34,
+      "y": 239,
+      "w": 313,
+      "h": 21,
+      "col": "#607482",
+      "text": "Tiếp theo    Dịch phụ đề và xác định trình độ",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 309,
+      "w": 506,
+      "h": 44,
+      "name": "Nút / Về bài của tôi",
+      "to": "mine",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 202,
+          "y": 11.5,
+          "w": 102,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Về bài của tôi",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

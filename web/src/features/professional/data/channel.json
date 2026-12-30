@@ -1,0 +1,1189 @@
+{
+  "id": "channel",
+  "title": "Everyday English",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Everyday English",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "128 bài   •   2.560 người theo dõi   •   Hội thoại ngắn tại Anh",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Tạo bài từ video",
+      "to": "import",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 27.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / video",
+          "ic": "video",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 53.5,
+          "y": 12.5,
+          "w": 119,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Tạo bài từ video",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "input",
+      "x": 0,
+      "y": 101,
+      "w": 580,
+      "h": 48,
+      "name": "Ô nhập / Tìm chủ đề, bài học hoặc kênh…",
+      "to": "topic",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 14.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / search",
+          "ic": "search",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 13,
+          "w": 520,
+          "h": 21,
+          "col": "#607482",
+          "text": "Tìm chủ đề, bài học hoặc kênh…",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "input",
+      "x": 594,
+      "y": 101,
+      "w": 212,
+      "h": 48,
+      "name": "Ô nhập / Trình độ     A1 – C2",
+      "to": "path",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 14.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / layers",
+          "ic": "layers",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 13,
+          "w": 152,
+          "h": 21,
+          "col": "#607482",
+          "text": "Trình độ     A1 – C2",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "input",
+      "x": 820,
+      "y": 101,
+      "w": 150,
+      "h": 48,
+      "name": "Ô nhập / Thời lượng",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 14.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / clock-3",
+          "ic": "clock-3",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 13,
+          "w": 90,
+          "h": 21,
+          "col": "#607482",
+          "text": "Thời lượng",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "input",
+      "x": 984,
+      "y": 101,
+      "w": 140,
+      "h": 48,
+      "name": "Ô nhập / Bộ lọc",
+      "to": "filter",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 14.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / sliders-horizontal",
+          "ic": "sliders-horizontal",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 13,
+          "w": 80,
+          "h": 21,
+          "col": "#607482",
+          "text": "Bộ lọc",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 172,
+      "w": 74,
+      "h": 40,
+      "name": "Nút / Tất cả",
+      "to": "explore",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 46,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Tất cả",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 83,
+      "y": 172,
+      "w": 94,
+      "h": 40,
+      "name": "Nút / Giao tiếp",
+      "to": "topic",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 66,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Giao tiếp",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 186,
+      "y": 172,
+      "w": 77,
+      "h": 40,
+      "name": "Nút / Du lịch",
+      "to": "topic",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 49,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Du lịch",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 272,
+      "y": 172,
+      "w": 86,
+      "h": 40,
+      "name": "Nút / Công sở",
+      "to": "topic",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 58,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Công sở",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 367,
+      "y": 172,
+      "w": 88,
+      "h": 40,
+      "name": "Nút / Podcast",
+      "to": "pod",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 60,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Podcast",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 464,
+      "y": 172,
+      "w": 98,
+      "h": 40,
+      "name": "Nút / Học thuật",
+      "to": "topic",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 70,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Học thuật",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 571,
+      "y": 172,
+      "w": 79,
+      "h": 40,
+      "name": "Nút / Tin tức",
+      "to": "topic",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 51,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Tin tức",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 247,
+      "w": 994,
+      "h": 31,
+      "col": "#1d4060",
+      "text": "Dành cho trình độ của bạn",
+      "size": 21,
+      "weight": 700,
+      "align": "left",
+      "line": 31
+    },
+    {
+      "type": "text",
+      "x": 960,
+      "y": 253,
+      "w": 164,
+      "h": 21,
+      "to": "channels",
+      "col": "#1d4060",
+      "text": "Xem theo kênh",
+      "size": 14,
+      "weight": 600,
+      "align": "right",
+      "line": 21
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 299,
+      "w": 361.3333333333333,
+      "h": 249,
+      "name": "A weekend in London",
+      "to": "mode",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 361.3333333333333,
+          "h": 161,
+          "name": "Ảnh / london",
+          "r": 12,
+          "pic": "london",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 40,
+              "h": 25,
+              "name": "Cấp độ B1",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 40,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "B1",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 285.3333333333333,
+              "y": 124,
+              "w": 64,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / play",
+                  "ic": "play",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 35,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "06:20",
+                  "size": 10.5,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 176,
+          "w": 321.3333333333333,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "A weekend in London",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 210,
+          "w": 313.3333333333333,
+          "h": 21,
+          "col": "#607482",
+          "text": "Du lịch & văn hoá",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 337.3333333333333,
+          "y": 178,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 381.3333333333333,
+      "y": 299,
+      "w": 361.3333333333333,
+      "h": 249,
+      "name": "My first day at college",
+      "to": "mode",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 361.3333333333333,
+          "h": 161,
+          "name": "Ảnh / study",
+          "r": 12,
+          "pic": "study",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 40,
+              "h": 25,
+              "name": "Cấp độ B1",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 40,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "B1",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 285.3333333333333,
+              "y": 124,
+              "w": 64,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / play",
+                  "ic": "play",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 35,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "04:18",
+                  "size": 11,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 176,
+          "w": 321.3333333333333,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "My first day at college",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 210,
+          "w": 313.3333333333333,
+          "h": 21,
+          "col": "#607482",
+          "text": "Cuộc sống sinh viên",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 337.3333333333333,
+          "y": 178,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 762.6666666666666,
+      "y": 299,
+      "w": 361.3333333333333,
+      "h": 249,
+      "name": "The last train home",
+      "to": "mode",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 361.3333333333333,
+          "h": 161,
+          "name": "Ảnh / train",
+          "r": 12,
+          "pic": "train",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 40,
+              "h": 25,
+              "name": "Cấp độ A2",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 40,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "A2",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 285.3333333333333,
+              "y": 124,
+              "w": 64,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / play",
+                  "ic": "play",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 35,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "05:24",
+                  "size": 10.5,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 176,
+          "w": 321.3333333333333,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "The last train home",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 210,
+          "w": 313.3333333333333,
+          "h": 21,
+          "col": "#607482",
+          "text": "Kể chuyện",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 337.3333333333333,
+          "y": 178,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 568,
+      "w": 361.3333333333333,
+      "h": 249,
+      "name": "New York after dark",
+      "to": "mode",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 361.3333333333333,
+          "h": 161,
+          "name": "Ảnh / ny",
+          "r": 12,
+          "pic": "ny",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 40,
+              "h": 25,
+              "name": "Cấp độ B2",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 40,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "B2",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 285.3333333333333,
+              "y": 124,
+              "w": 64,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / play",
+                  "ic": "play",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 35,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "08:12",
+                  "size": 11,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 176,
+          "w": 321.3333333333333,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "New York after dark",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 210,
+          "w": 313.3333333333333,
+          "h": 21,
+          "col": "#607482",
+          "text": "Khám phá thành phố",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 337.3333333333333,
+          "y": 178,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 381.3333333333333,
+      "y": 568,
+      "w": 361.3333333333333,
+      "h": 249,
+      "name": "The power of a pause",
+      "to": "mode",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 361.3333333333333,
+          "h": 161,
+          "name": "Ảnh / microphone",
+          "r": 12,
+          "pic": "microphone",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 40,
+              "h": 25,
+              "name": "Cấp độ B2",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 40,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "B2",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 285.3333333333333,
+              "y": 124,
+              "w": 64,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / play",
+                  "ic": "play",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 35,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "12:08",
+                  "size": 11,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 176,
+          "w": 321.3333333333333,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "The power of a pause",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 210,
+          "w": 313.3333333333333,
+          "h": 21,
+          "col": "#607482",
+          "text": "Podcast",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 337.3333333333333,
+          "y": 178,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 762.6666666666666,
+      "y": 568,
+      "w": 361.3333333333333,
+      "h": 249,
+      "name": "At the farmers’ market",
+      "to": "mode",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 361.3333333333333,
+          "h": 161,
+          "name": "Ảnh / market",
+          "r": 12,
+          "pic": "market",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 40,
+              "h": 25,
+              "name": "Cấp độ A1",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 40,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "A1",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 285.3333333333333,
+              "y": 124,
+              "w": 64,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / play",
+                  "ic": "play",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 35,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "03:12",
+                  "size": 11,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 176,
+          "w": 321.3333333333333,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "At the farmers’ market",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 210,
+          "w": 313.3333333333333,
+          "h": 21,
+          "col": "#607482",
+          "text": "Mua sắm",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 337.3333333333333,
+          "y": 178,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 427,
+      "y": 835,
+      "w": 270,
+      "h": 44,
+      "name": "Nút / Bài học cộng đồng",
+      "to": "ugc",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 53.5,
+          "y": 13,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / users",
+          "ic": "users",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 79.5,
+          "y": 11.5,
+          "w": 137,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Bài học cộng đồng",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

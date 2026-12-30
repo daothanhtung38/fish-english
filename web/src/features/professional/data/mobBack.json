@@ -1,0 +1,192 @@
+{
+  "id": "mobBack",
+  "title": "Mobile  ·  Ôn từ vựng",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 20,
+      "y": 88,
+      "w": 209,
+      "h": 27,
+      "col": "#1d4060",
+      "text": "Coffee & conversation",
+      "size": 18,
+      "weight": 700,
+      "align": "left",
+      "line": 27
+    },
+    {
+      "type": "text",
+      "x": 280,
+      "y": 91,
+      "w": 90,
+      "h": 21,
+      "col": "#607482",
+      "text": "03 / 12",
+      "size": 14,
+      "weight": 600,
+      "align": "right",
+      "line": 21
+    },
+    {
+      "type": "progress",
+      "x": 20,
+      "y": 134,
+      "w": 350,
+      "h": 7,
+      "name": "Tiến độ 25%",
+      "bg": "#e3eaec",
+      "r": 7,
+      "children": [
+        { "type": "block", "x": 0, "y": 0, "w": 88, "h": 7, "name": "Đã hoàn thành", "bg": "#1d4060", "r": 7 }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 172,
+      "w": 350,
+      "h": 443,
+      "name": "Thẻ ghi nhớ",
+      "to": "mobCard",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        { "type": "image", "x": 14, "y": 14, "w": 322, "h": 175, "name": "Ảnh / tea", "r": 12, "pic": "tea" },
+        {
+          "type": "text",
+          "x": 10,
+          "y": 214,
+          "w": 330,
+          "h": 41,
+          "col": "#1d4060",
+          "text": "mang đi",
+          "size": 28,
+          "weight": 700,
+          "align": "center",
+          "line": 41
+        },
+        {
+          "type": "text",
+          "x": 15,
+          "y": 264,
+          "w": 320,
+          "h": 24,
+          "col": "#607482",
+          "text": "danh từ   •   A2",
+          "size": 16,
+          "weight": 500,
+          "align": "center",
+          "line": 24
+        },
+        {
+          "type": "text",
+          "x": 10,
+          "y": 334,
+          "w": 330,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "“Can I get a takeaway coffee?”",
+          "size": 16,
+          "weight": 600,
+          "align": "center",
+          "line": 24
+        },
+        {
+          "type": "text",
+          "x": 10,
+          "y": 372,
+          "w": 330,
+          "h": 19,
+          "col": "#607482",
+          "text": "Cho tôi một ly cà phê mang đi nhé.",
+          "size": 13,
+          "weight": 500,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 20,
+      "y": 647,
+      "w": 110,
+      "h": 54,
+      "name": "Nút / Ôn lại",
+      "to": "mobCard",
+      "bg": "#FCECE7",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 30.5,
+          "y": 16,
+          "w": 49,
+          "h": 22,
+          "col": "#AB463B",
+          "text": "Ôn lại",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 140,
+      "y": 647,
+      "w": 110,
+      "h": 54,
+      "name": "Nút / Còn khó",
+      "to": "mobCard",
+      "bg": "#e8f5f7",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 21.5,
+          "y": 16,
+          "w": 67,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Còn khó",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 260,
+      "y": 647,
+      "w": 110,
+      "h": 54,
+      "name": "Nút / Đã nhớ",
+      "to": "mobProfile",
+      "bg": "#267886",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 26,
+          "y": 16,
+          "w": 58,
+          "h": 22,
+          "col": "#FFFFFF",
+          "text": "Đã nhớ",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    }
+  ]
+}

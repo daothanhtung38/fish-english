@@ -1,0 +1,463 @@
+{
+  "id": "mobHome",
+  "title": "Mobile  ·  Tổng quan",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 20,
+      "y": 86,
+      "w": 256,
+      "h": 34,
+      "col": "#1d4060",
+      "text": "Chào buổi sáng, Tùng",
+      "size": 23,
+      "weight": 700,
+      "align": "left",
+      "line": 34
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 130,
+      "w": 127,
+      "h": 21,
+      "col": "#607482",
+      "text": "Mục tiêu hôm nay",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "text",
+      "x": 213,
+      "y": 130,
+      "w": 157,
+      "h": 21,
+      "to": "mobProfile",
+      "col": "#1d4060",
+      "text": "12 / 20 phút",
+      "size": 14,
+      "weight": 600,
+      "align": "right",
+      "line": 21
+    },
+    {
+      "type": "progress",
+      "x": 20,
+      "y": 164,
+      "w": 350,
+      "h": 6,
+      "name": "Tiến độ 60%",
+      "bg": "#e3eaec",
+      "r": 6,
+      "children": [
+        {
+          "type": "block",
+          "x": 0,
+          "y": 0,
+          "w": 210,
+          "h": 6,
+          "name": "Đã hoàn thành",
+          "bg": "#1d4060",
+          "r": 6
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "x": 20,
+      "y": 200,
+      "w": 350,
+      "h": 238,
+      "name": "Ảnh / tea",
+      "to": "mobListen",
+      "r": 13,
+      "pic": "tea",
+      "children": [
+        {
+          "type": "shade",
+          "x": 0,
+          "y": 0,
+          "w": 350,
+          "h": 238,
+          "name": "Tương phản nền",
+          "r": 13,
+          "gradient": {
+            "stops": [
+              [0, 0.01],
+              [0.32, 0.1],
+              [0.65, 0.64],
+              [1, 0.96]
+            ],
+            "dir": "bottom",
+            "colour": "#09151f"
+          }
+        },
+        {
+          "type": "block",
+          "x": 0,
+          "y": 0,
+          "w": 350,
+          "h": 238,
+          "name": "Độ tương phản",
+          "bg": "#08141d",
+          "r": 13,
+          "opacity": 0.41
+        },
+        {
+          "type": "icon",
+          "x": 20,
+          "y": 73,
+          "w": 17,
+          "h": 17,
+          "name": "Icon / headphones",
+          "ic": "headphones",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 73,
+          "w": 122,
+          "h": 18,
+          "col": "#FFFFFF",
+          "text": "NGHE CHÉP    /    A2",
+          "size": 12,
+          "weight": 600,
+          "align": "left",
+          "line": 18
+        },
+        {
+          "type": "text",
+          "x": 19,
+          "y": 102,
+          "w": 315,
+          "h": 35,
+          "col": "#FFFFFF",
+          "text": "Coffee with a friend",
+          "size": 24,
+          "weight": 700,
+          "align": "left",
+          "line": 35
+        },
+        {
+          "type": "text",
+          "x": 20,
+          "y": 146,
+          "w": 173,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Câu 8 / 24    ·    Còn 3 phút",
+          "size": 13,
+          "weight": 400,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "button",
+          "x": 20,
+          "y": 176,
+          "w": 146,
+          "h": 44,
+          "name": "Nút / Học tiếp",
+          "to": "mobListen",
+          "bg": "#FFFFFF",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 28,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / play",
+              "ic": "play",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 54,
+              "y": 11.5,
+              "w": 64,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Học tiếp",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 467,
+      "w": 154,
+      "h": 27,
+      "col": "#1d4060",
+      "text": "Luyện tập nhanh",
+      "size": 18,
+      "weight": 600,
+      "align": "left",
+      "line": 27
+    },
+    {
+      "type": "text",
+      "x": 251,
+      "y": 471,
+      "w": 119,
+      "h": 19,
+      "to": "mobExplore",
+      "col": "#1d4060",
+      "text": "Khám phá",
+      "size": 13,
+      "weight": 600,
+      "align": "right",
+      "line": 19
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 515,
+      "w": 350,
+      "h": 225,
+      "name": "Bài tập ngắn",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "block",
+          "x": 2,
+          "y": 1,
+          "w": 346,
+          "h": 74,
+          "name": "Luyện nói theo mẫu",
+          "to": "mobShadow",
+          "children": [
+            {
+              "type": "symbol",
+              "x": 13,
+              "y": 17,
+              "w": 40,
+              "h": 40,
+              "name": "Ký hiệu mic",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.4,
+                  "y": 10.4,
+                  "w": 19.2,
+                  "h": 19.2,
+                  "name": "Icon / mic",
+                  "ic": "mic",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 66,
+              "y": 14,
+              "w": 150,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Luyện nói theo mẫu",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 66,
+              "y": 41,
+              "w": 122,
+              "h": 19,
+              "col": "#607482",
+              "text": "Hội thoại  ·  5 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 312,
+              "y": 28,
+              "w": 17,
+              "h": 17,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 66,
+              "y": 73,
+              "w": 263,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 2,
+          "y": 75,
+          "w": 346,
+          "h": 74,
+          "name": "Viết đoạn văn",
+          "to": "mobWrite",
+          "children": [
+            {
+              "type": "symbol",
+              "x": 13,
+              "y": 17,
+              "w": 40,
+              "h": 40,
+              "name": "Ký hiệu pen-line",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.4,
+                  "y": 10.4,
+                  "w": 19.2,
+                  "h": 19.2,
+                  "name": "Icon / pen-line",
+                  "ic": "pen-line",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 66,
+              "y": 14,
+              "w": 109,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Viết đoạn văn",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 66,
+              "y": 41,
+              "w": 103,
+              "h": 19,
+              "col": "#607482",
+              "text": "B1  ·  80–100 từ",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 312,
+              "y": 28,
+              "w": 17,
+              "h": 17,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 66,
+              "y": 73,
+              "w": 263,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 2,
+          "y": 149,
+          "w": 346,
+          "h": 74,
+          "name": "Thi thử TOEIC",
+          "to": "mobExam",
+          "children": [
+            {
+              "type": "symbol",
+              "x": 13,
+              "y": 17,
+              "w": 40,
+              "h": 40,
+              "name": "Ký hiệu graduation-cap",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.4,
+                  "y": 10.4,
+                  "w": 19.2,
+                  "h": 19.2,
+                  "name": "Icon / graduation-cap",
+                  "ic": "graduation-cap",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 66,
+              "y": 14,
+              "w": 108,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Thi thử TOEIC",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 66,
+              "y": 41,
+              "w": 110,
+              "h": 19,
+              "col": "#607482",
+              "text": "10 câu  ·  12 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 312,
+              "y": 28,
+              "w": 17,
+              "h": 17,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

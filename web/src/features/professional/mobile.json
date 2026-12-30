@@ -1,0 +1,20 @@
+{
+  "mobHome": "home",
+  "mobExplore": "explore",
+  "mobListen": "listenActive",
+  "mobCheck": "check",
+  "mobShadow": "speak",
+  "mobFeedback": "speech",
+  "mobCard": "flash",
+  "mobBack": "back",
+  "mobWrite": "paragraphDo",
+  "mobWriteResult": "written",
+  "mobExam": "examRead",
+  "mobExamResult": "solution",
+  "mobStory": "story",
+  "mobCommunity": "community",
+  "mobVoice": "call",
+  "mobChat": "chat",
+  "mobProfile": "profile",
+  "mobPath": "path"
+}

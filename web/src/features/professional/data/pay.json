@@ -1,0 +1,516 @@
+{
+  "id": "pay",
+  "title": "Đơn hàng",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Thanh toán Fish Plus",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Bản thiết kế minh hoạ. Không phát sinh giao dịch.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Đổi gói",
+      "to": "price",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 59.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / repeat",
+          "ic": "repeat",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 85.5,
+          "y": 12.5,
+          "w": 55,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Đổi gói",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 110,
+      "w": 686,
+      "h": 626,
+      "name": "Phương thức thanh toán",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 28,
+          "y": 23,
+          "w": 630,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Chọn phương thức",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "choice",
+          "x": 25,
+          "y": 101,
+          "w": 636,
+          "h": 60,
+          "name": "Đáp án Thẻ nội địa",
+          "to": "pay",
+          "bg": "#e8f5f7",
+          "border": "#1d4060",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#1d4060",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#FFFFFF",
+                  "text": "A",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 554,
+              "h": 22,
+              "col": "#245570",
+              "text": "Thẻ nội địa",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "x": 25,
+          "y": 189,
+          "w": 636,
+          "h": 60,
+          "name": "Đáp án Thẻ quốc tế",
+          "to": "pay",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "B",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 554,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Thẻ quốc tế",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "x": 25,
+          "y": 277,
+          "w": 636,
+          "h": 60,
+          "name": "Đáp án Ví điện tử",
+          "to": "pay",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "C",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 554,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Ví điện tử",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 25,
+          "y": 407,
+          "w": 234,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Email nhận xác nhận đơn hàng",
+          "size": 15,
+          "weight": 600,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "input",
+          "x": 25,
+          "y": 454,
+          "w": 636,
+          "h": 48,
+          "name": "Ô nhập / ban@example.com",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 16,
+              "y": 14.5,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / mail",
+              "ic": "mail",
+              "col": "#607482"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 13,
+              "w": 576,
+              "h": 21,
+              "col": "#607482",
+              "text": "ban@example.com",
+              "size": 14,
+              "weight": 500,
+              "align": "left",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 25,
+          "y": 551,
+          "w": 306,
+          "h": 21,
+          "col": "#607482",
+          "text": "Bạn có thể xem lại đơn hàng trong Cài đặt.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 707,
+      "y": 110,
+      "w": 417,
+      "h": 538,
+      "name": "Tóm tắt đơn",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 25,
+          "y": 25,
+          "w": 368,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Thông tin đơn hàng",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 25,
+          "y": 106,
+          "w": 81,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Fish Plus",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 207,
+          "y": 106,
+          "w": 177,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "12 tháng",
+          "size": 16,
+          "weight": 700,
+          "align": "right",
+          "line": 24
+        },
+        {
+          "type": "divider",
+          "x": 24,
+          "y": 149,
+          "w": 365,
+          "h": 1,
+          "name": "Đường phân cách",
+          "bg": "#dce7ec"
+        },
+        {
+          "type": "text",
+          "x": 25,
+          "y": 176,
+          "w": 63,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Đơn giá",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 207,
+          "y": 176,
+          "w": 177,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "499.000 đ",
+          "size": 16,
+          "weight": 700,
+          "align": "right",
+          "line": 24
+        },
+        {
+          "type": "divider",
+          "x": 24,
+          "y": 219,
+          "w": 365,
+          "h": 1,
+          "name": "Đường phân cách",
+          "bg": "#dce7ec"
+        },
+        {
+          "type": "text",
+          "x": 25,
+          "y": 246,
+          "w": 72,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Giảm giá",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 207,
+          "y": 246,
+          "w": 177,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "0 đ",
+          "size": 16,
+          "weight": 700,
+          "align": "right",
+          "line": 24
+        },
+        {
+          "type": "divider",
+          "x": 24,
+          "y": 289,
+          "w": 365,
+          "h": 1,
+          "name": "Đường phân cách",
+          "bg": "#dce7ec"
+        },
+        {
+          "type": "text",
+          "x": 25,
+          "y": 316,
+          "w": 128,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Tổng thanh toán",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 207,
+          "y": 316,
+          "w": 177,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "499.000 đ",
+          "size": 16,
+          "weight": 700,
+          "align": "right",
+          "line": 24
+        },
+        {
+          "type": "divider",
+          "x": 24,
+          "y": 359,
+          "w": 365,
+          "h": 1,
+          "name": "Đường phân cách",
+          "bg": "#dce7ec"
+        },
+        {
+          "type": "button",
+          "x": 25,
+          "y": 438,
+          "w": 366,
+          "h": 44,
+          "name": "Nút / Xác nhận thanh toán",
+          "to": "paid",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 94,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / lock",
+              "ic": "lock",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 120,
+              "y": 11.5,
+              "w": 152,
+              "h": 21,
+              "col": "#FFFFFF",
+              "text": "Xác nhận thanh toán",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

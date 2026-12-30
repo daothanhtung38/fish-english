@@ -1,0 +1,326 @@
+{
+  "id": "report",
+  "title": "Báo cáo và chặn",
+  "width": 586,
+  "height": 498,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 486,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Báo cáo nội dung",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 532,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "post",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 522,
+      "h": 21,
+      "col": "#607482",
+      "text": "Chọn lý do để đội ngũ kiểm duyệt xem xét.",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "choice",
+      "x": 30,
+      "y": 116,
+      "w": 526,
+      "h": 55,
+      "name": "Đáp án Quấy rối hoặc xúc phạm",
+      "to": "report",
+      "bg": "#e8f5f7",
+      "border": "#1d4060",
+      "r": 12,
+      "children": [
+        {
+          "type": "block",
+          "x": 14,
+          "y": 11.5,
+          "w": 32,
+          "h": 32,
+          "name": "Khối",
+          "bg": "#1d4060",
+          "r": 16,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 6,
+              "w": 32,
+              "h": 21,
+              "col": "#FFFFFF",
+              "text": "A",
+              "size": 14,
+              "weight": 700,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 62,
+          "y": 16,
+          "w": 444,
+          "h": 22,
+          "col": "#245570",
+          "text": "Quấy rối hoặc xúc phạm",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "x": 30,
+      "y": 184,
+      "w": 526,
+      "h": 55,
+      "name": "Đáp án Quảng cáo, spam",
+      "to": "report",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 12,
+      "children": [
+        {
+          "type": "block",
+          "x": 14,
+          "y": 11.5,
+          "w": 32,
+          "h": 32,
+          "name": "Khối",
+          "bg": "#f6f9fb",
+          "r": 16,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 6,
+              "w": 32,
+              "h": 21,
+              "col": "#607482",
+              "text": "B",
+              "size": 14,
+              "weight": 700,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 62,
+          "y": 16,
+          "w": 444,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Quảng cáo, spam",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "x": 30,
+      "y": 252,
+      "w": 526,
+      "h": 55,
+      "name": "Đáp án Nội dung không phù hợp",
+      "to": "report",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 12,
+      "children": [
+        {
+          "type": "block",
+          "x": 14,
+          "y": 11.5,
+          "w": 32,
+          "h": 32,
+          "name": "Khối",
+          "bg": "#f6f9fb",
+          "r": 16,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 6,
+              "w": 32,
+              "h": 21,
+              "col": "#607482",
+              "text": "C",
+              "size": 14,
+              "weight": 700,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 62,
+          "y": 16,
+          "w": 444,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Nội dung không phù hợp",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "x": 30,
+      "y": 320,
+      "w": 526,
+      "h": 55,
+      "name": "Đáp án Lý do khác",
+      "to": "report",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 12,
+      "children": [
+        {
+          "type": "block",
+          "x": 14,
+          "y": 11.5,
+          "w": 32,
+          "h": 32,
+          "name": "Khối",
+          "bg": "#f6f9fb",
+          "r": 16,
+          "children": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 6,
+              "w": 32,
+              "h": 21,
+              "col": "#607482",
+              "text": "D",
+              "size": 14,
+              "weight": 700,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 62,
+          "y": 16,
+          "w": 444,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Lý do khác",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 30,
+      "y": 419,
+      "w": 218,
+      "h": 44,
+      "name": "Nút / Chặn tài khoản",
+      "to": "community",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 40,
+          "y": 13,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / ban",
+          "ic": "ban",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 66,
+          "y": 11.5,
+          "w": 112,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Chặn tài khoản",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 263,
+      "y": 419,
+      "w": 293,
+      "h": 44,
+      "name": "Nút / Gửi báo cáo",
+      "to": "community",
+      "bg": "#FCECE7",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 88,
+          "y": 13,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / flag",
+          "ic": "flag",
+          "col": "#AB463B"
+        },
+        {
+          "type": "text",
+          "x": 114,
+          "y": 11.5,
+          "w": 91,
+          "h": 21,
+          "col": "#AB463B",
+          "text": "Gửi báo cáo",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

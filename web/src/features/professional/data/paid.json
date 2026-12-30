@@ -1,0 +1,93 @@
+{
+  "id": "paid",
+  "title": "Hoàn tất thanh toán",
+  "width": 548,
+  "height": 380,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 448,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Đã kích hoạt Fish Plus",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 494,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "pay",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 484,
+      "h": 21,
+      "col": "#607482",
+      "text": "Gói học có hiệu lực trong 12 tháng kể từ hôm nay.",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "symbol",
+      "x": 232,
+      "y": 137,
+      "w": 84,
+      "h": 84,
+      "name": "Ký hiệu circle-check",
+      "bg": "#e8f5f7",
+      "r": 20,
+      "children": [
+        {
+          "type": "icon",
+          "x": 21.84,
+          "y": 21.84,
+          "w": 40.32,
+          "h": 40.32,
+          "name": "Icon / circle-check",
+          "ic": "circle-check",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 299,
+      "w": 484,
+      "h": 44,
+      "name": "Nút / Khám phá bài học",
+      "to": "explore",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 176,
+          "y": 11.5,
+          "w": 132,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Khám phá bài học",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,856 @@
+{
+  "id": "mine",
+  "title": "Bài của tôi",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Bài học của tôi",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Quản lý video đã nhập, bản nháp và nội dung chia sẻ.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Nhập video mới",
+      "to": "import",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 29.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / plus",
+          "ic": "plus",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 55.5,
+          "y": 12.5,
+          "w": 115,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Nhập video mới",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 100,
+      "w": 94,
+      "h": 40,
+      "name": "Nút / Đã tạo   7",
+      "to": "mine",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 66,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Đã tạo   7",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 103,
+      "y": 100,
+      "w": 116,
+      "h": 40,
+      "name": "Nút / Đang xử lý   1",
+      "to": "processing",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 88,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Đang xử lý   1",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 228,
+      "y": 100,
+      "w": 112,
+      "h": 40,
+      "name": "Nút / Bản nháp   2",
+      "to": "edit",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 84,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Bản nháp   2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 349,
+      "y": 100,
+      "w": 119,
+      "h": 40,
+      "name": "Nút / Đã chia sẻ   3",
+      "to": "ugc",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 91,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Đã chia sẻ   3",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 175,
+      "w": 734,
+      "h": 648,
+      "name": "Video đã tạo",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 556,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Video đã tạo",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 546,
+          "y": 27,
+          "w": 164,
+          "h": 21,
+          "to": "mine",
+          "col": "#1d4060",
+          "text": "Mới nhất",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 710,
+          "h": 94,
+          "name": "Mục / Coffee with a friend",
+          "to": "edit",
+          "r": 12,
+          "children": [
+            {
+              "type": "image",
+              "x": 12,
+              "y": 24,
+              "w": 46,
+              "h": 46,
+              "name": "Ảnh / tea",
+              "r": 10,
+              "pic": "tea"
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 24.5,
+              "w": 512,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Coffee with a friend",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 50.5,
+              "w": 512,
+              "h": 19,
+              "col": "#607482",
+              "text": "A2   •   03:42   •   Công khai",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 588,
+              "y": 37,
+              "w": 82,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Chỉnh sửa",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 680,
+              "y": 38,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 93,
+              "w": 686,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 159,
+          "w": 710,
+          "h": 94,
+          "name": "Mục / A weekend in London",
+          "to": "edit",
+          "r": 12,
+          "children": [
+            {
+              "type": "image",
+              "x": 12,
+              "y": 24,
+              "w": 46,
+              "h": 46,
+              "name": "Ảnh / london",
+              "r": 10,
+              "pic": "london"
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 24.5,
+              "w": 512,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "A weekend in London",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 50.5,
+              "w": 512,
+              "h": 19,
+              "col": "#607482",
+              "text": "B1   •   06:20   •   Riêng tư",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 588,
+              "y": 37,
+              "w": 82,
+              "h": 19,
+              "col": "#267886",
+              "text": "Chỉnh sửa",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 680,
+              "y": 38,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 93,
+              "w": 686,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 253,
+          "w": 710,
+          "h": 94,
+          "name": "Mục / My first day at college",
+          "to": "edit",
+          "r": 12,
+          "children": [
+            {
+              "type": "image",
+              "x": 12,
+              "y": 24,
+              "w": 46,
+              "h": 46,
+              "name": "Ảnh / study",
+              "r": 10,
+              "pic": "study"
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 24.5,
+              "w": 512,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "My first day at college",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 50.5,
+              "w": 512,
+              "h": 19,
+              "col": "#607482",
+              "text": "B1   •   04:18   •   Công khai",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 588,
+              "y": 37,
+              "w": 82,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Chỉnh sửa",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 680,
+              "y": 38,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 93,
+              "w": 686,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 347,
+          "w": 710,
+          "h": 94,
+          "name": "Mục / The last train home",
+          "to": "edit",
+          "r": 12,
+          "children": [
+            {
+              "type": "image",
+              "x": 12,
+              "y": 24,
+              "w": 46,
+              "h": 46,
+              "name": "Ảnh / train",
+              "r": 10,
+              "pic": "train"
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 24.5,
+              "w": 512,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "The last train home",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 50.5,
+              "w": 512,
+              "h": 19,
+              "col": "#607482",
+              "text": "A2   •   05:24   •   Riêng tư",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 588,
+              "y": 37,
+              "w": 82,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Chỉnh sửa",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 680,
+              "y": 38,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 93,
+              "w": 686,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 441,
+          "w": 710,
+          "h": 94,
+          "name": "Mục / New York after dark",
+          "to": "edit",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 12, "y": 24, "w": 46, "h": 46, "name": "Ảnh / ny", "r": 10, "pic": "ny" },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 24.5,
+              "w": 512,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "New York after dark",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 50.5,
+              "w": 512,
+              "h": 19,
+              "col": "#607482",
+              "text": "B2   •   08:12   •   Công khai",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 588,
+              "y": 37,
+              "w": 82,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Chỉnh sửa",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 680,
+              "y": 38,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 93,
+              "w": 686,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 535,
+          "w": 710,
+          "h": 94,
+          "name": "Mục / The power of a pause",
+          "to": "edit",
+          "r": 12,
+          "children": [
+            {
+              "type": "image",
+              "x": 12,
+              "y": 24,
+              "w": 46,
+              "h": 46,
+              "name": "Ảnh / microphone",
+              "r": 10,
+              "pic": "microphone"
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 24.5,
+              "w": 512,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "The power of a pause",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 50.5,
+              "w": 512,
+              "h": 19,
+              "col": "#607482",
+              "text": "B2   •   12:08   •   Riêng tư",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 588,
+              "y": 37,
+              "w": 82,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Chỉnh sửa",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 680,
+              "y": 38,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 93,
+              "w": 686,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 754,
+      "y": 175,
+      "w": 370,
+      "h": 245,
+      "name": "Lượt tạo bài",
+      "bg": "#17364f",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / sparkles",
+          "ic": "sparkles",
+          "col": "#d1dee1"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 324,
+          "h": 28,
+          "col": "#FFFFFF",
+          "text": "Lượt tạo bài",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 322,
+          "h": 44,
+          "col": "#d6e7eb",
+          "text": "Bạn còn 28 trong 35 lượt tháng này.\nLàm mới vào ngày 1 tháng 1.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 183,
+          "w": 150,
+          "h": 40,
+          "name": "Nút / Xem gói học",
+          "to": "price",
+          "bg": "#ebf4f6",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 20,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#17364f"
+            },
+            {
+              "type": "text",
+              "x": 44,
+              "y": 10.5,
+              "w": 86,
+              "h": 19,
+              "col": "#17364f",
+              "text": "Xem gói học",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 754,
+      "y": 438,
+      "w": 370,
+      "h": 208,
+      "name": "Đang tạo phụ đề",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / loader",
+          "ic": "loader",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 324,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Đang tạo phụ đề",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 322,
+          "h": 22,
+          "col": "#607482",
+          "text": "How coffee travels   •   64%",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 146,
+          "w": 147,
+          "h": 40,
+          "name": "Nút / Xem tiến độ",
+          "to": "processing",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 20,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 44,
+              "y": 10.5,
+              "w": 83,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Xem tiến độ",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1054 @@
+{
+  "id": "essay",
+  "title": "IELTS Writing",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "IELTS Writing",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Band mục tiêu 7.0   •   Chọn dạng đề để luyện đoạn hoặc viết cả bài.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Tự ra đề",
+      "to": "own",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 56,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / plus",
+          "ic": "plus",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 12.5,
+          "w": 62,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Tự ra đề",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 105,
+      "w": 143,
+      "h": 40,
+      "name": "Nút / Task 1 Academic",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 115,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Task 1 Academic",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 152,
+      "y": 105,
+      "w": 128,
+      "h": 40,
+      "name": "Nút / Task 1 General",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 100,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Task 1 General",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 289,
+      "y": 105,
+      "w": 75,
+      "h": 40,
+      "name": "Nút / Task 2",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 47,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Task 2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 173,
+      "w": 74,
+      "h": 40,
+      "name": "Nút / Tất cả",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 46,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Tất cả",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 83,
+      "y": 173,
+      "w": 92,
+      "h": 40,
+      "name": "Nút / Giáo dục",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 64,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Giáo dục",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 184,
+      "y": 173,
+      "w": 104,
+      "h": 40,
+      "name": "Nút / Môi trường",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 76,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Môi trường",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 297,
+      "y": 173,
+      "w": 103,
+      "h": 40,
+      "name": "Nút / Công nghệ",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 75,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Công nghệ",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 409,
+      "y": 173,
+      "w": 91,
+      "h": 40,
+      "name": "Nút / Đã chấm",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 63,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Đã chấm",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 247,
+      "w": 733,
+      "h": 600,
+      "name": "Chọn đề luyện",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 555,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Chọn đề luyện",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 545,
+          "y": 27,
+          "w": 164,
+          "h": 21,
+          "to": "essayDo",
+          "col": "#1d4060",
+          "text": "6 đề",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 709,
+          "h": 86,
+          "name": "Mục / Should exams be replaced?",
+          "to": "essayDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "01",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20.5,
+              "w": 525,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Should exams be replaced?",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46.5,
+              "w": 525,
+              "h": 19,
+              "col": "#607482",
+              "text": "Giáo dục    •    250 từ    •    40 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 601,
+              "y": 33,
+              "w": 68,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Viết bài",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 679,
+              "y": 34,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 85,
+              "w": 685,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 151,
+          "w": 709,
+          "h": 86,
+          "name": "Mục / Learning from home",
+          "to": "essayDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "02",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20.5,
+              "w": 525,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Learning from home",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46.5,
+              "w": 525,
+              "h": 19,
+              "col": "#607482",
+              "text": "Môi trường    •    250 từ    •    40 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 601,
+              "y": 33,
+              "w": 68,
+              "h": 19,
+              "col": "#267886",
+              "text": "Viết bài",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 679,
+              "y": 34,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 85,
+              "w": 685,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 237,
+          "w": 709,
+          "h": 86,
+          "name": "Mục / Public transport",
+          "to": "essayDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "03",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20.5,
+              "w": 525,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Public transport",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46.5,
+              "w": 525,
+              "h": 19,
+              "col": "#607482",
+              "text": "Công nghệ    •    250 từ    •    40 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 601,
+              "y": 33,
+              "w": 68,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Viết bài",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 679,
+              "y": 34,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 85,
+              "w": 685,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 323,
+          "w": 709,
+          "h": 86,
+          "name": "Mục / AI at work",
+          "to": "essayDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "04",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20.5,
+              "w": 525,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "AI at work",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46.5,
+              "w": 525,
+              "h": 19,
+              "col": "#607482",
+              "text": "Giáo dục    •    250 từ    •    40 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 601,
+              "y": 33,
+              "w": 68,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Viết bài",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 679,
+              "y": 34,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 85,
+              "w": 685,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 409,
+          "w": 709,
+          "h": 86,
+          "name": "Mục / City life",
+          "to": "essayDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "05",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20.5,
+              "w": 525,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "City life",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46.5,
+              "w": 525,
+              "h": 19,
+              "col": "#607482",
+              "text": "Môi trường    •    250 từ    •    40 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 601,
+              "y": 33,
+              "w": 68,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Viết bài",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 679,
+              "y": 34,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 85,
+              "w": 685,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 495,
+          "w": 709,
+          "h": 86,
+          "name": "Mục / Protecting our oceans",
+          "to": "essayDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 22,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "06",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20.5,
+              "w": 525,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Protecting our oceans",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46.5,
+              "w": 525,
+              "h": 19,
+              "col": "#607482",
+              "text": "Công nghệ    •    250 từ    •    40 phút",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 601,
+              "y": 33,
+              "w": 68,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Viết bài",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 679,
+              "y": 34,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 85,
+              "w": 685,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 754,
+      "y": 247,
+      "w": 370,
+      "h": 236,
+      "name": "Luyện theo mẫu",
+      "bg": "#17364f",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / book-open",
+          "ic": "book-open",
+          "col": "#d1dee1"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 324,
+          "h": 28,
+          "col": "#FFFFFF",
+          "text": "Luyện theo mẫu",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 322,
+          "h": 44,
+          "col": "#d6e7eb",
+          "text": "Xem dàn ý và học cụm từ cần thiết\ntrước khi bắt đầu viết.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 174,
+          "w": 155,
+          "h": 40,
+          "name": "Nút / Dịch bài mẫu",
+          "to": "translate",
+          "bg": "#ebf4f6",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 20.5,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#17364f"
+            },
+            {
+              "type": "text",
+              "x": 44.5,
+              "y": 10.5,
+              "w": 90,
+              "h": 19,
+              "col": "#17364f",
+              "text": "Dịch bài mẫu",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 754,
+      "y": 503,
+      "w": 370,
+      "h": 236,
+      "name": "So sánh hai lần viết",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / history",
+          "ic": "history",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 324,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "So sánh hai lần viết",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 322,
+          "h": 44,
+          "col": "#607482",
+          "text": "Xem các câu đã sửa và gợi ý\ncho bài tiếp theo.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 174,
+          "w": 150,
+          "h": 40,
+          "name": "Nút / Xem kết quả",
+          "to": "written",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 20,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 44,
+              "y": 10.5,
+              "w": 86,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Xem kết quả",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

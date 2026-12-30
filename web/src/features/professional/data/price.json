@@ -1,0 +1,793 @@
+{
+  "id": "price",
+  "title": "Bảng giá",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Chọn gói học",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Mức giá minh hoạ   •   Thanh toán một lần theo kỳ bạn chọn.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Nhập mã kích hoạt",
+      "to": "code",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 18.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / ticket",
+          "ic": "ticket",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 44.5,
+          "y": 12.5,
+          "w": 137,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Nhập mã kích hoạt",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 99,
+      "w": 80,
+      "h": 40,
+      "name": "Nút / 1 tháng",
+      "to": "price",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 52,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "1 tháng",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 89,
+      "y": 99,
+      "w": 83,
+      "h": 40,
+      "name": "Nút / 3 tháng",
+      "to": "price",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 55,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "3 tháng",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 181,
+      "y": 99,
+      "w": 69,
+      "h": 40,
+      "name": "Nút / 1 năm",
+      "to": "pay",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 41,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "1 năm",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 259,
+      "y": 99,
+      "w": 88,
+      "h": 40,
+      "name": "Nút / Trọn đời",
+      "to": "price",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 60,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Trọn đời",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 178,
+      "w": 360,
+      "h": 520,
+      "name": "Miễn phí",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 26,
+          "y": 30,
+          "w": 93,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Miễn phí",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 92,
+          "w": 54,
+          "h": 45,
+          "col": "#1d4060",
+          "text": "0 đ",
+          "size": 31,
+          "weight": 700,
+          "align": "left",
+          "line": 45
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 149,
+          "w": 79,
+          "h": 21,
+          "col": "#607482",
+          "text": "Dùng ngay",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 212,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#267886"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 210,
+          "w": 117,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Bài nghe cơ bản",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 251,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#267886"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 249,
+          "w": 128,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Nhại âm từng câu",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 290,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#267886"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 288,
+          "w": 109,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Sổ tay cá nhân",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 329,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#267886"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 327,
+          "w": 129,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Ôn tập hằng ngày",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 445,
+          "w": 312,
+          "h": 44,
+          "name": "Nút / Đang sử dụng",
+          "to": "home",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 105.5,
+              "y": 11.5,
+              "w": 101,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Đang sử dụng",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 382,
+      "y": 178,
+      "w": 360,
+      "h": 520,
+      "name": "Fish Plus",
+      "bg": "#17364f",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 26,
+          "y": 30,
+          "w": 112,
+          "h": 31,
+          "col": "#FFFFFF",
+          "text": "Fish Plus",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 92,
+          "w": 175,
+          "h": 45,
+          "col": "#E4BD7F",
+          "text": "499.000 đ",
+          "size": 31,
+          "weight": 700,
+          "align": "left",
+          "line": 45
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 149,
+          "w": 210,
+          "h": 21,
+          "col": "#d1dee1",
+          "text": "12 tháng   •   41.583 đ / tháng",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 212,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#E4BD7F"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 210,
+          "w": 150,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Mở kho bài nâng cao",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 251,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#E4BD7F"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 249,
+          "w": 186,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "35 video tự tạo mỗi tháng",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 290,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#E4BD7F"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 288,
+          "w": 193,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Toàn bộ đề IELTS và TOEIC",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 329,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#E4BD7F"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 327,
+          "w": 145,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Chấm bài viết với AI",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 368,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#E4BD7F"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 366,
+          "w": 128,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Không quảng cáo",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 445,
+          "w": 312,
+          "h": 44,
+          "name": "Nút / Chọn gói",
+          "to": "pay",
+          "bg": "#ebf4f6",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 122,
+              "y": 11.5,
+              "w": 68,
+              "h": 21,
+              "col": "#17364f",
+              "text": "Chọn gói",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 764,
+      "y": 178,
+      "w": 360,
+      "h": 520,
+      "name": "Trọn đời",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 26,
+          "y": 30,
+          "w": 93,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Trọn đời",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 92,
+          "w": 198,
+          "h": 45,
+          "col": "#1d4060",
+          "text": "1.290.000 đ",
+          "size": 31,
+          "weight": 700,
+          "align": "left",
+          "line": 45
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 149,
+          "w": 141,
+          "h": 21,
+          "col": "#607482",
+          "text": "Thanh toán một lần",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 212,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#267886"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 210,
+          "w": 161,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Toàn bộ quyền lợi Plus",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 251,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#267886"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 249,
+          "w": 105,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Không hết hạn",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 290,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#267886"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 288,
+          "w": 128,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Nhận học liệu mới",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 329,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / check",
+          "ic": "check",
+          "col": "#267886"
+        },
+        {
+          "type": "text",
+          "x": 56,
+          "y": 327,
+          "w": 99,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Hỗ trợ ưu tiên",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 445,
+          "w": 312,
+          "h": 44,
+          "name": "Nút / Chọn gói",
+          "to": "pay",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 122,
+              "y": 11.5,
+              "w": 68,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Chọn gói",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "row",
+      "x": 0,
+      "y": 749,
+      "w": 1124,
+      "h": 76,
+      "name": "Mục / Bạn cần trợ giúp?",
+      "to": "contact",
+      "r": 12,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 12,
+          "y": 17,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu circle-help",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / circle-help",
+              "ic": "circle-help",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 15.5,
+          "w": 944,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Bạn cần trợ giúp?",
+          "size": 15,
+          "weight": 600,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 41.5,
+          "w": 944,
+          "h": 19,
+          "col": "#607482",
+          "text": "Xem câu hỏi thường gặp và cách liên hệ.",
+          "size": 13,
+          "weight": 400,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 1020,
+          "y": 28,
+          "w": 64,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Liên hệ",
+          "size": 13,
+          "weight": 600,
+          "align": "right",
+          "line": 19
+        },
+        {
+          "type": "icon",
+          "x": 1094,
+          "y": 29,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / chevron-right",
+          "ic": "chevron-right",
+          "col": "#607482"
+        },
+        { "type": "divider", "x": 12, "y": 75, "w": 1100, "h": 1, "name": "Đường phân cách", "bg": "#dce7ec" }
+      ]
+    }
+  ]
+}

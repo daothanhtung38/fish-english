@@ -1,0 +1,1229 @@
+{
+  "id": "voice",
+  "title": "Luyện nói cộng đồng",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Tìm bạn luyện nói",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Nói chuyện 1–1 hoặc tham gia phòng nhóm tối đa 5 thành viên.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Tạo phòng",
+      "to": "room",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 47.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / plus",
+          "ic": "plus",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 73.5,
+          "y": 12.5,
+          "w": 79,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Tạo phòng",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 105,
+      "w": 699,
+      "h": 724,
+      "name": "Chọn đối tác",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 28,
+          "y": 28,
+          "w": 254,
+          "h": 32,
+          "col": "#1d4060",
+          "text": "Ghép đôi theo trình độ",
+          "size": 22,
+          "weight": 700,
+          "align": "left",
+          "line": 32
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 87,
+          "w": 132,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Trình độ của bạn",
+          "size": 15,
+          "weight": 600,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 28,
+          "y": 121,
+          "w": 48,
+          "h": 40,
+          "name": "Nút / A1",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 20,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "A1",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 85,
+          "y": 121,
+          "w": 51,
+          "h": 40,
+          "name": "Nút / A2",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 23,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "A2",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 145,
+          "y": 121,
+          "w": 48,
+          "h": 40,
+          "name": "Nút / B1",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 20,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "B1",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 202,
+          "y": 121,
+          "w": 51,
+          "h": 40,
+          "name": "Nút / B2",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 23,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "B2",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 262,
+          "y": 121,
+          "w": 48,
+          "h": 40,
+          "name": "Nút / C1",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 20,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "C1",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 319,
+          "y": 121,
+          "w": 51,
+          "h": 40,
+          "name": "Nút / C2",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 23,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "C2",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 217,
+          "w": 204,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "Bạn muốn nói về điều gì?",
+          "size": 16,
+          "weight": 600,
+          "align": "left",
+          "line": 24
+        },
+        {
+          "type": "text",
+          "x": 420,
+          "y": 218,
+          "w": 241,
+          "h": 21,
+          "col": "#607482",
+          "text": "3 / 10 đã chọn",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 28,
+          "y": 263,
+          "w": 91,
+          "h": 40,
+          "name": "Nút / Daily life",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 63,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Daily life",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 128,
+          "y": 263,
+          "w": 134,
+          "h": 40,
+          "name": "Nút / IELTS Speaking",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 106,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "IELTS Speaking",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 271,
+          "y": 263,
+          "w": 77,
+          "h": 40,
+          "name": "Nút / Du lịch",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 49,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Du lịch",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 357,
+          "y": 263,
+          "w": 90,
+          "h": 40,
+          "name": "Nút / Âm nhạc",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 62,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Âm nhạc",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 28,
+          "y": 319,
+          "w": 74,
+          "h": 40,
+          "name": "Nút / TOEIC",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 46,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "TOEIC",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 111,
+          "y": 319,
+          "w": 87,
+          "h": 40,
+          "name": "Nút / Ẩm thực",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 59,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Ẩm thực",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 207,
+          "y": 319,
+          "w": 86,
+          "h": 40,
+          "name": "Nút / Văn hoá",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 58,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Văn hoá",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 302,
+          "y": 319,
+          "w": 103,
+          "h": 40,
+          "name": "Nút / Công nghệ",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 75,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Công nghệ",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 414,
+          "y": 319,
+          "w": 92,
+          "h": 40,
+          "name": "Nút / Thể thao",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 64,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Thể thao",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 28,
+          "y": 375,
+          "w": 93,
+          "h": 40,
+          "name": "Nút / Phim ảnh",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 65,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Phim ảnh",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 130,
+          "y": 375,
+          "w": 99,
+          "h": 40,
+          "name": "Nút / Công việc",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 71,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Công việc",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 238,
+          "y": 375,
+          "w": 66,
+          "h": 40,
+          "name": "Nút / Sách",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 38,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Sách",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 313,
+          "y": 375,
+          "w": 107,
+          "h": 40,
+          "name": "Nút / Trường học",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 79,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Trường học",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 27,
+          "y": 469,
+          "w": 643,
+          "h": 89,
+          "name": "Kiểm tra thiết bị",
+          "to": "mic",
+          "bg": "#f6f9fb",
+          "r": 14,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 17,
+              "y": 21,
+              "w": 46,
+              "h": 46,
+              "name": "Ký hiệu mic",
+              "bg": "#e8f5f7",
+              "r": 11,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 11.96,
+                  "y": 11.96,
+                  "w": 22.08,
+                  "h": 22.08,
+                  "name": "Icon / mic",
+                  "ic": "mic",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 83,
+              "y": 20,
+              "w": 199,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Kiểm tra mic trước khi gọi",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 83,
+              "y": 48,
+              "w": 265,
+              "h": 19,
+              "col": "#607482",
+              "text": "Cho phép sử dụng mic khi bạn sẵn sàng.",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "button",
+              "x": 495,
+              "y": 22,
+              "w": 132,
+              "h": 44,
+              "name": "Nút / Kiểm tra",
+              "to": "mic",
+              "bg": "#FFFFFF",
+              "border": "#dce7ec",
+              "r": 9,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 33.5,
+                  "y": 11.5,
+                  "w": 65,
+                  "h": 21,
+                  "col": "#1d4060",
+                  "text": "Kiểm tra",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 27,
+          "y": 606,
+          "w": 643,
+          "h": 54,
+          "name": "Nút / Tìm bạn cùng nói",
+          "to": "mic",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 241.5,
+              "y": 18,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / phone",
+              "ic": "phone",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 267.5,
+              "y": 16,
+              "w": 134,
+              "h": 22,
+              "col": "#FFFFFF",
+              "text": "Tìm bạn cùng nói",
+              "size": 15,
+              "weight": 600,
+              "align": "center",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 16,
+          "y": 679,
+          "w": 661,
+          "h": 19,
+          "to": "policy",
+          "col": "#607482",
+          "text": "Quy tắc cộng đồng và quyền riêng tư",
+          "size": 13,
+          "weight": 500,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 721,
+      "y": 105,
+      "w": 403,
+      "h": 648,
+      "name": "Phòng đang mở",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 225,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Phòng đang mở",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 215,
+          "y": 27,
+          "w": 164,
+          "h": 21,
+          "to": "voice",
+          "col": "#1d4060",
+          "text": "Làm mới",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 379,
+          "h": 94,
+          "name": "Mục / Speak without fear",
+          "to": "call",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 12, "y": 24, "w": 46, "h": 46, "name": "Ảnh / p1", "r": 23, "pic": "p1" },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 24.5,
+              "w": 219,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Speak without fear",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 50.5,
+              "w": 219,
+              "h": 19,
+              "col": "#607482",
+              "text": "B1   •   Công khai",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 295,
+              "y": 37,
+              "w": 44,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "1 / 3",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 349,
+              "y": 38,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 93,
+              "w": 355,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 159,
+          "w": 379,
+          "h": 94,
+          "name": "Mục / Coffee & chat",
+          "to": "call",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 12, "y": 24, "w": 46, "h": 46, "name": "Ảnh / p2", "r": 23, "pic": "p2" },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 24.5,
+              "w": 216,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Coffee & chat",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 50.5,
+              "w": 216,
+              "h": 19,
+              "col": "#607482",
+              "text": "A2   •   Công khai",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 292,
+              "y": 37,
+              "w": 47,
+              "h": 19,
+              "col": "#267886",
+              "text": "2 / 5",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 349,
+              "y": 38,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 93,
+              "w": 355,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 253,
+          "w": 379,
+          "h": 94,
+          "name": "Mục / IELTS Speaking Part 1",
+          "to": "call",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 12, "y": 24, "w": 46, "h": 46, "name": "Ảnh / p3", "r": 23, "pic": "p3" },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 24.5,
+              "w": 219,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "IELTS Speaking Part 1",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 50.5,
+              "w": 219,
+              "h": 19,
+              "col": "#607482",
+              "text": "B2   •   Công khai",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 295,
+              "y": 37,
+              "w": 44,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "1 / 3",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 349,
+              "y": 38,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 93,
+              "w": 355,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 347,
+          "w": 379,
+          "h": 94,
+          "name": "Mục / English at work",
+          "to": "call",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 12, "y": 24, "w": 46, "h": 46, "name": "Ảnh / p4", "r": 23, "pic": "p4" },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 24.5,
+              "w": 216,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "English at work",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 50.5,
+              "w": 216,
+              "h": 19,
+              "col": "#607482",
+              "text": "B1   •   Công khai",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 292,
+              "y": 37,
+              "w": 47,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "2 / 5",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 349,
+              "y": 38,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 93,
+              "w": 355,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 441,
+          "w": 379,
+          "h": 94,
+          "name": "Mục / Travel stories",
+          "to": "call",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 12, "y": 24, "w": 46, "h": 46, "name": "Ảnh / p5", "r": 23, "pic": "p5" },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 24.5,
+              "w": 219,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Travel stories",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 50.5,
+              "w": 219,
+              "h": 19,
+              "col": "#607482",
+              "text": "A2   •   Công khai",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 295,
+              "y": 37,
+              "w": 44,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "1 / 3",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 349,
+              "y": 38,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 93,
+              "w": 355,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 535,
+          "w": 379,
+          "h": 94,
+          "name": "Mục / A little small talk",
+          "to": "call",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 12, "y": 24, "w": 46, "h": 46, "name": "Ảnh / p6", "r": 23, "pic": "p6" },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 24.5,
+              "w": 216,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "A little small talk",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 50.5,
+              "w": 216,
+              "h": 19,
+              "col": "#607482",
+              "text": "B2   •   Công khai",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 292,
+              "y": 37,
+              "w": 47,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "2 / 5",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 349,
+              "y": 38,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 93,
+              "w": 355,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

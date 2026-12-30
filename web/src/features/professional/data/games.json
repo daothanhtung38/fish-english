@@ -1,0 +1,1002 @@
+{
+  "id": "games",
+  "title": "Trò chơi",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Trò chơi từ vựng",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Luyện phản xạ với bộ từ đang học hoặc thử sức cùng bạn bè.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Bảng xếp hạng",
+      "to": "rank",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 32,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / trophy",
+          "ic": "trophy",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 58,
+          "y": 12.5,
+          "w": 110,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Bảng xếp hạng",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "x": 0,
+      "y": 102,
+      "w": 1124,
+      "h": 225,
+      "name": "Ảnh / friends",
+      "to": "battle",
+      "r": 14,
+      "pic": "friends",
+      "children": [
+        {
+          "type": "shade",
+          "x": 0,
+          "y": 0,
+          "w": 1124,
+          "h": 225,
+          "name": "Tương phản nền",
+          "r": 14,
+          "gradient": {
+            "stops": [
+              [0, 0.94],
+              [0.28, 0.81],
+              [0.51, 0.57],
+              [0.78, 0.09],
+              [1, 0.03]
+            ],
+            "dir": "right",
+            "colour": "#09151f"
+          }
+        },
+        {
+          "type": "text",
+          "x": 30,
+          "y": 25,
+          "w": 123,
+          "h": 18,
+          "col": "#d1dee1",
+          "text": "ĐỐI KHÁNG    /    1–1",
+          "size": 12,
+          "weight": 600,
+          "align": "left",
+          "line": 18
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 60,
+          "w": 220,
+          "h": 40,
+          "col": "#FFFFFF",
+          "text": "Thử thách 20 từ",
+          "size": 27,
+          "weight": 700,
+          "align": "left",
+          "line": 40
+        },
+        {
+          "type": "text",
+          "x": 30,
+          "y": 109,
+          "w": 331,
+          "h": 22,
+          "col": "#FFFFFF",
+          "text": "Chọn nghĩa đúng trước đối thủ để ghi điểm.",
+          "size": 15,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 30,
+          "y": 151,
+          "w": 163,
+          "h": 46,
+          "name": "Nút / Tìm đối thủ",
+          "to": "battle",
+          "bg": "#FFFFFF",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 26.5,
+              "y": 14,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 52.5,
+              "y": 12.5,
+              "w": 84,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Tìm đối thủ",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 351,
+      "w": 552,
+      "h": 502,
+      "name": "Tốc độ và phản xạ",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 23,
+          "y": 22,
+          "w": 178,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Tốc độ và phản xạ",
+          "size": 19,
+          "weight": 600,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "block",
+          "x": 14,
+          "y": 64,
+          "w": 524,
+          "h": 84,
+          "name": "Gõ từ",
+          "to": "g1",
+          "r": 8,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 9,
+              "y": 20,
+              "w": 44,
+              "h": 44,
+              "name": "Ký hiệu keyboard",
+              "bg": "#e8f5f7",
+              "r": 11,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 11.440000000000001,
+                  "y": 11.440000000000001,
+                  "w": 21.119999999999997,
+                  "h": 21.119999999999997,
+                  "name": "Icon / keyboard",
+                  "ic": "keyboard",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15,
+              "w": 47,
+              "h": 24,
+              "col": "#1d4060",
+              "text": "Gõ từ",
+              "size": 16,
+              "weight": 600,
+              "align": "left",
+              "line": 24
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 390,
+              "h": 21,
+              "col": "#607482",
+              "text": "Gõ đúng trước khi từ chạm đáy",
+              "size": 14,
+              "weight": 400,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "icon",
+              "x": 488,
+              "y": 32,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 70,
+              "y": 83,
+              "w": 440,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 14,
+          "y": 149,
+          "w": 524,
+          "h": 84,
+          "name": "Mưa từ",
+          "to": "g2",
+          "r": 8,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 9,
+              "y": 20,
+              "w": 44,
+              "h": 44,
+              "name": "Ký hiệu cloud-rain",
+              "bg": "#e8f5f7",
+              "r": 11,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 11.440000000000001,
+                  "y": 11.440000000000001,
+                  "w": 21.119999999999997,
+                  "h": 21.119999999999997,
+                  "name": "Icon / cloud-rain",
+                  "ic": "cloud-rain",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15,
+              "w": 59,
+              "h": 24,
+              "col": "#1d4060",
+              "text": "Mưa từ",
+              "size": 16,
+              "weight": 600,
+              "align": "left",
+              "line": 24
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 390,
+              "h": 21,
+              "col": "#607482",
+              "text": "Nhìn nghĩa, gõ từ tiếng Anh",
+              "size": 14,
+              "weight": 400,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "icon",
+              "x": 488,
+              "y": 32,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 70,
+              "y": 83,
+              "w": 440,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 14,
+          "y": 234,
+          "w": 524,
+          "h": 84,
+          "name": "Nghe chính tả",
+          "to": "g3",
+          "r": 8,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 9,
+              "y": 20,
+              "w": 44,
+              "h": 44,
+              "name": "Ký hiệu headphones",
+              "bg": "#e8f5f7",
+              "r": 11,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 11.440000000000001,
+                  "y": 11.440000000000001,
+                  "w": 21.119999999999997,
+                  "h": 21.119999999999997,
+                  "name": "Icon / headphones",
+                  "ic": "headphones",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15,
+              "w": 115,
+              "h": 24,
+              "col": "#1d4060",
+              "text": "Nghe chính tả",
+              "size": 16,
+              "weight": 600,
+              "align": "left",
+              "line": 24
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 390,
+              "h": 21,
+              "col": "#607482",
+              "text": "Nghe phát âm và gõ lại",
+              "size": 14,
+              "weight": 400,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "icon",
+              "x": 488,
+              "y": 32,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 70,
+              "y": 83,
+              "w": 440,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 14,
+          "y": 319,
+          "w": 524,
+          "h": 84,
+          "name": "Ném quả",
+          "to": "g4",
+          "r": 8,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 9,
+              "y": 20,
+              "w": 44,
+              "h": 44,
+              "name": "Ký hiệu apple",
+              "bg": "#e8f5f7",
+              "r": 11,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 11.440000000000001,
+                  "y": 11.440000000000001,
+                  "w": 21.119999999999997,
+                  "h": 21.119999999999997,
+                  "name": "Icon / apple",
+                  "ic": "apple",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15,
+              "w": 74,
+              "h": 24,
+              "col": "#1d4060",
+              "text": "Ném quả",
+              "size": 16,
+              "weight": 600,
+              "align": "left",
+              "line": 24
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 390,
+              "h": 21,
+              "col": "#607482",
+              "text": "Gõ đúng để giữ khoảng cách",
+              "size": 14,
+              "weight": 400,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "icon",
+              "x": 488,
+              "y": 32,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 70,
+              "y": 83,
+              "w": 440,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 14,
+          "y": 404,
+          "w": 524,
+          "h": 84,
+          "name": "Ba làn",
+          "to": "g5",
+          "r": 8,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 9,
+              "y": 20,
+              "w": 44,
+              "h": 44,
+              "name": "Ký hiệu milestone",
+              "bg": "#e8f5f7",
+              "r": 11,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 11.440000000000001,
+                  "y": 11.440000000000001,
+                  "w": 21.119999999999997,
+                  "h": 21.119999999999997,
+                  "name": "Icon / milestone",
+                  "ic": "milestone",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15,
+              "w": 54,
+              "h": 24,
+              "col": "#1d4060",
+              "text": "Ba làn",
+              "size": 16,
+              "weight": 600,
+              "align": "left",
+              "line": 24
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 390,
+              "h": 21,
+              "col": "#607482",
+              "text": "Chọn làn có nghĩa phù hợp",
+              "size": 14,
+              "weight": 400,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "icon",
+              "x": 488,
+              "y": 32,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 572,
+      "y": 351,
+      "w": 552,
+      "h": 502,
+      "name": "Tư duy từ vựng",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 23,
+          "y": 22,
+          "w": 143,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Tư duy từ vựng",
+          "size": 19,
+          "weight": 600,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "block",
+          "x": 14,
+          "y": 64,
+          "w": 524,
+          "h": 84,
+          "name": "Xây cầu",
+          "to": "g6",
+          "r": 8,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 9,
+              "y": 20,
+              "w": 44,
+              "h": 44,
+              "name": "Ký hiệu blocks",
+              "bg": "#e8f5f7",
+              "r": 11,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 11.440000000000001,
+                  "y": 11.440000000000001,
+                  "w": 21.119999999999997,
+                  "h": 21.119999999999997,
+                  "name": "Icon / blocks",
+                  "ic": "blocks",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15,
+              "w": 70,
+              "h": 24,
+              "col": "#1d4060",
+              "text": "Xây cầu",
+              "size": 16,
+              "weight": 600,
+              "align": "left",
+              "line": 24
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 390,
+              "h": 21,
+              "col": "#607482",
+              "text": "Xếp từ thành câu hoàn chỉnh",
+              "size": 14,
+              "weight": 400,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "icon",
+              "x": 488,
+              "y": 32,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 70,
+              "y": 83,
+              "w": 440,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 14,
+          "y": 149,
+          "w": 524,
+          "h": 84,
+          "name": "Nối cặp",
+          "to": "g7",
+          "r": 8,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 9,
+              "y": 20,
+              "w": 44,
+              "h": 44,
+              "name": "Ký hiệu link",
+              "bg": "#e8f5f7",
+              "r": 11,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 11.440000000000001,
+                  "y": 11.440000000000001,
+                  "w": 21.119999999999997,
+                  "h": 21.119999999999997,
+                  "name": "Icon / link",
+                  "ic": "link",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15,
+              "w": 66,
+              "h": 24,
+              "col": "#1d4060",
+              "text": "Nối cặp",
+              "size": 16,
+              "weight": 600,
+              "align": "left",
+              "line": 24
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 390,
+              "h": 21,
+              "col": "#607482",
+              "text": "Ghép từ với nghĩa tương ứng",
+              "size": 14,
+              "weight": 400,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "icon",
+              "x": 488,
+              "y": 32,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 70,
+              "y": 83,
+              "w": 440,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 14,
+          "y": 234,
+          "w": 524,
+          "h": 84,
+          "name": "Thiên thạch",
+          "to": "g8",
+          "r": 8,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 9,
+              "y": 20,
+              "w": 44,
+              "h": 44,
+              "name": "Ký hiệu orbit",
+              "bg": "#e8f5f7",
+              "r": 11,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 11.440000000000001,
+                  "y": 11.440000000000001,
+                  "w": 21.119999999999997,
+                  "h": 21.119999999999997,
+                  "name": "Icon / orbit",
+                  "ic": "orbit",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15,
+              "w": 100,
+              "h": 24,
+              "col": "#1d4060",
+              "text": "Thiên thạch",
+              "size": 16,
+              "weight": 600,
+              "align": "left",
+              "line": 24
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 390,
+              "h": 21,
+              "col": "#607482",
+              "text": "Chọn nghĩa trước khi hết giờ",
+              "size": 14,
+              "weight": 400,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "icon",
+              "x": 488,
+              "y": 32,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 70,
+              "y": 83,
+              "w": 440,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 14,
+          "y": 319,
+          "w": 524,
+          "h": 84,
+          "name": "Đoán từ",
+          "to": "g9",
+          "r": 8,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 9,
+              "y": 20,
+              "w": 44,
+              "h": 44,
+              "name": "Ký hiệu grid-3x3",
+              "bg": "#e8f5f7",
+              "r": 11,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 11.440000000000001,
+                  "y": 11.440000000000001,
+                  "w": 21.119999999999997,
+                  "h": 21.119999999999997,
+                  "name": "Icon / grid-3x3",
+                  "ic": "grid-3x3",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15,
+              "w": 67,
+              "h": 24,
+              "col": "#1d4060",
+              "text": "Đoán từ",
+              "size": 16,
+              "weight": 600,
+              "align": "left",
+              "line": 24
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 390,
+              "h": 21,
+              "col": "#607482",
+              "text": "Đoán từ trong sáu lượt",
+              "size": 14,
+              "weight": 400,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "icon",
+              "x": 488,
+              "y": 32,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 70,
+              "y": 83,
+              "w": 440,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 14,
+          "y": 404,
+          "w": 524,
+          "h": 84,
+          "name": "Bong bóng",
+          "to": "g10",
+          "r": 8,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 9,
+              "y": 20,
+              "w": 44,
+              "h": 44,
+              "name": "Ký hiệu circle-dashed",
+              "bg": "#e8f5f7",
+              "r": 11,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 11.440000000000001,
+                  "y": 11.440000000000001,
+                  "w": 21.119999999999997,
+                  "h": 21.119999999999997,
+                  "name": "Icon / circle-dashed",
+                  "ic": "circle-dashed",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15,
+              "w": 91,
+              "h": 24,
+              "col": "#1d4060",
+              "text": "Bong bóng",
+              "size": 16,
+              "weight": 600,
+              "align": "left",
+              "line": 24
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 390,
+              "h": 21,
+              "col": "#607482",
+              "text": "Chạm từ khớp với nghĩa",
+              "size": 14,
+              "weight": 400,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "icon",
+              "x": 488,
+              "y": 32,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

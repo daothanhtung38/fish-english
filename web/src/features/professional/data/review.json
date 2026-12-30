@@ -1,0 +1,1489 @@
+{
+  "id": "review",
+  "title": "Trung tâm ôn tập",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "12 mục đến hạn hôm nay",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Khoảng 6 phút   •   Mỗi câu trả lời sẽ cập nhật lịch ôn tiếp theo.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Ôn tất cả",
+      "to": "flash",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 51.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / play",
+          "ic": "play",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 77.5,
+          "y": 12.5,
+          "w": 71,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Ôn tất cả",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 107,
+      "w": 267.5,
+      "h": 108,
+      "name": "Từ vựng",
+      "to": "flash",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 31,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu layers",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / layers",
+              "ic": "layers",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 19,
+          "w": 171.5,
+          "h": 19,
+          "col": "#607482",
+          "text": "Từ vựng",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 44,
+          "w": 171.5,
+          "h": 34,
+          "col": "#1d4060",
+          "text": "6 từ",
+          "size": 23,
+          "weight": 700,
+          "align": "left",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 285.5,
+      "y": 107,
+      "w": 267.5,
+      "h": 108,
+      "name": "Câu nghe",
+      "to": "listenActive",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 31,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu headphones",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / headphones",
+              "ic": "headphones",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 19,
+          "w": 171.5,
+          "h": 19,
+          "col": "#607482",
+          "text": "Câu nghe",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 44,
+          "w": 171.5,
+          "h": 34,
+          "col": "#1d4060",
+          "text": "3 câu",
+          "size": 23,
+          "weight": 700,
+          "align": "left",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 571,
+      "y": 107,
+      "w": 267.5,
+      "h": 108,
+      "name": "Ngữ pháp",
+      "to": "quiz",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 31,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu book-open",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / book-open",
+              "ic": "book-open",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 19,
+          "w": 171.5,
+          "h": 19,
+          "col": "#607482",
+          "text": "Ngữ pháp",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 44,
+          "w": 171.5,
+          "h": 34,
+          "col": "#1d4060",
+          "text": "2 bài",
+          "size": 23,
+          "weight": 700,
+          "align": "left",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 856.5,
+      "y": 107,
+      "w": 267.5,
+      "h": 108,
+      "name": "Câu dịch",
+      "to": "translate",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 31,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu pen-line",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / pen-line",
+              "ic": "pen-line",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 19,
+          "w": 171.5,
+          "h": 19,
+          "col": "#607482",
+          "text": "Câu dịch",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 44,
+          "w": 171.5,
+          "h": 34,
+          "col": "#1d4060",
+          "text": "1 câu",
+          "size": 23,
+          "weight": 700,
+          "align": "left",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 249,
+      "w": 729,
+      "h": 576,
+      "name": "Danh sách đến hạn",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 551,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Danh sách đến hạn",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 541,
+          "y": 27,
+          "w": 164,
+          "h": 21,
+          "to": "flash",
+          "col": "#1d4060",
+          "text": "Ôn theo thứ tự",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 705,
+          "h": 82,
+          "name": "Mục / a table for two",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 20,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu layers",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / layers",
+                  "ic": "layers",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 18.5,
+              "w": 516,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "a table for two",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 44.5,
+              "w": 516,
+              "h": 19,
+              "col": "#607482",
+              "text": "bàn dành cho hai người",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 592,
+              "y": 31,
+              "w": 73,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Hôm nay",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 675,
+              "y": 32,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 81,
+              "w": 681,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 147,
+          "w": 705,
+          "h": 82,
+          "name": "Mục / by the window",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 20,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu layers",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / layers",
+                  "ic": "layers",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 18.5,
+              "w": 516,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "by the window",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 44.5,
+              "w": 516,
+              "h": 19,
+              "col": "#607482",
+              "text": "cạnh cửa sổ",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 592,
+              "y": 31,
+              "w": 73,
+              "h": 19,
+              "col": "#267886",
+              "text": "Hôm nay",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 675,
+              "y": 32,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 81,
+              "w": 681,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 229,
+          "w": 705,
+          "h": 82,
+          "name": "Mục / order",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 20,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu layers",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / layers",
+                  "ic": "layers",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 18.5,
+              "w": 516,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "order",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 44.5,
+              "w": 516,
+              "h": 19,
+              "col": "#607482",
+              "text": "gọi món",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 592,
+              "y": 31,
+              "w": 73,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Hôm nay",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 675,
+              "y": 32,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 81,
+              "w": 681,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 311,
+          "w": 705,
+          "h": 82,
+          "name": "Mục / takeaway",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 20,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu layers",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / layers",
+                  "ic": "layers",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 18.5,
+              "w": 516,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "takeaway",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 44.5,
+              "w": 516,
+              "h": 19,
+              "col": "#607482",
+              "text": "đồ ăn mang đi",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 592,
+              "y": 31,
+              "w": 73,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Hôm nay",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 675,
+              "y": 32,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 81,
+              "w": 681,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 393,
+          "w": 705,
+          "h": 82,
+          "name": "Mục / receipt",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 20,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu layers",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / layers",
+                  "ic": "layers",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 18.5,
+              "w": 516,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "receipt",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 44.5,
+              "w": 516,
+              "h": 19,
+              "col": "#607482",
+              "text": "hoá đơn",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 592,
+              "y": 31,
+              "w": 73,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Hôm nay",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 675,
+              "y": 32,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 81,
+              "w": 681,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 475,
+          "w": 705,
+          "h": 82,
+          "name": "Mục / regular",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 20,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu layers",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / layers",
+                  "ic": "layers",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 18.5,
+              "w": 516,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "regular",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 44.5,
+              "w": 516,
+              "h": 19,
+              "col": "#607482",
+              "text": "khách quen",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 592,
+              "y": 31,
+              "w": 73,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Hôm nay",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 675,
+              "y": 32,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 81,
+              "w": 681,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 750,
+      "y": 249,
+      "w": 374,
+      "h": 574,
+      "name": "Dự báo 7 ngày",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 326,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Dự báo 7 ngày",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 350,
+          "h": 70,
+          "name": "Mục / Hôm nay",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 14,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu calendar",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / calendar",
+                  "ic": "calendar",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 12.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Hôm nay",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 38.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "12 mục",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 26,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 69,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 135,
+          "w": 350,
+          "h": 70,
+          "name": "Mục / Thứ Năm",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 14,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu calendar",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / calendar",
+                  "ic": "calendar",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 12.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Thứ Năm",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 38.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "18 mục",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 26,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 69,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 205,
+          "w": 350,
+          "h": 70,
+          "name": "Mục / Thứ Sáu",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 14,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu calendar",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / calendar",
+                  "ic": "calendar",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 12.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Thứ Sáu",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 38.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "7 mục",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 26,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 69,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 275,
+          "w": 350,
+          "h": 70,
+          "name": "Mục / Thứ Bảy",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 14,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu calendar",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / calendar",
+                  "ic": "calendar",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 12.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Thứ Bảy",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 38.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "5 mục",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 26,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 69,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 345,
+          "w": 350,
+          "h": 70,
+          "name": "Mục / Chủ nhật",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 14,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu calendar",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / calendar",
+                  "ic": "calendar",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 12.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Chủ nhật",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 38.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "8 mục",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 26,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 69,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 415,
+          "w": 350,
+          "h": 70,
+          "name": "Mục / Thứ Hai",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 14,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu calendar",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / calendar",
+                  "ic": "calendar",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 12.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Thứ Hai",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 38.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "10 mục",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 26,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 69,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 485,
+          "w": 350,
+          "h": 70,
+          "name": "Mục / Thứ Ba",
+          "to": "flash",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 14,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu calendar",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / calendar",
+                  "ic": "calendar",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 12.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Thứ Ba",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 38.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "6 mục",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 26,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 69,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

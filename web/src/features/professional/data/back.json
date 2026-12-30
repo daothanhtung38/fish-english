@@ -1,0 +1,340 @@
+{
+  "id": "back",
+  "title": "Mặt sau thẻ",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Giao tiếp hằng ngày",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Thẻ 04 / 12    •    3 đã ôn    •    9 còn lại",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Kết thúc",
+      "to": "review",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 55,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / x",
+          "ic": "x",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 81,
+          "y": 12.5,
+          "w": 64,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Kết thúc",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "progress",
+      "x": 0,
+      "y": 102,
+      "w": 1124,
+      "h": 7,
+      "name": "Tiến độ 25%",
+      "bg": "#e3eaec",
+      "r": 7,
+      "children": [
+        {
+          "type": "block",
+          "x": 0,
+          "y": 0,
+          "w": 281,
+          "h": 7,
+          "name": "Đã hoàn thành",
+          "bg": "#1d4060",
+          "r": 7
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 128,
+      "y": 158,
+      "w": 868,
+      "h": 499,
+      "name": "Thẻ ghi nhớ",
+      "to": "flash",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "badge",
+          "x": 27,
+          "y": 24,
+          "w": 108,
+          "h": 26,
+          "name": "Nhãn / A2    ·    Cụm từ",
+          "bg": "#e8f5f7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 100,
+              "h": 18,
+              "col": "#1d4060",
+              "text": "A2    ·    Cụm từ",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "icon",
+          "x": 808,
+          "y": 30,
+          "w": 23,
+          "h": 23,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 303,
+          "y": 105,
+          "w": 546,
+          "h": 61,
+          "col": "#1d4060",
+          "text": "by the window",
+          "size": 42,
+          "weight": 700,
+          "align": "center",
+          "line": 61
+        },
+        {
+          "type": "text",
+          "x": 304,
+          "y": 182,
+          "w": 545,
+          "h": 28,
+          "col": "#607482",
+          "text": "/baɪ ðə ˈwɪndəʊ/",
+          "size": 19,
+          "weight": 500,
+          "align": "center",
+          "line": 28
+        },
+        {
+          "type": "image",
+          "x": 35,
+          "y": 67,
+          "w": 245,
+          "h": 342,
+          "name": "Ảnh / dinner",
+          "r": 11,
+          "pic": "dinner"
+        },
+        {
+          "type": "symbol",
+          "x": 550,
+          "y": 227,
+          "w": 54,
+          "h": 54,
+          "name": "Ký hiệu volume-2",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.040000000000001,
+              "y": 14.040000000000001,
+              "w": 25.919999999999998,
+              "h": 25.919999999999998,
+              "name": "Icon / volume-2",
+              "ic": "volume-2",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "divider",
+          "x": 327,
+          "y": 311,
+          "w": 492,
+          "h": 1,
+          "name": "Đường phân cách",
+          "bg": "#dce7ec"
+        },
+        {
+          "type": "text",
+          "x": 303,
+          "y": 340,
+          "w": 546,
+          "h": 37,
+          "col": "#267886",
+          "text": "cạnh cửa sổ",
+          "size": 25,
+          "weight": 600,
+          "align": "center",
+          "line": 37
+        },
+        {
+          "type": "text",
+          "x": 303,
+          "y": 405,
+          "w": 546,
+          "h": 22,
+          "col": "#607482",
+          "text": "Chúng tôi ngồi bàn cạnh cửa sổ được không?",
+          "size": 15,
+          "weight": 400,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 128,
+      "y": 699,
+      "w": 202,
+      "h": 54,
+      "name": "Nút / Quên   •   10 phút",
+      "to": "flash",
+      "bg": "#FCECE7",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 36.5,
+          "y": 16,
+          "w": 129,
+          "h": 22,
+          "col": "#AB463B",
+          "text": "Quên   •   10 phút",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 350,
+      "y": 699,
+      "w": 202,
+      "h": 54,
+      "name": "Nút / Khó   •   1 ngày",
+      "to": "flash",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 45,
+          "y": 16,
+          "w": 112,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Khó   •   1 ngày",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 572,
+      "y": 699,
+      "w": 202,
+      "h": 54,
+      "name": "Nút / Nhớ   •   3 ngày",
+      "to": "flash",
+      "bg": "#e8f5f7",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 43,
+          "y": 16,
+          "w": 116,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Nhớ   •   3 ngày",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 794,
+      "y": 699,
+      "w": 202,
+      "h": 54,
+      "name": "Nút / Dễ   •   7 ngày",
+      "to": "flash",
+      "bg": "#267886",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 48.5,
+          "y": 16,
+          "w": 105,
+          "h": 22,
+          "col": "#FFFFFF",
+          "text": "Dễ   •   7 ngày",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    }
+  ]
+}

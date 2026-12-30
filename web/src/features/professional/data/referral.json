@@ -1,0 +1,760 @@
+{
+  "id": "referral",
+  "title": "Mời bạn học",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Cùng học, cùng tiến bộ",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Chia sẻ mã giới thiệu với bạn bè.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Xem phần thưởng",
+      "to": "reward",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 22.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / gift",
+          "ic": "gift",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 48.5,
+          "y": 12.5,
+          "w": 129,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Xem phần thưởng",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "x": 0,
+      "y": 106,
+      "w": 716,
+      "h": 252,
+      "name": "Ảnh / study",
+      "to": "referral",
+      "r": 14,
+      "pic": "study",
+      "children": [
+        {
+          "type": "shade",
+          "x": 0,
+          "y": 0,
+          "w": 716,
+          "h": 252,
+          "name": "Tương phản nền",
+          "r": 14,
+          "gradient": {
+            "stops": [
+              [0, 0.94],
+              [0.28, 0.81],
+              [0.51, 0.57],
+              [0.78, 0.09],
+              [1, 0.03]
+            ],
+            "dir": "right",
+            "colour": "#09151f"
+          }
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 28,
+          "w": 648,
+          "h": 18,
+          "col": "#daeaed",
+          "text": "MÃ CÁ NHÂN",
+          "size": 12,
+          "weight": 600,
+          "align": "left",
+          "line": 18
+        },
+        {
+          "type": "text",
+          "x": 27,
+          "y": 66,
+          "w": 641,
+          "h": 43,
+          "col": "#FFFFFF",
+          "text": "TUNG-FISH",
+          "size": 29,
+          "weight": 700,
+          "align": "left",
+          "line": 43
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 115,
+          "w": 646,
+          "h": 21,
+          "col": "#e9f0f1",
+          "text": "Mã giới thiệu của bạn",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 28,
+          "y": 181,
+          "w": 162,
+          "h": 44,
+          "name": "Nút / Sao chép mã",
+          "to": "referral",
+          "bg": "#FFFFFF",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 20,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 11.5,
+              "w": 96,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Sao chép mã",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 386,
+      "w": 716,
+      "h": 396,
+      "name": "Bạn đã mời",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 668,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Bạn đã mời",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 692,
+          "h": 78,
+          "name": "Mục / Hà My",
+          "to": "profile",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 12, "y": 16, "w": 46, "h": 46, "name": "Ảnh / p3", "r": 23, "pic": "p3" },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 470,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Hà My",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 470,
+              "h": 19,
+              "col": "#607482",
+              "text": "Tháng 12",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 546,
+              "y": 29,
+              "w": 106,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Chờ xác nhận",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 662,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 668,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 143,
+          "w": 692,
+          "h": 78,
+          "name": "Mục / Quốc Bảo",
+          "to": "profile",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 12, "y": 16, "w": 46, "h": 46, "name": "Ảnh / p4", "r": 23, "pic": "p4" },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 479,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Quốc Bảo",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 479,
+              "h": 19,
+              "col": "#607482",
+              "text": "Tháng 12",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 555,
+              "y": 29,
+              "w": 97,
+              "h": 19,
+              "col": "#267886",
+              "text": "Đã tham gia",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 662,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 668,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 221,
+          "w": 692,
+          "h": 78,
+          "name": "Mục / Ella Nguyen",
+          "to": "profile",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 12, "y": 16, "w": 46, "h": 46, "name": "Ảnh / p5", "r": 23, "pic": "p5" },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 479,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Ella Nguyen",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 479,
+              "h": 19,
+              "col": "#607482",
+              "text": "Tháng 12",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 555,
+              "y": 29,
+              "w": 97,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Đã tham gia",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 662,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 668,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 299,
+          "w": 692,
+          "h": 78,
+          "name": "Mục / Đức Phúc",
+          "to": "profile",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 12, "y": 16, "w": 46, "h": 46, "name": "Ảnh / p6", "r": 23, "pic": "p6" },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 479,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Đức Phúc",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 479,
+              "h": 19,
+              "col": "#607482",
+              "text": "Tháng 12",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 555,
+              "y": 29,
+              "w": 97,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Đã tham gia",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 662,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 668,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 735,
+      "y": 106,
+      "w": 389,
+      "h": 318,
+      "name": "Các bước",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 341,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Các bước",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 365,
+          "h": 78,
+          "name": "Mục / Gửi mã cho bạn bè",
+          "to": "reward",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "01",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 247,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Gửi mã cho bạn bè",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 247,
+              "h": 19,
+              "col": "#607482",
+              "text": "Chia sẻ mã cá nhân",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 335,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 341,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 143,
+          "w": 365,
+          "h": 78,
+          "name": "Mục / Bạn của bạn đăng ký",
+          "to": "reward",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "02",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 247,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Bạn của bạn đăng ký",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 247,
+              "h": 19,
+              "col": "#607482",
+              "text": "Hoàn thành bài đầu tiên",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 335,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 341,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 221,
+          "w": 365,
+          "h": 78,
+          "name": "Mục / Cả hai nhận thưởng",
+          "to": "reward",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "03",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 247,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Cả hai nhận thưởng",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 247,
+              "h": 19,
+              "col": "#607482",
+              "text": "Xem lịch sử nhận thưởng",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 335,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 341,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

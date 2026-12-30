@@ -1,0 +1,121 @@
+{
+  "id": "pair",
+  "title": "Đang ghép bạn",
+  "width": 560,
+  "height": 397,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 460,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Đang tìm bạn nói cùng",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 506,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "voice",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 496,
+      "h": 21,
+      "col": "#607482",
+      "text": "Trình độ B1   •   Ẩm thực, Daily life và Trường học",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    { "type": "image", "x": 160, "y": 145, "w": 93, "h": 93, "name": "Ảnh / p2", "r": 50, "pic": "p2" },
+    {
+      "type": "symbol",
+      "x": 303,
+      "y": 145,
+      "w": 93,
+      "h": 93,
+      "name": "Ký hiệu users",
+      "bg": "#e8f5f7",
+      "r": 22,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24.18,
+          "y": 24.18,
+          "w": 44.64,
+          "h": 44.64,
+          "name": "Icon / users",
+          "ic": "users",
+          "col": "#1d4060"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 30,
+      "y": 314,
+      "w": 183,
+      "h": 44,
+      "name": "Nút / Hủy tìm",
+      "to": "voice",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 62.5,
+          "y": 11.5,
+          "w": 58,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Hủy tìm",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 225,
+      "y": 314,
+      "w": 306,
+      "h": 44,
+      "name": "Nút / Đã tìm thấy  •  Vào phòng",
+      "to": "call",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 61,
+          "y": 11.5,
+          "w": 184,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Đã tìm thấy  •  Vào phòng",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

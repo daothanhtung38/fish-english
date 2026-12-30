@@ -1,0 +1,78 @@
+import { test, expect, type Page } from '@playwright/test'
+import { readFileSync } from 'node:fs'
+const routes = JSON.parse(readFileSync('src/features/professional/routes.json', 'utf8'))
+
+async function open(page: Page, path: string) {
+  await page.goto(path)
+  await page.getByLabel('Email', { exact: true }).fill('demo@luma.local')
+  await page.getByLabel('Mật khẩu', { exact: true }).fill(process.env.LUMA_DEMO_PASSWORD || 'LumaDemo!2026')
+  await page.getByRole('button', { name: 'Đăng nhập', exact: true }).click()
+  await expect(page).toHaveURL(new RegExp(path + '$'))
+}
+test('The vocabulary grid has distinct cards, a working search, and a notebook dialog', async ({
+  page,
+  isMobile,
+}) => {
+  await open(page, routes.vocab.path)
+  const cards = page.locator('.pro-count-3 > .pro-flow')
+  await expect(cards).toHaveCount(9)
+  const boxes = await cards.evaluateAll((items) => items.map((n) => n.getBoundingClientRect().toJSON()))
+  expect(boxes.every((b) => b.width > 260)).toBe(true)
+  expect(isMobile ? boxes[1].y >= boxes[0].bottom : boxes[1].x >= boxes[0].right).toBe(true)
+  await page.getByRole('searchbox').fill('IELTS')
+  await expect(cards).toHaveCount(1)
+  await page.getByRole('link', { name: 'Sổ tay của tôi', exact: true }).click()
+  await page.getByRole('button', { name: 'Thêm từ mới', exact: true }).click()
+  const modal = page.getByRole('dialog')
+  await expect(modal).toBeVisible()
+  await modal.getByRole('textbox').first().fill('aisle seat')
+  await modal.getByRole('textbox').nth(1).fill('ghế cạnh lối đi')
+  await modal.getByRole('button', { name: 'Lưu từ', exact: true }).click()
+  await expect(modal).toHaveCount(0)
+  await expect(page.getByText('aisle seat', { exact: true })).toBeVisible()
+  await page.keyboard.press('Control+k')
+  await expect(page).toHaveURL(/dictionary/)
+  await page.getByLabel('window', { exact: true }).fill('receipt')
+  await page.getByRole('button', { name: 'Tra nghĩa', exact: true }).click()
+  await expect(page.getByText('Could I have a receipt, please?')).toBeVisible()
+})
+test('Game links, modal keyboard close and flashcard turns', async ({ page }) => {
+  await open(page, routes.games.path)
+  await page.getByRole('link', { name: 'Gõ từ', exact: true }).click()
+  await expect(page).toHaveURL(/typing-game/)
+  await page.getByRole('button', { name: 'Tiếp tục', exact: true }).click()
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(page).toHaveURL(/typing-game$/)
+  await page.goto(routes.flash.path)
+  await page.getByRole('link', { name: 'Xem nghĩa' }).click()
+  await expect(page).toHaveURL(/cards\/back/)
+  await page.getByRole('link', { name: 'Thẻ ghi nhớ' }).click()
+  await expect(page).toHaveURL(/review\/cards$/)
+})
+test('Public pages and the writing exercise fit the viewport', async ({ page }) => {
+  await page.goto(routes.blog.path)
+  await expect(page.locator('.pro-count-3')).toHaveCount(2)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  await open(page, routes.essayDo.path)
+  await page.getByRole('textbox', { name: 'Bài viết' }).fill('Writing a short paragraph.')
+  await expect(page.getByText(/4 từ.*26 ký tự/)).toBeVisible()
+  await page.getByRole('link', { name: 'Góp ý đoạn', exact: true }).click()
+  await expect(page).toHaveURL(/writing\/result/)
+})
+test('Starter lessons fill the library, can be saved and checked without a server record', async ({
+  page,
+}) => {
+  await open(page, routes.listen.path)
+  await page.getByRole('button', { name: 'Lưu The last train home', exact: true }).click()
+  await page.getByRole('button', { name: /^Đã lưu/ }).click()
+  await expect(page.locator('.catalog-card')).toHaveCount(1)
+  await page.getByRole('link', { name: 'Mở bài The last train home', exact: true }).click()
+  await page.getByRole('textbox', { name: 'Câu trả lời' }).fill('What time is the last train home?')
+  await page.getByRole('button', { name: 'Kiểm tra' }).click()
+  await expect(page.getByText('Chính xác!', { exact: true })).toBeVisible()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  await page.getByRole('button', { name: 'Câu tiếp theo' }).click()
+  await expect(page.getByText(/Câu 2 \/ 3/)).toBeVisible()
+})

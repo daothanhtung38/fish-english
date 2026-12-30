@@ -1,0 +1,237 @@
+{
+  "id": "newWord",
+  "title": "Thêm từ mới",
+  "width": 594,
+  "height": 557,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 494,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Thêm vào sổ tay",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 540,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "notebook",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 530,
+      "h": 21,
+      "col": "#607482",
+      "text": "Từ mới sẽ xuất hiện trong lịch ôn của bạn.",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 117,
+      "w": 104,
+      "h": 19,
+      "col": "#1d4060",
+      "text": "Từ hoặc cụm từ",
+      "size": 13,
+      "weight": 600,
+      "align": "left",
+      "line": 19
+    },
+    {
+      "type": "input",
+      "x": 32,
+      "y": 142,
+      "w": 530,
+      "h": 48,
+      "name": "Ô nhập / by the window",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 16,
+          "y": 13,
+          "w": 500,
+          "h": 21,
+          "col": "#607482",
+          "text": "by the window",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 204,
+      "w": 110,
+      "h": 19,
+      "col": "#1d4060",
+      "text": "Nghĩa tiếng Việt",
+      "size": 13,
+      "weight": 600,
+      "align": "left",
+      "line": 19
+    },
+    {
+      "type": "input",
+      "x": 32,
+      "y": 229,
+      "w": 530,
+      "h": 48,
+      "name": "Ô nhập / cạnh cửa sổ",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 16,
+          "y": 13,
+          "w": 500,
+          "h": 21,
+          "col": "#607482",
+          "text": "cạnh cửa sổ",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 291,
+      "w": 65,
+      "h": 19,
+      "col": "#1d4060",
+      "text": "Câu ví dụ",
+      "size": 13,
+      "weight": 600,
+      "align": "left",
+      "line": 19
+    },
+    {
+      "type": "input",
+      "x": 32,
+      "y": 316,
+      "w": 530,
+      "h": 48,
+      "name": "Ô nhập / Could we get a table by the wi",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 16,
+          "y": 13,
+          "w": 500,
+          "h": 21,
+          "col": "#607482",
+          "text": "Could we get a table by the window?",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 378,
+      "w": 46,
+      "h": 19,
+      "col": "#1d4060",
+      "text": "Bộ thẻ",
+      "size": 13,
+      "weight": 600,
+      "align": "left",
+      "line": 19
+    },
+    {
+      "type": "input",
+      "x": 32,
+      "y": 403,
+      "w": 530,
+      "h": 48,
+      "name": "Ô nhập / Giao tiếp hằng ngày",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 16,
+          "y": 13,
+          "w": 500,
+          "h": 21,
+          "col": "#607482",
+          "text": "Giao tiếp hằng ngày",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 478,
+      "w": 530,
+      "h": 44,
+      "name": "Nút / Lưu từ",
+      "to": "notebook",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 227.5,
+          "y": 13,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / bookmark-plus",
+          "ic": "bookmark-plus",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 253.5,
+          "y": 11.5,
+          "w": 49,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Lưu từ",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

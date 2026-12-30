@@ -1,0 +1,682 @@
+{
+  "id": "paragraphDo",
+  "title": "Ghép đoạn văn",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Ghép đoạn văn",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Bước 2 / 3   •   Đã lưu bản nháp",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Về danh sách đề",
+      "to": "write",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 26.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / list",
+          "ic": "list",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 52.5,
+          "y": 12.5,
+          "w": 121,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Về danh sách đề",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 104,
+      "w": 742,
+      "h": 760,
+      "name": "Trình soạn thảo",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "badge",
+          "x": 24,
+          "y": 24,
+          "w": 140,
+          "h": 26,
+          "name": "Nhãn / KỂ CHUYỆN    /    A2",
+          "bg": "#e8f5f7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 132,
+              "h": 18,
+              "col": "#1d4060",
+              "text": "KỂ CHUYỆN    /    A2",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 490,
+          "y": 26,
+          "w": 225,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Tiếng Việt   /   English",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 25,
+          "y": 83,
+          "w": 690,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Tháng trước, tôi và em gái đi Đà Lạt bằng xe khách.",
+          "size": 19,
+          "weight": 600,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 176,
+          "w": 104,
+          "h": 40,
+          "name": "Nút / Bài của tôi",
+          "to": "paragraphDo",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 76,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Bài của tôi",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 137,
+          "y": 176,
+          "w": 86,
+          "h": 40,
+          "name": "Nút / Bài mẫu",
+          "to": "translate",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 58,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Bài mẫu",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 24,
+          "y": 240,
+          "w": 694,
+          "h": 332,
+          "name": "Bài viết",
+          "bg": "#FFFFFF",
+          "border": "#1d4060",
+          "r": 15,
+          "children": [
+            {
+              "type": "text",
+              "x": 20,
+              "y": 20,
+              "w": 650,
+              "h": 90,
+              "col": "#1d4060",
+              "text": "Last month, my sister and I went to Da Lat by bus.\nWe arrived at six in the morning. It was cold, so we\nstopped at a small café for hot chocolate.",
+              "size": 17,
+              "weight": 400,
+              "align": "left",
+              "line": 30
+            },
+            {
+              "type": "text",
+              "x": 418,
+              "y": 285,
+              "w": 252,
+              "h": 19,
+              "col": "#607482",
+              "text": "32 từ    •    146 ký tự",
+              "size": 13,
+              "weight": 400,
+              "align": "right",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 607,
+          "w": 141,
+          "h": 21,
+          "col": "#607482",
+          "text": "Gợi ý đã dùng   1 / 3",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 413,
+          "y": 607,
+          "w": 300,
+          "h": 21,
+          "to": "dict",
+          "col": "#1d4060",
+          "text": "Xem gợi ý tiếp theo",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 675,
+          "w": 175,
+          "h": 44,
+          "name": "Nút / Làm lại",
+          "to": "paragraphDo",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 46.5,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / rotate-ccw",
+              "ic": "rotate-ccw",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 72.5,
+              "y": 11.5,
+              "w": 56,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Làm lại",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 462,
+          "y": 675,
+          "w": 254,
+          "h": 44,
+          "name": "Nút / Chấm cả đoạn",
+          "to": "written",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 60.5,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / sparkles",
+              "ic": "sparkles",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 86.5,
+              "y": 11.5,
+              "w": 107,
+              "h": 21,
+              "col": "#FFFFFF",
+              "text": "Chấm cả đoạn",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 762,
+      "y": 104,
+      "w": 362,
+      "h": 315,
+      "name": "Tiến trình",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 314,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Tiến trình",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 338,
+          "h": 77,
+          "name": "Mục / Dịch từng câu",
+          "to": "paragraphDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 17.5,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "01",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16,
+              "w": 220,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Dịch từng câu",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42,
+              "w": 220,
+              "h": 19,
+              "col": "#607482",
+              "text": "Đang viết",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 308,
+              "y": 29.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 76,
+              "w": 314,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 142,
+          "w": 338,
+          "h": 77,
+          "name": "Mục / Ghép đoạn",
+          "to": "paragraphDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 17.5,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "02",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16,
+              "w": 220,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Ghép đoạn",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42,
+              "w": 220,
+              "h": 19,
+              "col": "#607482",
+              "text": "Chưa hoàn thành",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 308,
+              "y": 29.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 76,
+              "w": 314,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 219,
+          "w": 338,
+          "h": 77,
+          "name": "Mục / Xem kết quả",
+          "to": "paragraphDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 17.5,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "03",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16,
+              "w": 220,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Xem kết quả",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42,
+              "w": 220,
+              "h": 19,
+              "col": "#607482",
+              "text": "Chưa hoàn thành",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 308,
+              "y": 29.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 76,
+              "w": 314,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 762,
+      "y": 441,
+      "w": 362,
+      "h": 238,
+      "name": "Cụm từ gợi ý",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / lightbulb",
+          "ic": "lightbulb",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 316,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Cụm từ gợi ý",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 314,
+          "h": 44,
+          "col": "#607482",
+          "text": "Could you tell me…?\nWould you mind…?",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 176,
+          "w": 105,
+          "h": 40,
+          "name": "Nút / Tra từ",
+          "to": "dict",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 18.5,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 42.5,
+              "y": 10.5,
+              "w": 44,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Tra từ",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

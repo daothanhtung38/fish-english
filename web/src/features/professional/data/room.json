@@ -1,0 +1,297 @@
+{
+  "id": "room",
+  "title": "Tạo phòng thoại",
+  "width": 566,
+  "height": 520,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 466,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Tạo phòng luyện nói",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 512,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "voice",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 502,
+      "h": 21,
+      "col": "#607482",
+      "text": "Đặt tên theo chủ đề để người khác dễ tìm thấy.",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "input",
+      "x": 32,
+      "y": 127,
+      "w": 502,
+      "h": 48,
+      "name": "Ô nhập / Coffee & chat",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 14.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / mic",
+          "ic": "mic",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 13,
+          "w": 442,
+          "h": 21,
+          "col": "#607482",
+          "text": "Coffee & chat",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 208,
+      "w": 111,
+      "h": 21,
+      "col": "#1d4060",
+      "text": "Số người tối đa",
+      "size": 14,
+      "weight": 600,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 244,
+      "w": 41,
+      "h": 40,
+      "name": "Nút / 2",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 13,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 82,
+      "y": 244,
+      "w": 41,
+      "h": 40,
+      "name": "Nút / 3",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 13,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "3",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 132,
+      "y": 244,
+      "w": 42,
+      "h": 40,
+      "name": "Nút / 4",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 14,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "4",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 183,
+      "y": 244,
+      "w": 41,
+      "h": 40,
+      "name": "Nút / 5",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 13,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "5",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 316,
+      "w": 114,
+      "h": 21,
+      "col": "#1d4060",
+      "text": "Quyền tham gia",
+      "size": 14,
+      "weight": 600,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 350,
+      "w": 99,
+      "h": 40,
+      "name": "Nút / Công khai",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 71,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Công khai",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 140,
+      "y": 350,
+      "w": 87,
+      "h": 40,
+      "name": "Nút / Riêng tư",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 59,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Riêng tư",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 438,
+      "w": 502,
+      "h": 44,
+      "name": "Nút / Mở phòng",
+      "to": "call",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 201,
+          "y": 13,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / phone",
+          "ic": "phone",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 227,
+          "y": 11.5,
+          "w": 74,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Mở phòng",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

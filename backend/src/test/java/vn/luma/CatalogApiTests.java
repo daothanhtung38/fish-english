@@ -1,0 +1,220 @@
+package vn.luma;
+
+import org.junit.jupiter.api.*;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.boot.test.web.server.LocalServerPort;
+import org.springframework.test.context.ActiveProfiles;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.json.JsonMapper;
+import vn.luma.services.IdentityService;
+import vn.luma.models.dtos.IdentityModels;
+import java.net.*;
+import java.net.http.*;
+import java.util.*;
+import static org.assertj.core.api.Assertions.assertThat;
+
+@SpringBootTest(webEnvironment=SpringBootTest.WebEnvironment.RANDOM_PORT)
+@ActiveProfiles("test")
+class CatalogApiTests {
+    @LocalServerPort int port;
+    @Autowired IdentityService identities;
+    @Autowired org.springframework.jdbc.core.JdbcTemplate db;
+
+    @Test void dictationSessionGradesOnceAndRetainsTheOriginalRevision() throws Exception {
+        var editor=user("EDITOR");
+        var learner=user("LEARNER");
+        var other=user("LEARNER");
+        String slug=slug();
+        var live=publish(editor,create(editor,draft(slug)));
+        var preview=call(learner,"GET","/lessons/"+slug+"?mode=dictation",null);
+        assertThat(preview.statusCode()).as(preview.body()).isEqualTo(200);
+        assertThat(preview.body()).doesNotContain("noon","translationVi","textEn","notebook");
+        var start=Map.of("lessonId",live.get("lessonId").asText(),"revisionId",live.get("revisionId").asText(),
+                "mode","dictation","resume",true,"clientKey","open-1");
+        var response=call(learner,"POST","/sessions",start);
+        assertThat(response.statusCode()).as(response.body()).isEqualTo(200);
+        var room=json.readTree(response.body());
+        var id=room.get("sessionId").asText();
+        String path="/sessions/"+id, submit=path+"/attempts";
+        assertThat(json.readTree(call(learner,"POST","/sessions",start).body()).get("sessionId").asText()).isEqualTo(id);
+        var first=room.get("lesson").get("segments").get(0).get("id").asText();
+        var input=Map.of("segmentId",first,"answer","We meet noon","revealedIndices",List.of(),"clientKey","try-01");
+        var denied=call(other,"POST",submit,input);
+        assertThat(denied.statusCode()).as(denied.body()).isEqualTo(404);
+        assertThat(call(guest(),"POST",submit,input).statusCode()).isEqualTo(401);
+        try(var pool=java.util.concurrent.Executors.newFixedThreadPool(2)) {
+            var one=pool.submit(()->call(learner,"POST",submit,input));
+            var two=pool.submit(()->call(learner,"POST",submit,input));
+            var a=one.get(); var b=two.get();
+            assertThat(a.statusCode()).as(a.body()).isEqualTo(200);
+            assertThat(b.statusCode()).as(b.body()).isEqualTo(200);
+            var scored=json.readTree(a.body());
+            assertThat(scored).isEqualTo(json.readTree(b.body()));
+            assertThat(scored.get("score").asInt()).isEqualTo(75);
+            assertThat(scored.get("missing").get(0).get("word").asText()).isEqualTo("at");
+            assertThat(scored.get("progressPct").asInt()).isEqualTo(50);
+        }
+        var retry=new HashMap<String,Object>(input);
+        retry.put("answer","We meet at noon.");
+        assertThat(call(learner,"POST",submit,retry).statusCode()).isEqualTo(409);
+        retry.put("clientKey","try-02");
+        for (int i=0;i<2;i++) {
+            var hint=call(learner,"POST",path+"/hints",Map.of("segmentId",first,"index",3));
+            assertThat(hint.statusCode()).as(hint.body()).isEqualTo(200);
+        }
+        var second=json.readTree(call(learner,"POST",submit,retry).body());
+        assertThat(second.get("score").asInt()).isEqualTo(75);
+        assertThat(second.get("done").asInt()).isEqualTo(1);
+        assertThat(db.queryForObject("SELECT COUNT(*) FROM attempt WHERE session_id=?",Integer.class,UUID.fromString(id))).isEqualTo(2);
+        assertThat(db.queryForObject("SELECT COUNT(*) FROM segment_completion WHERE segment_id=?",Integer.class,UUID.fromString(first))).isOne();
+        assertThat(call(learner,"PUT",path+"/note",Map.of("segmentId",first,"body","Private note")).statusCode()).isEqualTo(200);
+        assertThat(call(other,"GET",path,null).statusCode()).isEqualTo(404);
+        var resumed=call(learner,"GET",path,null);
+        assertThat(resumed.body()).contains("Private note").doesNotContain("notebook");
+        assertThat(json.readTree(resumed.body()).get("cursor").asInt()).isEqualTo(2);
+        var revision=call(editor,"POST","/editor/lessons/"+start.get("lessonId")+"/revisions",
+                Map.of("baseRevisionId",start.get("revisionId")));
+        var published=publish(editor,json.readTree(revision.body()));
+        var newSegment=json.readTree(call(learner,"GET","/lessons/"+slug+"?mode=dictation",null).body())
+                .get("segments").get(0).get("id").asText();
+        retry.put("segmentId",newSegment);
+        retry.put("clientKey","try-03");
+        assertThat(call(learner,"POST",submit,retry).statusCode()).isEqualTo(409);
+        var fresh=new HashMap<String,Object>(start);
+        fresh.put("revisionId",published.get("revisionId").asText());
+        fresh.put("clientKey","open-2");
+        var old=json.readTree(call(learner,"POST","/sessions",fresh).body());
+        assertThat(old.get("sessionId").asText()).isEqualTo(id);
+        assertThat(old.get("lesson").get("revisionId").asText()).isEqualTo(start.get("revisionId"));
+    }
+
+    @Test void lockedLessonsCannotStartAStudySession() throws Exception {
+        var editor=user("EDITOR"); var learner=user("LEARNER");
+        var d=draft(slug()); d.put("tier","PLUS");
+        var live=publish(editor,create(editor,d));
+        var start=Map.of("lessonId",live.get("lessonId").asText(),"revisionId",live.get("revisionId").asText(),
+                "mode","dictation","resume",true,"clientKey","locked");
+        assertThat(call(learner,"POST","/sessions",start).statusCode()).isEqualTo(403);
+    }
+    final JsonMapper json=JsonMapper.builder().build();
+    record Browser(HttpClient http,String csrf) {}
+    Browser guest() throws Exception {
+        var c=HttpClient.newBuilder().cookieHandler(new CookieManager(null,CookiePolicy.ACCEPT_ALL)).build();
+        String csrf=json.readTree(send(c,"GET","/api/v1/auth/csrf",null,null).body()).get("token").asText();return new Browser(c,csrf);
+    }
+    Browser user(String role) throws Exception {
+        String email="catalog-"+UUID.randomUUID()+"@study.test",pass="StudyCatalog!2026";
+        identities.create(new IdentityModels.Registration("Biên tập",email,pass),role,true);
+        Browser b=guest();var result=send(b.http(),"POST","/api/v1/auth/login","email="+email+"&password="+pass,b.csrf());
+        assertThat(result.statusCode()).isEqualTo(200);
+        return new Browser(b.http(),json.readTree(send(b.http(),"GET","/api/v1/auth/csrf",null,null).body()).get("token").asText());
+    }
+    HttpResponse<String> send(HttpClient c,String method,String path,String body,String csrf) throws Exception {
+        var req=HttpRequest.newBuilder(URI.create("http://localhost:"+port+path));
+        if(csrf!=null)req.header("X-CSRF-TOKEN",csrf);
+        if(body!=null)req.header("Content-Type",path.endsWith("/login")?"application/x-www-form-urlencoded":"application/json");
+        return c.send(req.method(method,body==null?HttpRequest.BodyPublishers.noBody():HttpRequest.BodyPublishers.ofString(body)).build(),HttpResponse.BodyHandlers.ofString());
+    }
+    HttpResponse<String> call(Browser b,String method,String path,Object body) throws Exception {return send(b.http(),method,"/api/v1"+path,body==null?null:json.writeValueAsString(body),b.csrf());}
+    Map<String,Object> draft(String slug) {
+        Map<String,Object> d=new LinkedHashMap<>();d.put("slug",slug);d.put("title","Original catalog "+slug);d.put("summary","A small original lesson.");d.put("cefr","A2");d.put("tier","FREE");d.put("coverUrl","/assets/tea.jpg");d.put("modes",List.of("dictation","shadowing"));d.put("topicSlugs",List.of("daily"));d.put("tagSlugs",List.of("short","conversation"));d.put("media",Map.of("kind","audio","url","/media/coffee-with-a-friend.wav","durationMs",7614,"sourceNote","Original Study test material."));d.put("segments",List.of(Map.of("startMs",0,"endMs",2700,"textEn","We meet at noon.","translationVi","Chúng ta gặp nhau vào buổi trưa.","speaker","A"),Map.of("startMs",2900,"endMs",6100,"textEn","Please bring a notebook.","translationVi","Hãy mang theo một cuốn sổ.","speaker","B")));d.put("version",0);return d;
+    }
+    String slug(){return "test-"+UUID.randomUUID();}
+    JsonNode create(Browser b,Map<String,Object> d) throws Exception {var r=call(b,"POST","/editor/lessons",d);assertThat(r.statusCode()).as(r.body()).isEqualTo(201);return json.readTree(r.body());}
+    JsonNode publish(Browser b,JsonNode editor) throws Exception {var r=call(b,"POST","/editor/revisions/"+editor.get("revisionId").asText()+"/publish",Map.of("version",editor.get("draft").get("version").asLong()));assertThat(r.statusCode()).as(r.body()).isEqualTo(200);return json.readTree(r.body());}
+    @Test void editorCanPublishAndGuestsCanReadOnlyPublishedContent() throws Exception {
+        var editor=user("EDITOR");var guest=guest();String slug=slug();var created=create(editor,draft(slug));
+        assertThat(call(guest,"GET","/lessons/"+slug,null).statusCode()).isEqualTo(404);
+        assertThat(call(guest,"GET","/editor/revisions/"+created.get("revisionId").asText(),null).statusCode()).isEqualTo(401);
+        publish(editor,created);var detail=call(guest,"GET","/lessons/"+slug,null);
+        assertThat(detail.statusCode()).isEqualTo(200);assertThat(json.readTree(detail.body()).get("segments")).hasSize(2);
+        assertThat(json.readTree(detail.body()).get("media").get("sourceNote").asText()).contains("Original");
+    }
+    @Test void learnersCannotCreateModifyOrPreviewEditorialData() throws Exception {
+        var learner=user("LEARNER");var editor=user("EDITOR");var created=create(editor,draft(slug()));String id=created.get("revisionId").asText();
+        assertThat(call(learner,"POST","/editor/lessons",draft(slug())).statusCode()).isEqualTo(403);
+        assertThat(call(learner,"GET","/editor/revisions/"+id,null).statusCode()).isEqualTo(403);
+        assertThat(call(learner,"PUT","/editor/revisions/"+id,draft(slug())).statusCode()).isEqualTo(403);
+    }
+    @Test void invalidTimestampsAndMissingRightsCannotBePublished() throws Exception {
+        var editor=user("EDITOR");var d=draft(slug());d.put("segments",List.of(Map.of("startMs",6000,"endMs",9000,"textEn","Invalid time.","translationVi","Sai mốc.")));
+        var created=create(editor,d);var result=call(editor,"POST","/editor/revisions/"+created.get("revisionId").asText()+"/publish",Map.of("version",0));assertThat(result.statusCode()).isEqualTo(400);
+        d=draft(slug());d.put("media",Map.of("kind","audio","url","/media/test.wav","durationMs",7614,"sourceNote",""));created=create(editor,d);
+        assertThat(call(editor,"POST","/editor/revisions/"+created.get("revisionId").asText()+"/publish",Map.of("version",0)).statusCode()).isEqualTo(400);
+    }
+    @Test void overlappingSegmentsCannotBePublished() throws Exception {
+        var editor=user("EDITOR");var d=draft(slug());d.put("segments",List.of(Map.of("startMs",0,"endMs",3000,"textEn","First.","translationVi","Một."),Map.of("startMs",2000,"endMs",4000,"textEn","Second.","translationVi","Hai.")));
+        var created=create(editor,d);assertThat(call(editor,"POST","/editor/revisions/"+created.get("revisionId").asText()+"/publish",Map.of("version",0)).statusCode()).isEqualTo(400);
+    }
+    @Test void missingTranslationAndUnavailableLocalMediaCannotBePublished() throws Exception {
+        var editor=user("EDITOR");var d=draft(slug());d.put("segments",List.of(Map.of("startMs",0,"endMs",2700,"textEn","Original sentence.","translationVi","")));
+        var created=create(editor,d);assertThat(call(editor,"POST","/editor/revisions/"+created.get("revisionId").asText()+"/publish",Map.of("version",0)).statusCode()).isEqualTo(400);
+        d=draft(slug());d.put("media",Map.of("kind","audio","url","/media/not-available.wav","durationMs",7614,"sourceNote","Original recording."));created=create(editor,d);
+        assertThat(call(editor,"POST","/editor/revisions/"+created.get("revisionId").asText()+"/publish",Map.of("version",0)).statusCode()).isEqualTo(400);
+    }
+    @Test void nullSegmentIsRejectedBeforeAnyDatabaseWrite() throws Exception {
+        var editor=user("EDITOR");var d=draft(slug());d.put("segments",Collections.singletonList(null));
+        assertThat(call(editor,"POST","/editor/lessons",d).statusCode()).isEqualTo(400);
+    }
+    @Test void publishedVersionsAreImmutableAndDraftsDoNotChangeLiveContent() throws Exception {
+        var editor=user("EDITOR");String slug=slug();var d=draft(slug);var live=publish(editor,create(editor,d));String oldId=live.get("revisionId").asText();
+        d.put("version",1);assertThat(call(editor,"PUT","/editor/revisions/"+oldId,d).statusCode()).isEqualTo(409);
+        var next=call(editor,"POST","/editor/lessons/"+live.get("lessonId").asText()+"/revisions",Map.of("baseRevisionId",oldId));assertThat(next.statusCode()).as(next.body()).isEqualTo(201);
+        var nextJson=json.readTree(next.body());String nextId=nextJson.get("revisionId").asText();d.put("version",0);d.put("title","Revised catalog lesson");
+        var changed=call(editor,"PUT","/editor/revisions/"+nextId,d);assertThat(changed.statusCode()).isEqualTo(200);
+        var before=json.readTree(call(guest(),"GET","/lessons/"+slug,null).body());assertThat(before.get("lesson").get("revisionId").asText()).isEqualTo(oldId);
+        publish(editor,json.readTree(changed.body()));var after=json.readTree(call(guest(),"GET","/lessons/"+slug,null).body());assertThat(after.get("lesson").get("title").asText()).isEqualTo("Revised catalog lesson");
+        assertThat(call(editor,"GET","/editor/revisions/"+oldId,null).statusCode()).isEqualTo(200);
+    }
+    @Test void staleEditsAndDuplicateSlugsAreRejected() throws Exception {
+        var editor=user("ADMIN");var d=draft(slug());var c=create(editor,d);String id=c.get("revisionId").asText();
+        assertThat(call(editor,"POST","/editor/lessons",d).statusCode()).isEqualTo(409);
+        assertThat(call(editor,"PUT","/editor/revisions/"+id,d).statusCode()).isEqualTo(200);
+        assertThat(call(editor,"PUT","/editor/revisions/"+id,d).statusCode()).isEqualTo(409);
+    }
+    @Test void plusLessonDoesNotLeakMediaOrTranscriptToLearners() throws Exception {
+        var editor=user("EDITOR");String slug=slug();var d=draft(slug);d.put("tier","PLUS");d.put("media",Map.of("kind","audio","url","/media/the-power-of-a-pause.wav","durationMs",6899,"sourceNote","Original protected content."));publish(editor,create(editor,d));
+        var detail=json.readTree(call(user("LEARNER"),"GET","/lessons/"+slug,null).body());assertThat(detail.get("lesson").get("locked").asBoolean()).isTrue();assertThat(detail.get("media").isNull()).isTrue();assertThat(detail.get("segments")).isEmpty();
+        var g=guest();assertThat(send(g.http(),"GET","/media/the-power-of-a-pause.wav",null,null).statusCode()).isEqualTo(404);
+        var staff=json.readTree(call(editor,"GET","/lessons/"+slug,null).body());assertThat(staff.get("segments")).hasSize(2);
+    }
+    @Test void filtersPaginationAndTaxonomyCountsDoNotDuplicateLessons() throws Exception {
+        var editor=user("EDITOR");String token="search"+UUID.randomUUID().toString().replace("-","");
+        for(int i=0;i<3;i++){var d=draft(slug());d.put("title",token+" "+i);publish(editor,create(editor,d));}
+        var g=guest();var page=json.readTree(call(g,"GET","/lessons?q="+token+"&topic=daily&tag=short&level=A2&mode=dictation&limit=2",null).body());assertThat(page.get("total").asLong()).isEqualTo(3);assertThat(page.get("items")).hasSize(2);assertThat(page.get("hasMore").asBoolean()).isTrue();
+        var next=json.readTree(call(g,"GET","/lessons?q="+token+"&cursor="+page.get("nextCursor").asText()+"&limit=2",null).body());assertThat(next.get("items")).hasSize(1);
+        assertThat(call(g,"GET","/lessons?level=INVALID",null).statusCode()).isEqualTo(400);
+        var escaped=json.readTree(call(g,"GET","/lessons?q=%25%25%25",null).body());assertThat(escaped.get("total").asLong()).isZero();
+    }
+    @Test void archivingHidesPublishedLessonAndCanBeReversed() throws Exception {
+        var editor=user("EDITOR");String slug=slug();var live=publish(editor,create(editor,draft(slug)));String id=live.get("lessonId").asText();long version=live.get("lessonVersion").asLong();
+        assertThat(call(editor,"POST","/editor/lessons/"+id+"/archive",Map.of("version",version)).statusCode()).isEqualTo(204);
+        assertThat(call(guest(),"GET","/lessons/"+slug,null).statusCode()).isEqualTo(404);
+        assertThat(call(editor,"POST","/editor/lessons/"+id+"/restore",Map.of("version",version+1)).statusCode()).isEqualTo(204);
+        assertThat(call(guest(),"GET","/lessons/"+slug,null).statusCode()).isEqualTo(200);
+    }
+    @Test void savedSelectionAndDurationFiltersComposeWithSearchAndPagination() throws Exception {
+        var editor=user("EDITOR");var ids=new ArrayList<String>();String token="duration"+UUID.randomUUID().toString().replace("-", "");
+        for(int ms:new int[]{10000,300000,600000}) {
+            var d=draft(slug());d.put("title",token+" "+ms);
+            d.put("media",Map.of("kind","audio","url","/media/coffee-with-a-friend.wav","durationMs",ms,"sourceNote","Original filter test fixture."));
+            ids.add(publish(editor,create(editor,d)).get("lessonId").asText());
+        }
+        var g=guest();String selection=String.join(",",ids);
+        for(String range:new String[]{"under-5","5-10","over-10"}) {
+            var result=json.readTree(call(g,"GET","/lessons?q="+token+"&duration="+range+"&ids="+selection,null).body());
+            assertThat(result.get("total").asLong()).isEqualTo(1);
+        }
+        var single=json.readTree(call(g,"GET","/lessons?ids="+ids.getFirst(),null).body());
+        assertThat(single.get("items")).hasSize(1);
+        assertThat(call(g,"GET","/lessons?ids=invalid",null).statusCode()).isEqualTo(400);
+        assertThat(call(g,"GET","/lessons?duration=invalid",null).statusCode()).isEqualTo(400);
+    }
+    @Test void unsafeUrlsAndUnknownTaxonomyRollbackWholeCreation() throws Exception {
+        var editor=user("EDITOR");var d=draft(slug());d.put("coverUrl","javascript:alert(1)");assertThat(call(editor,"POST","/editor/lessons",d).statusCode()).isEqualTo(400);
+        d=draft(slug());d.put("topicSlugs",List.of("not-a-real-topic"));assertThat(call(editor,"POST","/editor/lessons",d).statusCode()).isEqualTo(400);
+        var rows=json.readTree(call(editor,"GET","/editor/lessons",null).body());String slug=d.get("slug").toString();assertThat(rows.toString()).doesNotContain(slug);
+        assertThat(call(editor,"POST","/editor/topics",Map.of("slug","topic-"+UUID.randomUUID(),"title","A new topic","description","Original")).statusCode()).isEqualTo(201);
+    }
+}

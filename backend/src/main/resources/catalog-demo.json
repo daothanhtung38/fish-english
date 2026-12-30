@@ -1,0 +1,275 @@
+[
+  {
+    "slug": "lunch-plan",
+    "title": "Lunch plan",
+    "summary": "Nghe hai người bạn hẹn giờ ăn trưa và nhắc nhau mang theo một cuốn sổ.",
+    "cefr": "A2",
+    "tier": "FREE",
+    "coverUrl": "/assets/professional/dinner.jpg",
+    "modes": ["dictation"],
+    "topicSlugs": ["daily"],
+    "tagSlugs": ["short", "conversation"],
+    "media": {
+      "kind": "audio",
+      "url": "/media/lunch-plan.wav",
+      "durationMs": 6100,
+      "sourceNote": "Bài mẫu từ lộ trình Luma. Giọng đọc tổng hợp cục bộ bằng Windows Speech."
+    },
+    "segments": [
+      {"startMs": 0, "endMs": 2700, "textEn": "We meet at noon.", "translationVi": "Chúng ta gặp nhau lúc mười hai giờ trưa.", "speaker": "A"},
+      {"startMs": 2900, "endMs": 6100, "textEn": "Please bring a notebook.", "translationVi": "Bạn nhớ mang theo một cuốn sổ nhé.", "speaker": "B"}
+    ],
+    "version": 0
+  },
+  {
+    "slug": "coffee-with-a-friend",
+    "title": "Coffee with a friend",
+    "summary": "Một cuộc hẹn cà phê và cuộc trò chuyện bên cửa sổ.",
+    "cefr": "A2",
+    "tier": "FREE",
+    "coverUrl": "/assets/tea.jpg",
+    "modes": [
+      "dictation",
+      "shadowing"
+    ],
+    "topicSlugs": [
+      "daily"
+    ],
+    "tagSlugs": [
+      "short",
+      "conversation"
+    ],
+    "media": {
+      "kind": "audio",
+      "url": "/media/coffee-with-a-friend.wav",
+      "durationMs": 7614,
+      "sourceNote": "Nội dung tiếng Anh và bản dịch do Study tự biên soạn. Audio tổng hợp cục bộ bằng Windows Speech để minh họa, không dùng bản ghi bên ngoài."
+    },
+    "segments": [
+      {
+        "startMs": 0,
+        "endMs": 2594,
+        "textEn": "Would you like a cup of coffee?",
+        "translationVi": "Bạn có muốn uống một tách cà phê không?",
+        "speaker": "A"
+      },
+      {
+        "startMs": 2844,
+        "endMs": 7614,
+        "textEn": "Yes, please. Let us sit by the window.",
+        "translationVi": "Có, cho tôi một tách nhé. Chúng ta ngồi cạnh cửa sổ đi.",
+        "speaker": "B"
+      }
+    ],
+    "version": 0
+  },
+  {
+    "slug": "a-weekend-in-london",
+    "title": "A weekend in London",
+    "summary": "Lên kế hoạch cho một ngày cuối tuần ở London.",
+    "cefr": "B1",
+    "tier": "FREE",
+    "coverUrl": "/assets/london.jpg",
+    "modes": [
+      "dictation",
+      "shadowing"
+    ],
+    "topicSlugs": [
+      "travel"
+    ],
+    "tagSlugs": [
+      "short",
+      "conversation"
+    ],
+    "media": {
+      "kind": "audio",
+      "url": "/media/a-weekend-in-london.wav",
+      "durationMs": 6463,
+      "sourceNote": "Nội dung tiếng Anh và bản dịch do Study tự biên soạn. Audio tổng hợp cục bộ bằng Windows Speech để minh họa, không dùng bản ghi bên ngoài."
+    },
+    "segments": [
+      {
+        "startMs": 0,
+        "endMs": 3419,
+        "textEn": "We can take the train to London on Saturday.",
+        "translationVi": "Chúng ta có thể đi tàu đến London vào thứ Bảy.",
+        "speaker": "A"
+      },
+      {
+        "startMs": 3669,
+        "endMs": 6463,
+        "textEn": "I would like to walk along the river.",
+        "translationVi": "Tôi muốn đi dạo dọc bờ sông.",
+        "speaker": "B"
+      }
+    ],
+    "version": 0
+  },
+  {
+    "slug": "small-talk-at-work",
+    "title": "Small talk at work",
+    "summary": "Bắt đầu cuộc trò chuyện với đồng nghiệp mới.",
+    "cefr": "B1",
+    "tier": "FREE",
+    "coverUrl": "/assets/room.jpg",
+    "modes": [
+      "dictation",
+      "shadowing"
+    ],
+    "topicSlugs": [
+      "work"
+    ],
+    "tagSlugs": [
+      "short",
+      "conversation"
+    ],
+    "media": {
+      "kind": "audio",
+      "url": "/media/small-talk-at-work.wav",
+      "durationMs": 7403,
+      "sourceNote": "Nội dung tiếng Anh và bản dịch do Study tự biên soạn. Audio tổng hợp cục bộ bằng Windows Speech để minh họa, không dùng bản ghi bên ngoài."
+    },
+    "segments": [
+      {
+        "startMs": 0,
+        "endMs": 2759,
+        "textEn": "How was your first week at work?",
+        "translationVi": "Tuần làm việc đầu tiên của bạn thế nào?",
+        "speaker": "A"
+      },
+      {
+        "startMs": 3009,
+        "endMs": 7403,
+        "textEn": "It was great. Everyone was very helpful.",
+        "translationVi": "Rất tuyệt. Mọi người đều giúp đỡ tôi rất nhiều.",
+        "speaker": "B"
+      }
+    ],
+    "version": 0
+  },
+  {
+    "slug": "my-first-day-at-college",
+    "title": "My first day at college",
+    "summary": "Tìm đường trong ngày đầu đến trường.",
+    "cefr": "A2",
+    "tier": "FREE",
+    "coverUrl": "/assets/study.jpg",
+    "modes": [
+      "dictation",
+      "shadowing"
+    ],
+    "topicSlugs": [
+      "study"
+    ],
+    "tagSlugs": [
+      "short",
+      "conversation"
+    ],
+    "media": {
+      "kind": "audio",
+      "url": "/media/my-first-day-at-college.wav",
+      "durationMs": 5704,
+      "sourceNote": "Nội dung tiếng Anh và bản dịch do Study tự biên soạn. Audio tổng hợp cục bộ bằng Windows Speech để minh họa, không dùng bản ghi bên ngoài."
+    },
+    "segments": [
+      {
+        "startMs": 0,
+        "endMs": 2874,
+        "textEn": "This is my first day at college.",
+        "translationVi": "Đây là ngày đầu tiên của tôi ở trường đại học.",
+        "speaker": "A"
+      },
+      {
+        "startMs": 3124,
+        "endMs": 5704,
+        "textEn": "I am looking for the library.",
+        "translationVi": "Tôi đang tìm thư viện.",
+        "speaker": "B"
+      }
+    ],
+    "version": 0
+  },
+  {
+    "slug": "plans-for-the-weekend",
+    "title": "Plans for the weekend",
+    "summary": "Một kế hoạch đơn giản cho ngày nghỉ.",
+    "cefr": "A1",
+    "tier": "FREE",
+    "coverUrl": "/assets/tea.jpg",
+    "modes": [
+      "dictation",
+      "shadowing"
+    ],
+    "topicSlugs": [
+      "daily"
+    ],
+    "tagSlugs": [
+      "short",
+      "beginner"
+    ],
+    "media": {
+      "kind": "audio",
+      "url": "/media/plans-for-the-weekend.wav",
+      "durationMs": 6209,
+      "sourceNote": "Nội dung tiếng Anh và bản dịch do Study tự biên soạn. Audio tổng hợp cục bộ bằng Windows Speech để minh họa, không dùng bản ghi bên ngoài."
+    },
+    "segments": [
+      {
+        "startMs": 0,
+        "endMs": 2894,
+        "textEn": "What would you like to do this weekend?",
+        "translationVi": "Bạn muốn làm gì vào cuối tuần này?",
+        "speaker": "A"
+      },
+      {
+        "startMs": 3144,
+        "endMs": 6209,
+        "textEn": "I want to visit a friend and cook dinner.",
+        "translationVi": "Tôi muốn thăm một người bạn và nấu bữa tối.",
+        "speaker": "B"
+      }
+    ],
+    "version": 0
+  },
+  {
+    "slug": "the-power-of-a-pause",
+    "title": "The power of a pause",
+    "summary": "Luyện nói chậm rãi và dành thời gian để lắng nghe.",
+    "cefr": "B2",
+    "tier": "PLUS",
+    "coverUrl": "/assets/microphone.jpg",
+    "modes": [
+      "shadowing"
+    ],
+    "topicSlugs": [
+      "work"
+    ],
+    "tagSlugs": [
+      "short",
+      "conversation"
+    ],
+    "media": {
+      "kind": "audio",
+      "url": "/media/the-power-of-a-pause.wav",
+      "durationMs": 6899,
+      "sourceNote": "Nội dung tiếng Anh và bản dịch do Study tự biên soạn. Audio tổng hợp cục bộ bằng Windows Speech để minh họa, không dùng bản ghi bên ngoài."
+    },
+    "segments": [
+      {
+        "startMs": 0,
+        "endMs": 3214,
+        "textEn": "A short pause gives us time to think.",
+        "translationVi": "Một khoảng dừng ngắn cho chúng ta thời gian suy nghĩ.",
+        "speaker": "A"
+      },
+      {
+        "startMs": 3464,
+        "endMs": 6899,
+        "textEn": "Listen carefully before you begin to speak.",
+        "translationVi": "Hãy lắng nghe cẩn thận trước khi bắt đầu nói.",
+        "speaker": "B"
+      }
+    ],
+    "version": 0
+  }
+]

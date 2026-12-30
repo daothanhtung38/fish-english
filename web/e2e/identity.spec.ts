@@ -1,0 +1,55 @@
+import { test, expect } from '@playwright/test'
+test('a new learner registers, sets goals, reloads and signs out', async ({ page, isMobile }) => {
+  const email = `e2e-${Date.now()}-${Math.random().toString(16).slice(2)}@luma.test`
+  await page.goto('/register')
+  await page.getByLabel('Tên của bạn').fill('Minh Nguyễn')
+  await page.getByLabel('Email', { exact: true }).fill(email)
+  await page.getByLabel('Mật khẩu', { exact: true }).fill('LumaTest!2026')
+  await page.getByRole('button', { name: 'Tạo tài khoản', exact: true }).click()
+  await expect(page).toHaveURL(/onboarding/)
+  await page.getByRole('button', { name: /Tiếng Anh công việc/ }).click()
+  await page.getByRole('button', { name: 'Tiếp tục', exact: true }).click()
+  await page.getByRole('button', { name: 'B1 Trung cấp' }).click()
+  await page.getByRole('button', { name: '15 phút', exact: true }).click()
+  await page.getByRole('button', { name: 'Bắt đầu hành trình' }).click()
+  await expect(page).toHaveURL(/dashboard/)
+  await expect(page.getByRole('heading', { name: /Nguyễn/ })).toBeVisible()
+  await page.screenshot({
+    path: `test-results/screenshots/luma-${isMobile ? 'mobile' : 'desktop'}.png`,
+    fullPage: true,
+  })
+  await page.getByRole('link', { name: 'Khám phá bài học', exact: true }).click()
+  await expect(page).toHaveURL(/\/lessons\//)
+  await expect(page.locator('audio')).toBeVisible()
+  await page.goto('/dashboard')
+  await page.reload()
+  await expect(page).toHaveURL(/dashboard/)
+  await expect(page.locator('.daily-target b')).toHaveText('0 / 15 phút')
+  await page.goto('/settings')
+  await page.getByLabel('Tên hiển thị').fill('Minh Luma')
+  await page.getByRole('button', { name: 'Lưu thay đổi' }).click()
+  await expect(page.getByRole('status')).toContainText('Đã lưu')
+  await page.reload()
+  await expect(page.getByLabel('Tên hiển thị')).toHaveValue('Minh Luma')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  if (isMobile) {
+    await page.getByRole('button', { name: 'Mở điều hướng' }).click()
+    await expect(page.getByRole('navigation', { name: 'Điều hướng chính' })).toBeVisible()
+    await page.getByRole('button', { name: 'Đóng menu' }).click()
+  }
+  await page.getByRole('button', { name: 'Đăng xuất' }).click()
+  await expect(page).toHaveURL(/login/)
+  await page.goto('/settings')
+  await expect(page).toHaveURL(/login/)
+  await page.getByLabel('Email', { exact: true }).fill(email)
+  await page.getByLabel('Mật khẩu', { exact: true }).fill('LumaTest!2026')
+  await page.getByRole('button', { name: 'Đăng nhập', exact: true }).click()
+  await expect(page).toHaveURL(/settings/)
+  await expect(page.getByLabel('Tên hiển thị')).toHaveValue('Minh Luma')
+})
+
+test('a guest opening a protected page is asked to log in', async ({ page }) => {
+  await page.goto('/profile')
+  await expect(page).toHaveURL(/login/)
+  await expect(page.getByRole('heading', { name: 'Chào mừng bạn trở lại.' })).toBeVisible()
+})

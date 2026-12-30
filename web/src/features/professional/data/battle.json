@@ -1,0 +1,739 @@
+{
+  "id": "battle",
+  "title": "Đấu từ 1–1",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Đấu từ 1–1",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "20 câu hỏi   •   Cùng trình độ   •   Trả lời đúng và nhanh để ghi điểm",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Bảng xếp hạng",
+      "to": "rank",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 32,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / trophy",
+          "ic": "trophy",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 58,
+          "y": 12.5,
+          "w": 110,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Bảng xếp hạng",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "x": 0,
+      "y": 108,
+      "w": 730,
+      "h": 264,
+      "name": "Ảnh / friends",
+      "to": "g0",
+      "r": 14,
+      "pic": "friends",
+      "children": [
+        {
+          "type": "shade",
+          "x": 0,
+          "y": 0,
+          "w": 730,
+          "h": 264,
+          "name": "Tương phản nền",
+          "r": 14,
+          "gradient": {
+            "stops": [
+              [0, 0.94],
+              [0.28, 0.81],
+              [0.51, 0.57],
+              [0.78, 0.09],
+              [1, 0.03]
+            ],
+            "dir": "right",
+            "colour": "#09151f"
+          }
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 28,
+          "w": 662,
+          "h": 18,
+          "col": "#daeaed",
+          "text": "HẠNG BẠC    /    1.280 ELO",
+          "size": 12,
+          "weight": 600,
+          "align": "left",
+          "line": 18
+        },
+        {
+          "type": "text",
+          "x": 27,
+          "y": 66,
+          "w": 655,
+          "h": 43,
+          "col": "#FFFFFF",
+          "text": "Sẵn sàng so tài?",
+          "size": 29,
+          "weight": 700,
+          "align": "left",
+          "line": 43
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 115,
+          "w": 660,
+          "h": 21,
+          "col": "#e9f0f1",
+          "text": "12 trận thắng    •    3 trận thắng liên tiếp",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 28,
+          "y": 193,
+          "w": 162,
+          "h": 44,
+          "name": "Nút / Tìm đối thủ",
+          "to": "g0",
+          "bg": "#FFFFFF",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 26,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 52,
+              "y": 11.5,
+              "w": 84,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Tìm đối thủ",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 396,
+      "w": 730,
+      "h": 424,
+      "name": "Phòng đang chờ",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 552,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Phòng đang chờ",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 542,
+          "y": 27,
+          "w": 164,
+          "h": 21,
+          "to": "battle",
+          "col": "#1d4060",
+          "text": "Làm mới",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 706,
+          "h": 85,
+          "name": "Mục / English for work",
+          "to": "g0",
+          "r": 12,
+          "children": [
+            {
+              "type": "image",
+              "x": 12,
+              "y": 19.5,
+              "w": 46,
+              "h": 46,
+              "name": "Ảnh / p1",
+              "r": 23,
+              "pic": "p1"
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20,
+              "w": 546,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "English for work",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 546,
+              "h": 19,
+              "col": "#607482",
+              "text": "Công khai",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 622,
+              "y": 32.5,
+              "w": 44,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "1 / 2",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 676,
+              "y": 33.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 84,
+              "w": 682,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 150,
+          "w": 706,
+          "h": 85,
+          "name": "Mục / Tăng tốc B1",
+          "to": "g0",
+          "r": 12,
+          "children": [
+            {
+              "type": "image",
+              "x": 12,
+              "y": 19.5,
+              "w": 46,
+              "h": 46,
+              "name": "Ảnh / p2",
+              "r": 23,
+              "pic": "p2"
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20,
+              "w": 546,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Tăng tốc B1",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 546,
+              "h": 19,
+              "col": "#607482",
+              "text": "Có mật khẩu",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 622,
+              "y": 32.5,
+              "w": 44,
+              "h": 19,
+              "col": "#267886",
+              "text": "1 / 2",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 676,
+              "y": 33.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 84,
+              "w": 682,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 235,
+          "w": 706,
+          "h": 85,
+          "name": "Mục / Vui cùng từ mới",
+          "to": "g0",
+          "r": 12,
+          "children": [
+            {
+              "type": "image",
+              "x": 12,
+              "y": 19.5,
+              "w": 46,
+              "h": 46,
+              "name": "Ảnh / p3",
+              "r": 23,
+              "pic": "p3"
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20,
+              "w": 546,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Vui cùng từ mới",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 546,
+              "h": 19,
+              "col": "#607482",
+              "text": "Công khai",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 622,
+              "y": 32.5,
+              "w": 44,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "1 / 2",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 676,
+              "y": 33.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 84,
+              "w": 682,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 320,
+          "w": 706,
+          "h": 85,
+          "name": "Mục / Học 10 phút",
+          "to": "g0",
+          "r": 12,
+          "children": [
+            {
+              "type": "image",
+              "x": 12,
+              "y": 19.5,
+              "w": 46,
+              "h": 46,
+              "name": "Ảnh / p4",
+              "r": 23,
+              "pic": "p4"
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 20,
+              "w": 546,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Học 10 phút",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 46,
+              "w": 546,
+              "h": 19,
+              "col": "#607482",
+              "text": "Công khai",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "text",
+              "x": 622,
+              "y": 32.5,
+              "w": 44,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "1 / 2",
+              "size": 13,
+              "weight": 600,
+              "align": "right",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 676,
+              "y": 33.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 84,
+              "w": 682,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 751,
+      "y": 108,
+      "w": 373,
+      "h": 589,
+      "name": "Tạo phòng",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 23,
+          "w": 322,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Đấu với bạn bè",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 93,
+          "w": 77,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Tên phòng",
+          "size": 14,
+          "weight": 600,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "input",
+          "x": 24,
+          "y": 123,
+          "w": 326,
+          "h": 48,
+          "name": "Ô nhập / Nhập tên phòng",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 16,
+              "y": 13,
+              "w": 296,
+              "h": 21,
+              "col": "#607482",
+              "text": "Nhập tên phòng",
+              "size": 14,
+              "weight": 500,
+              "align": "left",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 195,
+          "w": 99,
+          "h": 40,
+          "name": "Nút / Công khai",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 71,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Công khai",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 132,
+          "y": 195,
+          "w": 87,
+          "h": 40,
+          "name": "Nút / Riêng tư",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 59,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Riêng tư",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "input",
+          "x": 24,
+          "y": 264,
+          "w": 326,
+          "h": 48,
+          "name": "Ô nhập / Mật khẩu phòng",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 16,
+              "y": 14.5,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / lock",
+              "ic": "lock",
+              "col": "#607482"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 13,
+              "w": 266,
+              "h": 21,
+              "col": "#607482",
+              "text": "Mật khẩu phòng",
+              "size": 14,
+              "weight": 500,
+              "align": "left",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 357,
+          "w": 255,
+          "h": 42,
+          "col": "#607482",
+          "text": "Kết quả phòng riêng không thay đổi\nđiểm xếp hạng của bạn.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 506,
+          "w": 326,
+          "h": 44,
+          "name": "Nút / Tạo phòng đấu",
+          "to": "g0",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 95,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / plus",
+              "ic": "plus",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 121,
+              "y": 11.5,
+              "w": 110,
+              "h": 21,
+              "col": "#FFFFFF",
+              "text": "Tạo phòng đấu",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

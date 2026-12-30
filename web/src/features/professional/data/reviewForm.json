@@ -1,0 +1,157 @@
+{
+  "id": "reviewForm",
+  "title": "Viết đánh giá",
+  "width": 618,
+  "height": 464,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 518,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Trải nghiệm của bạn thế nào?",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 564,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "feedback",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 554,
+      "h": 21,
+      "col": "#607482",
+      "text": "Chọn số sao và chia sẻ điều bạn muốn cải thiện.",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "icon",
+      "x": 184,
+      "y": 135,
+      "w": 37,
+      "h": 37,
+      "name": "Icon / star",
+      "ic": "star",
+      "col": "#8F561D"
+    },
+    {
+      "type": "icon",
+      "x": 236,
+      "y": 135,
+      "w": 37,
+      "h": 37,
+      "name": "Icon / star",
+      "ic": "star",
+      "col": "#8F561D"
+    },
+    {
+      "type": "icon",
+      "x": 288,
+      "y": 135,
+      "w": 37,
+      "h": 37,
+      "name": "Icon / star",
+      "ic": "star",
+      "col": "#8F561D"
+    },
+    {
+      "type": "icon",
+      "x": 340,
+      "y": 135,
+      "w": 37,
+      "h": 37,
+      "name": "Icon / star",
+      "ic": "star",
+      "col": "#8F561D"
+    },
+    {
+      "type": "icon",
+      "x": 392,
+      "y": 135,
+      "w": 37,
+      "h": 37,
+      "name": "Icon / star",
+      "ic": "star",
+      "col": "#607482"
+    },
+    {
+      "type": "input",
+      "x": 32,
+      "y": 215,
+      "w": 554,
+      "h": 116,
+      "name": "Ô nhập / Mình muốn Fish English…",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 16,
+          "y": 13,
+          "w": 524,
+          "h": 21,
+          "col": "#607482",
+          "text": "Mình muốn Fish English…",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 372,
+      "w": 554,
+      "h": 44,
+      "name": "Nút / Gửi đánh giá",
+      "to": "feedback",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 216.5,
+          "y": 13,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / send",
+          "ic": "send",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 242.5,
+          "y": 11.5,
+          "w": 95,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Gửi đánh giá",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

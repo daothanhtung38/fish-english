@@ -1,0 +1,405 @@
+{
+  "id": "mobProfile",
+  "title": "Mobile  ·  Cá nhân",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    { "type": "image", "x": 20, "y": 104, "w": 80, "h": 80, "name": "Ảnh / p2", "r": 41, "pic": "p2" },
+    {
+      "type": "text",
+      "x": 119,
+      "y": 112,
+      "w": 110,
+      "h": 32,
+      "col": "#1d4060",
+      "text": "Tùng Đào",
+      "size": 22,
+      "weight": 700,
+      "align": "left",
+      "line": 32
+    },
+    {
+      "type": "text",
+      "x": 119,
+      "y": 153,
+      "w": 112,
+      "h": 21,
+      "col": "#607482",
+      "text": "B1   •   1.840 XP",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 223,
+      "w": 350,
+      "h": 122,
+      "name": "Mục tiêu",
+      "to": "mobPath",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 18,
+          "y": 18,
+          "w": 136,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Mục tiêu hôm nay",
+          "size": 15,
+          "weight": 700,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 186,
+          "y": 19,
+          "w": 145,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "12 / 20 phút",
+          "size": 14,
+          "weight": 600,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "progress",
+          "x": 18,
+          "y": 58,
+          "w": 314,
+          "h": 7,
+          "name": "Tiến độ 60%",
+          "bg": "#e3eaec",
+          "r": 7,
+          "children": [
+            {
+              "type": "block",
+              "x": 0,
+              "y": 0,
+              "w": 188,
+              "h": 7,
+              "name": "Đã hoàn thành",
+              "bg": "#1d4060",
+              "r": 7
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 18,
+          "y": 79,
+          "w": 180,
+          "h": 19,
+          "col": "#607482",
+          "text": "Chuỗi học liên tiếp 14 ngày",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 369,
+      "w": 350,
+      "h": 64,
+      "name": "Lộ trình của tôi",
+      "to": "mobPath",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 13,
+          "y": 11,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu route",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / route",
+              "ic": "route",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 21,
+          "w": 255,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Lộ trình của tôi",
+          "size": 15,
+          "weight": 700,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "icon",
+          "x": 317,
+          "y": 23,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / chevron-right",
+          "ic": "chevron-right",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 446,
+      "w": 350,
+      "h": 64,
+      "name": "Thẻ cần ôn",
+      "to": "mobCard",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 13,
+          "y": 11,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu layers",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / layers",
+              "ic": "layers",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 21,
+          "w": 255,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Thẻ cần ôn",
+          "size": 15,
+          "weight": 700,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "icon",
+          "x": 317,
+          "y": 23,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / chevron-right",
+          "ic": "chevron-right",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 523,
+      "w": 350,
+      "h": 64,
+      "name": "Tin nhắn",
+      "to": "mobChat",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 13,
+          "y": 11,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu message-circle",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / message-circle",
+              "ic": "message-circle",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 21,
+          "w": 255,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Tin nhắn",
+          "size": 15,
+          "weight": 700,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "icon",
+          "x": 317,
+          "y": 23,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / chevron-right",
+          "ic": "chevron-right",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 600,
+      "w": 350,
+      "h": 64,
+      "name": "Phòng luyện nói",
+      "to": "mobVoice",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 13,
+          "y": 11,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu headphones",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / headphones",
+              "ic": "headphones",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 21,
+          "w": 255,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Phòng luyện nói",
+          "size": 15,
+          "weight": 700,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "icon",
+          "x": 317,
+          "y": 23,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / chevron-right",
+          "ic": "chevron-right",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 677,
+      "w": 350,
+      "h": 64,
+      "name": "Thi thử TOEIC",
+      "to": "mobExam",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 13,
+          "y": 11,
+          "w": 42,
+          "h": 42,
+          "name": "Ký hiệu graduation-cap",
+          "bg": "#e8f5f7",
+          "r": 10,
+          "children": [
+            {
+              "type": "icon",
+              "x": 10.92,
+              "y": 10.92,
+              "w": 20.16,
+              "h": 20.16,
+              "name": "Icon / graduation-cap",
+              "ic": "graduation-cap",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 21,
+          "w": 255,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Thi thử TOEIC",
+          "size": 15,
+          "weight": 700,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "icon",
+          "x": 317,
+          "y": 23,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / chevron-right",
+          "ic": "chevron-right",
+          "col": "#607482"
+        }
+      ]
+    }
+  ]
+}

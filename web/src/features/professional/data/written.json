@@ -1,0 +1,878 @@
+{
+  "id": "written",
+  "title": "Góp ý bài viết",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Nhận xét bài viết",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "IELTS Writing Task 2    •    Điểm luyện tập ước tính",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Viết lại bài",
+      "to": "essayDo",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 46.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / pen-line",
+          "ic": "pen-line",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 72.5,
+          "y": 12.5,
+          "w": 81,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Viết lại bài",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 105,
+      "w": 267.5,
+      "h": 108,
+      "name": "Đáp ứng đề",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 31,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu target",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / target",
+              "ic": "target",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 19,
+          "w": 171.5,
+          "h": 19,
+          "col": "#607482",
+          "text": "Đáp ứng đề",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 44,
+          "w": 171.5,
+          "h": 34,
+          "col": "#1d4060",
+          "text": "6.5",
+          "size": 23,
+          "weight": 700,
+          "align": "left",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 285.5,
+      "y": 105,
+      "w": 267.5,
+      "h": 108,
+      "name": "Mạch lạc",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 31,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu git-branch",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / git-branch",
+              "ic": "git-branch",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 19,
+          "w": 171.5,
+          "h": 19,
+          "col": "#607482",
+          "text": "Mạch lạc",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 44,
+          "w": 171.5,
+          "h": 34,
+          "col": "#1d4060",
+          "text": "7.0",
+          "size": 23,
+          "weight": 700,
+          "align": "left",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 571,
+      "y": 105,
+      "w": 267.5,
+      "h": 108,
+      "name": "Từ vựng",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 31,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu book-open",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / book-open",
+              "ic": "book-open",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 19,
+          "w": 171.5,
+          "h": 19,
+          "col": "#607482",
+          "text": "Từ vựng",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 44,
+          "w": 171.5,
+          "h": 34,
+          "col": "#1d4060",
+          "text": "7.0",
+          "size": 23,
+          "weight": 700,
+          "align": "left",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 856.5,
+      "y": 105,
+      "w": 267.5,
+      "h": 108,
+      "name": "Ngữ pháp",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "symbol",
+          "x": 20,
+          "y": 31,
+          "w": 46,
+          "h": 46,
+          "name": "Ký hiệu spell-check",
+          "bg": "#e8f5f7",
+          "r": 11,
+          "children": [
+            {
+              "type": "icon",
+              "x": 11.96,
+              "y": 11.96,
+              "w": 22.08,
+              "h": 22.08,
+              "name": "Icon / spell-check",
+              "ic": "spell-check",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 19,
+          "w": 171.5,
+          "h": 19,
+          "col": "#607482",
+          "text": "Ngữ pháp",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 44,
+          "w": 171.5,
+          "h": 34,
+          "col": "#1d4060",
+          "text": "6.5",
+          "size": 23,
+          "weight": 700,
+          "align": "left",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 240,
+      "w": 714,
+      "h": 577,
+      "name": "So sánh bản thảo",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 25,
+          "y": 24,
+          "w": 661,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Cách diễn đạt rõ hơn",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "button",
+          "x": 25,
+          "y": 81,
+          "w": 85,
+          "h": 40,
+          "name": "Nút / Bản sửa",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 57,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Bản sửa",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 119,
+          "y": 81,
+          "w": 87,
+          "h": 40,
+          "name": "Nút / Bản gốc",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 59,
+              "h": 19,
+              "col": "#1d4060",
+              "text": "Bản gốc",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 215,
+          "y": 81,
+          "w": 85,
+          "h": 40,
+          "name": "Nút / So sánh",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "text",
+              "x": 14,
+              "y": 10.5,
+              "w": 57,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "So sánh",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 24,
+          "y": 147,
+          "w": 662,
+          "h": 117,
+          "name": "Bài gốc",
+          "bg": "#FCECE7",
+          "r": 14,
+          "children": [
+            {
+              "type": "text",
+              "x": 18,
+              "y": 14,
+              "w": 58,
+              "h": 21,
+              "col": "#AB463B",
+              "text": "Bài gốc",
+              "size": 14,
+              "weight": 700,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "text",
+              "x": 18,
+              "y": 47,
+              "w": 622,
+              "h": 25,
+              "col": "#1d4060",
+              "text": "Exams are a good way to test students.",
+              "size": 16,
+              "weight": 500,
+              "align": "left",
+              "line": 25
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 24,
+          "y": 278,
+          "w": 662,
+          "h": 117,
+          "name": "Gợi ý diễn đạt",
+          "bg": "#e6f0f2",
+          "r": 14,
+          "children": [
+            {
+              "type": "text",
+              "x": 18,
+              "y": 14,
+              "w": 102,
+              "h": 21,
+              "col": "#267886",
+              "text": "Gợi ý diễn đạt",
+              "size": 14,
+              "weight": 700,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "text",
+              "x": 18,
+              "y": 47,
+              "w": 622,
+              "h": 25,
+              "col": "#1d4060",
+              "text": "Final exams measure how well students recall key concepts.",
+              "size": 16,
+              "weight": 500,
+              "align": "left",
+              "line": 25
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 24,
+          "y": 409,
+          "w": 662,
+          "h": 117,
+          "name": "Vì sao nên sửa?",
+          "bg": "#f6f9fb",
+          "r": 14,
+          "children": [
+            {
+              "type": "text",
+              "x": 18,
+              "y": 14,
+              "w": 115,
+              "h": 21,
+              "col": "#607482",
+              "text": "Vì sao nên sửa?",
+              "size": 14,
+              "weight": 700,
+              "align": "left",
+              "line": 21
+            },
+            {
+              "type": "text",
+              "x": 18,
+              "y": 47,
+              "w": 622,
+              "h": 50,
+              "col": "#1d4060",
+              "text": "Cụm “recall key concepts” cho biết chính xác năng lực cần đánh giá.\nHãy bổ sung ví dụ về một dự án nhóm hoặc bài tập dài hạn.",
+              "size": 16,
+              "weight": 500,
+              "align": "left",
+              "line": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 734,
+      "y": 240,
+      "w": 390,
+      "h": 240,
+      "name": "Band 7.0  •  Ước tính",
+      "bg": "#17364f",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / sparkles",
+          "ic": "sparkles",
+          "col": "#d1dee1"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 344,
+          "h": 28,
+          "col": "#FFFFFF",
+          "text": "Band 7.0  •  Ước tính",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 342,
+          "h": 44,
+          "col": "#d6e7eb",
+          "text": "Bài viết đã nêu rõ quan điểm.\nThêm ví dụ để làm rõ luận điểm.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 178,
+          "w": 137,
+          "h": 40,
+          "name": "Nút / Xem lại đề",
+          "to": "essayDo",
+          "bg": "#ebf4f6",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 20,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#17364f"
+            },
+            {
+              "type": "text",
+              "x": 44,
+              "y": 10.5,
+              "w": 73,
+              "h": 19,
+              "col": "#17364f",
+              "text": "Xem lại đề",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 734,
+      "y": 501,
+      "w": 390,
+      "h": 312,
+      "name": "Ba việc nên làm",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 342,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Ba việc nên làm",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 366,
+          "h": 76,
+          "name": "Mục / Minh hoạ luận điểm",
+          "to": "essayDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 17,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu check",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / check",
+                  "ic": "check",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15.5,
+              "w": 248,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Minh hoạ luận điểm",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 41.5,
+              "w": 248,
+              "h": 19,
+              "col": "#607482",
+              "text": "Gợi ý cho lần viết sau",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 336,
+              "y": 29,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 75,
+              "w": 342,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 141,
+          "w": 366,
+          "h": 76,
+          "name": "Mục / Đa dạng động từ",
+          "to": "essayDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 17,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu check",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / check",
+                  "ic": "check",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15.5,
+              "w": 248,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Đa dạng động từ",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 41.5,
+              "w": 248,
+              "h": 19,
+              "col": "#607482",
+              "text": "Gợi ý cho lần viết sau",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 336,
+              "y": 29,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 75,
+              "w": 342,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 217,
+          "w": 366,
+          "h": 76,
+          "name": "Mục / Soát mạo từ",
+          "to": "essayDo",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 17,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu check",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / check",
+                  "ic": "check",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15.5,
+              "w": 248,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Soát mạo từ",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 41.5,
+              "w": 248,
+              "h": 19,
+              "col": "#607482",
+              "text": "Gợi ý cho lần viết sau",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 336,
+              "y": 29,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 75,
+              "w": 342,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1929 @@
+{
+  "id": "style",
+  "title": "Màu sắc, chữ và thành phần",
+  "width": 1440,
+  "height": 1775,
+  "blocks": [
+    {
+      "type": "block",
+      "x": 52,
+      "y": 45,
+      "w": 188,
+      "h": 48,
+      "name": "Fish English",
+      "to": "home",
+      "children": [
+        {
+          "type": "icon",
+          "x": 4,
+          "y": 2,
+          "w": 48,
+          "h": 43.2,
+          "name": "Tranh / openBook",
+          "ic": "@openBook",
+          "col": "#21303d"
+        },
+        {
+          "type": "text",
+          "x": 59,
+          "y": -0.5,
+          "w": 80,
+          "h": 42,
+          "col": "#163853",
+          "text": "study",
+          "size": 32,
+          "weight": 900,
+          "align": "left",
+          "line": 42
+        },
+        {
+          "type": "icon",
+          "x": 140,
+          "y": 3,
+          "w": 24,
+          "h": 24,
+          "name": "Tranh / flower",
+          "ic": "@flower",
+          "col": "#21303d"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 52,
+      "y": 126,
+      "w": 397,
+      "h": 56,
+      "col": "#1d4060",
+      "text": "Quy chuẩn giao diện",
+      "size": 38,
+      "weight": 700,
+      "align": "left",
+      "line": 56
+    },
+    {
+      "type": "text",
+      "x": 925,
+      "y": 143,
+      "w": 457,
+      "h": 24,
+      "col": "#607482",
+      "text": "Be Vietnam Pro    /    Nunito    /    Lucide",
+      "size": 16,
+      "weight": 600,
+      "align": "right",
+      "line": 24
+    },
+    {
+      "type": "block",
+      "x": 52,
+      "y": 221,
+      "w": 152,
+      "h": 153,
+      "name": "Thương hiệu",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        { "type": "block", "x": 10, "y": 10, "w": 132, "h": 66, "name": "Màu", "bg": "#1d4060", "r": 12 },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 89,
+          "w": 91,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Thương hiệu",
+          "size": 14,
+          "weight": 700,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 117,
+          "w": 63,
+          "h": 19,
+          "col": "#607482",
+          "text": "#1d4060",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 221,
+      "y": 221,
+      "w": 152,
+      "h": 153,
+      "name": "Nền đậm",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        { "type": "block", "x": 10, "y": 10, "w": 132, "h": 66, "name": "Màu", "bg": "#17364f", "r": 12 },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 89,
+          "w": 66,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Nền đậm",
+          "size": 14,
+          "weight": 700,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 117,
+          "w": 67,
+          "h": 19,
+          "col": "#607482",
+          "text": "#17364f",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 390,
+      "y": 221,
+      "w": 152,
+      "h": 153,
+      "name": "Điểm nhấn",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        { "type": "block", "x": 10, "y": 10, "w": 132, "h": 66, "name": "Màu", "bg": "#47acb8", "r": 12 },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 89,
+          "w": 78,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Điểm nhấn",
+          "size": 14,
+          "weight": 700,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 117,
+          "w": 68,
+          "h": 19,
+          "col": "#607482",
+          "text": "#47acb8",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 559,
+      "y": 221,
+      "w": 152,
+      "h": 153,
+      "name": "Chính xác",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        { "type": "block", "x": 10, "y": 10, "w": 132, "h": 66, "name": "Màu", "bg": "#267886", "r": 12 },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 89,
+          "w": 74,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Chính xác",
+          "size": 14,
+          "weight": 700,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 117,
+          "w": 62,
+          "h": 19,
+          "col": "#607482",
+          "text": "#267886",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 728,
+      "y": 221,
+      "w": 152,
+      "h": 153,
+      "name": "Cần sửa",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        { "type": "block", "x": 10, "y": 10, "w": 132, "h": 66, "name": "Màu", "bg": "#AB463B", "r": 12 },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 89,
+          "w": 61,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Cần sửa",
+          "size": 14,
+          "weight": 700,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 117,
+          "w": 70,
+          "h": 19,
+          "col": "#607482",
+          "text": "#AB463B",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 897,
+      "y": 221,
+      "w": 152,
+      "h": 153,
+      "name": "Chữ chính",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        { "type": "block", "x": 10, "y": 10, "w": 132, "h": 66, "name": "Màu", "bg": "#1d4060", "r": 12 },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 89,
+          "w": 74,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Chữ chính",
+          "size": 14,
+          "weight": 700,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 117,
+          "w": 65,
+          "h": 19,
+          "col": "#607482",
+          "text": "#1d4060",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 1066,
+      "y": 221,
+      "w": 152,
+      "h": 153,
+      "name": "Chữ phụ",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        { "type": "block", "x": 10, "y": 10, "w": 132, "h": 66, "name": "Màu", "bg": "#607482", "r": 12 },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 89,
+          "w": 61,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Chữ phụ",
+          "size": 14,
+          "weight": 700,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 117,
+          "w": 71,
+          "h": 19,
+          "col": "#607482",
+          "text": "#607482",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 1235,
+      "y": 221,
+      "w": 152,
+      "h": 153,
+      "name": "Đường viền",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        { "type": "block", "x": 10, "y": 10, "w": 132, "h": 66, "name": "Màu", "bg": "#dce7ec", "r": 12 },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 89,
+          "w": 83,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Đường viền",
+          "size": 14,
+          "weight": 700,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 14,
+          "y": 117,
+          "w": 66,
+          "h": 19,
+          "col": "#607482",
+          "text": "#dce7ec",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 52,
+      "y": 419,
+      "w": 622,
+      "h": 349,
+      "name": "Chữ",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 26,
+          "y": 25,
+          "w": 95,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Kiểu chữ",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 79,
+          "w": 303,
+          "h": 47,
+          "col": "#1d4060",
+          "text": "Khởi đầu ngày mới",
+          "size": 32,
+          "weight": 700,
+          "align": "left",
+          "line": 47
+        },
+        {
+          "type": "text",
+          "x": 440,
+          "y": 87,
+          "w": 150,
+          "h": 21,
+          "col": "#607482",
+          "text": "32 px   /   700",
+          "size": 14,
+          "weight": 500,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 132,
+          "w": 264,
+          "h": 35,
+          "col": "#1d4060",
+          "text": "Luyện nghe tiếng Anh",
+          "size": 24,
+          "weight": 700,
+          "align": "left",
+          "line": 35
+        },
+        {
+          "type": "text",
+          "x": 440,
+          "y": 140,
+          "w": 150,
+          "h": 21,
+          "col": "#607482",
+          "text": "24 px   /   700",
+          "size": 14,
+          "weight": 500,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 185,
+          "w": 192,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Một chủ đề mỗi ngày",
+          "size": 18,
+          "weight": 700,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 440,
+          "y": 193,
+          "w": 150,
+          "h": 21,
+          "col": "#607482",
+          "text": "18 px   /   700",
+          "size": 14,
+          "weight": 500,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 238,
+          "w": 233,
+          "h": 22,
+          "col": "#1d4060",
+          "text": "Chọn một bài phù hợp với bạn.",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "text",
+          "x": 440,
+          "y": 246,
+          "w": 150,
+          "h": 21,
+          "col": "#607482",
+          "text": "15 px   /   500",
+          "size": 14,
+          "weight": 500,
+          "align": "right",
+          "line": 21
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 291,
+          "w": 136,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Cấp độ B1   •   05:28",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "text",
+          "x": 440,
+          "y": 299,
+          "w": 150,
+          "h": 21,
+          "col": "#607482",
+          "text": "13 px   /   500",
+          "size": 14,
+          "weight": 500,
+          "align": "right",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 696,
+      "y": 419,
+      "w": 692,
+      "h": 349,
+      "name": "Nút và nhập liệu",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 26,
+          "y": 25,
+          "w": 100,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Thao tác",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "button",
+          "x": 26,
+          "y": 82,
+          "w": 150,
+          "h": 44,
+          "name": "Nút / Bắt đầu",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 31.5,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / play",
+              "ic": "play",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 57.5,
+              "y": 11.5,
+              "w": 61,
+              "h": 21,
+              "col": "#FFFFFF",
+              "text": "Bắt đầu",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 187,
+          "y": 82,
+          "w": 150,
+          "h": 44,
+          "name": "Nút / Lưu lại",
+          "bg": "#e8f5f7",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 36,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / bookmark",
+              "ic": "bookmark",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 11.5,
+              "w": 52,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Lưu lại",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 348,
+          "y": 82,
+          "w": 150,
+          "h": 44,
+          "name": "Nút / Hủy",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 46,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / x",
+              "ic": "x",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 72,
+              "y": 11.5,
+              "w": 32,
+              "h": 21,
+              "col": "#1d4060",
+              "text": "Hủy",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 509,
+          "y": 82,
+          "w": 150,
+          "h": 44,
+          "name": "Nút / Xoá",
+          "bg": "#FCECE7",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 45.5,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / trash-2",
+              "ic": "trash-2",
+              "col": "#AB463B"
+            },
+            {
+              "type": "text",
+              "x": 71.5,
+              "y": 11.5,
+              "w": 33,
+              "h": 21,
+              "col": "#AB463B",
+              "text": "Xoá",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "input",
+          "x": 26,
+          "y": 155,
+          "w": 307,
+          "h": 48,
+          "name": "Ô nhập / Tìm bài học",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 16,
+              "y": 14.5,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / search",
+              "ic": "search",
+              "col": "#607482"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 13,
+              "w": 247,
+              "h": 21,
+              "col": "#607482",
+              "text": "Tìm bài học",
+              "size": 14,
+              "weight": 500,
+              "align": "left",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "input",
+          "x": 347,
+          "y": 155,
+          "w": 308,
+          "h": 48,
+          "name": "Ô nhập / Coffee with a friend",
+          "bg": "#e8f5f7",
+          "border": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 16,
+              "y": 14.5,
+              "w": 19,
+              "h": 19,
+              "name": "Icon / search",
+              "ic": "search",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 46,
+              "y": 13,
+              "w": 248,
+              "h": 21,
+              "col": "#245570",
+              "text": "Coffee with a friend",
+              "size": 14,
+              "weight": 500,
+              "align": "left",
+              "line": 21
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 26,
+          "y": 241,
+          "w": 112,
+          "h": 26,
+          "name": "Nhãn / Đang học",
+          "bg": "#e8f5f7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 104,
+              "h": 18,
+              "col": "#1d4060",
+              "text": "Đang học",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 155,
+          "y": 241,
+          "w": 112,
+          "h": 26,
+          "name": "Nhãn / Đã xong",
+          "bg": "#e6f0f2",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 104,
+              "h": 18,
+              "col": "#267886",
+              "text": "Đã xong",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 284,
+          "y": 241,
+          "w": 112,
+          "h": 26,
+          "name": "Nhãn / Còn 5 phút",
+          "bg": "#F8F1E6",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 104,
+              "h": 18,
+              "col": "#8F561D",
+              "text": "Còn 5 phút",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 413,
+          "y": 241,
+          "w": 112,
+          "h": 26,
+          "name": "Nhãn / B1",
+          "bg": "#EBF1F6",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 104,
+              "h": 18,
+              "col": "#365A70",
+              "text": "B1",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "badge",
+          "x": 542,
+          "y": 241,
+          "w": 112,
+          "h": 26,
+          "name": "Nhãn / Cần ôn",
+          "bg": "#FCECE7",
+          "r": 6,
+          "children": [
+            {
+              "type": "text",
+              "x": 4,
+              "y": 4,
+              "w": 104,
+              "h": 18,
+              "col": "#AB463B",
+              "text": "Cần ôn",
+              "size": 12,
+              "weight": 600,
+              "align": "center",
+              "line": 18
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "x": 26,
+          "y": 304,
+          "w": 630,
+          "h": 7,
+          "name": "Tiến độ 72%",
+          "bg": "#e3eaec",
+          "r": 7,
+          "children": [
+            {
+              "type": "block",
+              "x": 0,
+              "y": 0,
+              "w": 454,
+              "h": 7,
+              "name": "Đã hoàn thành",
+              "bg": "#1d4060",
+              "r": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 52,
+      "y": 794,
+      "w": 1336,
+      "h": 210,
+      "name": "Bố cục và biểu tượng",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 26,
+          "y": 24,
+          "w": 77,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Bố cục",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 77,
+          "w": 453,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "Web 1440 px   /   Thanh bên 236 px   /   Nội dung 1124 px",
+          "size": 16,
+          "weight": 500,
+          "align": "left",
+          "line": 24
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 118,
+          "w": 434,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "Di động 390 px   /   Lề 20 px   /   Vùng nội dung 350 px",
+          "size": 16,
+          "weight": 500,
+          "align": "left",
+          "line": 24
+        },
+        {
+          "type": "text",
+          "x": 26,
+          "y": 158,
+          "w": 430,
+          "h": 22,
+          "col": "#607482",
+          "text": "Bo góc 8–16 px   /   Nét viền 1 px   /   Biểu tượng 16–24 px",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "symbol",
+          "x": 677,
+          "y": 37,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu headphones",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / headphones",
+              "ic": "headphones",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 756,
+          "y": 37,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu mic",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / mic",
+              "ic": "mic",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 835,
+          "y": 37,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu book-open",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / book-open",
+              "ic": "book-open",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 914,
+          "y": 37,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu layers",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / layers",
+              "ic": "layers",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 993,
+          "y": 37,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu pen-line",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / pen-line",
+              "ic": "pen-line",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 1072,
+          "y": 37,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu timer",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / timer",
+              "ic": "timer",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 1151,
+          "y": 37,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu route",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / route",
+              "ic": "route",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 1230,
+          "y": 37,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu house",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / house",
+              "ic": "house",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 677,
+          "y": 115,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu compass",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / compass",
+              "ic": "compass",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 756,
+          "y": 115,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu sparkles",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / sparkles",
+              "ic": "sparkles",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 835,
+          "y": 115,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu trophy",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / trophy",
+              "ic": "trophy",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 914,
+          "y": 115,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu flame",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / flame",
+              "ic": "flame",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 993,
+          "y": 115,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu gift",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / gift",
+              "ic": "gift",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 1072,
+          "y": 115,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu graduation-cap",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / graduation-cap",
+              "ic": "graduation-cap",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 1151,
+          "y": 115,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu languages",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / languages",
+              "ic": "languages",
+              "col": "#1d4060"
+            }
+          ]
+        },
+        {
+          "type": "symbol",
+          "x": 1230,
+          "y": 115,
+          "w": 56,
+          "h": 56,
+          "name": "Ký hiệu users",
+          "bg": "#e8f5f7",
+          "r": 13,
+          "children": [
+            {
+              "type": "icon",
+              "x": 14.56,
+              "y": 14.56,
+              "w": 26.88,
+              "h": 26.88,
+              "name": "Icon / users",
+              "ic": "users",
+              "col": "#1d4060"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 52,
+      "y": 1054,
+      "w": 247,
+      "h": 43,
+      "col": "#1d4060",
+      "text": "Hình ảnh bài học",
+      "size": 29,
+      "weight": 600,
+      "align": "left",
+      "line": 43
+    },
+    {
+      "type": "text",
+      "x": 52,
+      "y": 1103,
+      "w": 479,
+      "h": 24,
+      "col": "#607482",
+      "text": "Ảnh bối cảnh thực tế, phân loại theo trình độ và thời lượng.",
+      "size": 16,
+      "weight": 400,
+      "align": "left",
+      "line": 24
+    },
+    {
+      "type": "block",
+      "x": 52,
+      "y": 1157,
+      "w": 432,
+      "h": 290,
+      "name": "A weekend in London",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 432,
+          "h": 202,
+          "name": "Ảnh / london",
+          "r": 12,
+          "pic": "london",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 40,
+              "h": 25,
+              "name": "Cấp độ B1",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 40,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "B1",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 356,
+              "y": 165,
+              "w": 64,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / play",
+                  "ic": "play",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 35,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "06:20",
+                  "size": 10.5,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 217,
+          "w": 392,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "A weekend in London",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 251,
+          "w": 384,
+          "h": 21,
+          "col": "#607482",
+          "text": "Du lịch & văn hoá",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 408,
+          "y": 219,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 504,
+      "y": 1157,
+      "w": 432,
+      "h": 290,
+      "name": "Small talk at work",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 432,
+          "h": 202,
+          "name": "Ảnh / room",
+          "r": 12,
+          "pic": "room",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 40,
+              "h": 25,
+              "name": "Cấp độ B1",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 40,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "B1",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 356,
+              "y": 165,
+              "w": 64,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / play",
+                  "ic": "play",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 35,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "06:10",
+                  "size": 11,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 217,
+          "w": 392,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Small talk at work",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 251,
+          "w": 384,
+          "h": 21,
+          "col": "#607482",
+          "text": "Tiếng Anh công sở",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 408,
+          "y": 219,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 956,
+      "y": 1157,
+      "w": 432,
+      "h": 290,
+      "name": "The power of a pause",
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 432,
+          "h": 202,
+          "name": "Ảnh / microphone",
+          "r": 12,
+          "pic": "microphone",
+          "children": [
+            {
+              "type": "block",
+              "x": 13,
+              "y": 13,
+              "w": 40,
+              "h": 25,
+              "name": "Cấp độ B2",
+              "bg": "#FFFFFF",
+              "r": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 4,
+                  "w": 40,
+                  "h": 18,
+                  "col": "#1d4060",
+                  "text": "B2",
+                  "size": 12,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 18
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "x": 356,
+              "y": 165,
+              "w": 64,
+              "h": 25,
+              "name": "Thời lượng",
+              "bg": "#17364f",
+              "r": 6,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 7,
+                  "y": 6,
+                  "w": 13,
+                  "h": 13,
+                  "name": "Icon / play",
+                  "ic": "play",
+                  "col": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "x": 24,
+                  "y": 4,
+                  "w": 35,
+                  "h": 16,
+                  "col": "#FFFFFF",
+                  "text": "12:08",
+                  "size": 11,
+                  "weight": 500,
+                  "align": "left",
+                  "line": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 217,
+          "w": 392,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "The power of a pause",
+          "size": 18,
+          "weight": 600,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 251,
+          "w": 384,
+          "h": 21,
+          "col": "#607482",
+          "text": "Podcast",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 408,
+          "y": 219,
+          "w": 20,
+          "h": 20,
+          "name": "Icon / bookmark",
+          "to": "notebook",
+          "ic": "bookmark",
+          "col": "#607482"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 52,
+      "y": 1490,
+      "w": 1336,
+      "h": 226,
+      "name": "Thanh điều hướng",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 28,
+          "y": 23,
+          "w": 178,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "Điều hướng chính",
+          "size": 20,
+          "weight": 600,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 68,
+          "w": 355,
+          "h": 22,
+          "col": "#607482",
+          "text": "Nunito và biểu tượng màu dành cho thanh bên.",
+          "size": 15,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "icon",
+          "x": 40,
+          "y": 138,
+          "w": 26,
+          "h": 26,
+          "name": "Tranh / homeIcon",
+          "ic": "@homeIcon",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 125,
+          "y": 138,
+          "w": 26,
+          "h": 26,
+          "name": "Tranh / mapIcon",
+          "ic": "@mapIcon",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 210,
+          "y": 138,
+          "w": 26,
+          "h": 26,
+          "name": "Tranh / compass",
+          "ic": "@compass",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 295,
+          "y": 138,
+          "w": 26,
+          "h": 24.375,
+          "name": "Tranh / joy",
+          "ic": "@joy",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 380,
+          "y": 138,
+          "w": 25.999999999999996,
+          "h": 25.43478260869565,
+          "name": "Tranh / sound",
+          "ic": "@sound",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 465,
+          "y": 138,
+          "w": 25.999999999999996,
+          "h": 25.999999999999996,
+          "name": "Tranh / micBuddy",
+          "ic": "@micBuddy",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 550,
+          "y": 138,
+          "w": 25.999999999999996,
+          "h": 25.43478260869565,
+          "name": "Tranh / cards",
+          "ic": "@cards",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 635,
+          "y": 138,
+          "w": 26,
+          "h": 26,
+          "name": "Tranh / abcIcon",
+          "ic": "@abcIcon",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 720,
+          "y": 138,
+          "w": 26,
+          "h": 26,
+          "name": "Tranh / bookIcon",
+          "ic": "@bookIcon",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 805,
+          "y": 138,
+          "w": 25.999999999999996,
+          "h": 25.999999999999996,
+          "name": "Tranh / pencil",
+          "ic": "@pencil",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 890,
+          "y": 138,
+          "w": 26,
+          "h": 26,
+          "name": "Tranh / chatIcon",
+          "ic": "@chatIcon",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 975,
+          "y": 138,
+          "w": 26,
+          "h": 26,
+          "name": "Tranh / testIcon",
+          "ic": "@testIcon",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 1060,
+          "y": 138,
+          "w": 26,
+          "h": 26,
+          "name": "Tranh / chatIcon",
+          "ic": "@chatIcon",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 1145,
+          "y": 138,
+          "w": 25.999999999999996,
+          "h": 25.999999999999996,
+          "name": "Tranh / trophy",
+          "ic": "@trophy",
+          "col": "#21303d"
+        },
+        {
+          "type": "icon",
+          "x": 1230,
+          "y": 138,
+          "w": 25.999999999999996,
+          "h": 25.999999999999996,
+          "name": "Tranh / coin",
+          "ic": "@coin",
+          "col": "#21303d"
+        }
+      ]
+    }
+  ]
+}

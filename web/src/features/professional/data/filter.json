@@ -1,0 +1,498 @@
+{
+  "id": "filter",
+  "title": "Bộ lọc bài học",
+  "width": 660,
+  "height": 500,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 29,
+      "w": 560,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Lọc bài học",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "icon",
+      "x": 606,
+      "y": 35,
+      "w": 22,
+      "h": 22,
+      "name": "Icon / x",
+      "to": "explore",
+      "ic": "x",
+      "col": "#607482"
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 78,
+      "w": 596,
+      "h": 21,
+      "col": "#607482",
+      "text": "Kết hợp độ khó, định dạng và thời lượng.",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 123,
+      "w": 63,
+      "h": 21,
+      "col": "#1d4060",
+      "text": "Trình độ",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 153,
+      "w": 48,
+      "h": 40,
+      "name": "Nút / A1",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 20,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "A1",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 89,
+      "y": 153,
+      "w": 51,
+      "h": 40,
+      "name": "Nút / A2",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 23,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "A2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 149,
+      "y": 153,
+      "w": 48,
+      "h": 40,
+      "name": "Nút / B1",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 20,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "B1",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 206,
+      "y": 153,
+      "w": 51,
+      "h": 40,
+      "name": "Nút / B2",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 23,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "B2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 266,
+      "y": 153,
+      "w": 48,
+      "h": 40,
+      "name": "Nút / C1",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 20,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "C1",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 323,
+      "y": 153,
+      "w": 51,
+      "h": 40,
+      "name": "Nút / C2",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 23,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "C2",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 219,
+      "w": 75,
+      "h": 21,
+      "col": "#1d4060",
+      "text": "Nguồn bài",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 249,
+      "w": 74,
+      "h": 40,
+      "name": "Nút / Tất cả",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 46,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Tất cả",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 115,
+      "y": 249,
+      "w": 90,
+      "h": 40,
+      "name": "Nút / YouTube",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 62,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "YouTube",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 214,
+      "y": 249,
+      "w": 72,
+      "h": 40,
+      "name": "Nút / Audio",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 44,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Audio",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 295,
+      "y": 249,
+      "w": 105,
+      "h": 40,
+      "name": "Nút / Cộng đồng",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 77,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Cộng đồng",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 32,
+      "y": 315,
+      "w": 79,
+      "h": 21,
+      "col": "#1d4060",
+      "text": "Thời lượng",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 345,
+      "w": 74,
+      "h": 40,
+      "name": "Nút / Tất cả",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 46,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Tất cả",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 115,
+      "y": 345,
+      "w": 108,
+      "h": 40,
+      "name": "Nút / Dưới 5 phút",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 80,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Dưới 5 phút",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 232,
+      "y": 345,
+      "w": 105,
+      "h": 40,
+      "name": "Nút / 5 – 10 phút",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 77,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "5 – 10 phút",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 346,
+      "y": 345,
+      "w": 114,
+      "h": 40,
+      "name": "Nút / Trên 10 phút",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 86,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Trên 10 phút",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 32,
+      "y": 427,
+      "w": 152,
+      "h": 44,
+      "name": "Nút / Đặt lại",
+      "to": "explore",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 50,
+          "y": 11.5,
+          "w": 52,
+          "h": 21,
+          "col": "#1d4060",
+          "text": "Đặt lại",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 416,
+      "y": 427,
+      "w": 210,
+      "h": 44,
+      "name": "Nút / Xem 48 bài học",
+      "to": "topic",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 47.5,
+          "y": 11.5,
+          "w": 115,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Xem 48 bài học",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

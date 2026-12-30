@@ -1,0 +1,582 @@
+{
+  "id": "solution",
+  "title": "Đáp án và giải thích",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Câu 32   •   Listening",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "TOEIC    /    Part 3    /    Hội thoại",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Câu kế tiếp",
+      "to": "examResult",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 44.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-right",
+          "ic": "arrow-right",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 70.5,
+          "y": 12.5,
+          "w": 85,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Câu kế tiếp",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 101,
+      "w": 729,
+      "h": 770,
+      "name": "Câu 32   •   Listening",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 29,
+          "y": 29,
+          "w": 663,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "Why does the woman call the restaurant?",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 71,
+          "w": 665,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Bạn chọn B. Đáp án đúng là A.",
+          "size": 16,
+          "weight": 400,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 110,
+          "w": 662,
+          "h": 23,
+          "col": "#267886",
+          "text": "A    To change a reservation.",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 23
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 165,
+          "w": 663,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "Lời thoại",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 207,
+          "w": 665,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "“I booked a table for Friday, but could we move it to Saturday?”",
+          "size": 16,
+          "weight": 400,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 246,
+          "w": 662,
+          "h": 23,
+          "col": "#267886",
+          "text": "Tôi đã đặt bàn vào thứ Sáu. Ta chuyển sang thứ Bảy được không?",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 23
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 301,
+          "w": 663,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "Dấu hiệu nhận biết",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 343,
+          "w": 665,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Cụm “move it to Saturday” cho biết khách muốn đổi ngày đã đặt.",
+          "size": 16,
+          "weight": 400,
+          "align": "left",
+          "line": 27
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 382,
+          "w": 662,
+          "h": 23,
+          "col": "#267886",
+          "text": "change a reservation    •    thay đổi đặt chỗ",
+          "size": 15,
+          "weight": 500,
+          "align": "left",
+          "line": 23
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 437,
+          "w": 663,
+          "h": 29,
+          "col": "#1d4060",
+          "text": "Phương án gây nhiễu",
+          "size": 20,
+          "weight": 700,
+          "align": "left",
+          "line": 29
+        },
+        {
+          "type": "text",
+          "x": 29,
+          "y": 479,
+          "w": 665,
+          "h": 27,
+          "col": "#1d4060",
+          "text": "Menu thuộc chủ đề nhà hàng nhưng không được nhắc tới.",
+          "size": 16,
+          "weight": 400,
+          "align": "left",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 750,
+      "y": 101,
+      "w": 374,
+      "h": 324,
+      "name": "Lọc câu trả lời",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 326,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Lọc câu trả lời",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 350,
+          "h": 80,
+          "name": "Mục / Câu sai",
+          "to": "solution",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 19,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "01",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 17.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Câu sai",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 43.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "12 câu đã đánh dấu",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 31,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 79,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 145,
+          "w": 350,
+          "h": 80,
+          "name": "Mục / Câu đúng",
+          "to": "solution",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 19,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "02",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 17.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Câu đúng",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 43.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "Xem giải thích",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 31,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 79,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 225,
+          "w": 350,
+          "h": 80,
+          "name": "Mục / Tất cả",
+          "to": "examResult",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 19,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "03",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 17.5,
+              "w": 232,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Tất cả",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 43.5,
+              "w": 232,
+              "h": 19,
+              "col": "#607482",
+              "text": "200 câu",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 320,
+              "y": 31,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 79,
+              "w": 326,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 750,
+      "y": 444,
+      "w": 374,
+      "h": 235,
+      "name": "Lưu để ôn tập",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / sparkles",
+          "ic": "sparkles",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 328,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Lưu để ôn tập",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 326,
+          "h": 22,
+          "col": "#607482",
+          "text": "Luyện lại câu theo đúng ngữ cảnh.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 173,
+          "w": 143,
+          "h": 40,
+          "name": "Nút / Câu kế tiếp",
+          "to": "examResult",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 20,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 44,
+              "y": 10.5,
+              "w": 79,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Câu kế tiếp",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

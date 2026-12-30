@@ -1,0 +1,938 @@
+{
+  "id": "community",
+  "title": "Bảng tin",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Cộng đồng Fish English",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Kết nối với những người có cùng mục tiêu học tiếng Anh.",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Viết bài",
+      "to": "compose",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 57,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / pen-line",
+          "ic": "pen-line",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 83,
+          "y": 12.5,
+          "w": 60,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Viết bài",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 0,
+      "y": 102,
+      "w": 90,
+      "h": 40,
+      "name": "Nút / Mới nhất",
+      "to": "community",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 62,
+          "h": 19,
+          "col": "#FFFFFF",
+          "text": "Mới nhất",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 99,
+      "y": 102,
+      "w": 90,
+      "h": 40,
+      "name": "Nút / Theo dõi",
+      "to": "post",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 62,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Theo dõi",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 198,
+      "y": 102,
+      "w": 75,
+      "h": 40,
+      "name": "Nút / Đã lưu",
+      "to": "notebook",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 47,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Đã lưu",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 282,
+      "y": 102,
+      "w": 123,
+      "h": 40,
+      "name": "Nút / Biên tập chọn",
+      "to": "blog",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 10.5,
+          "w": 95,
+          "h": 19,
+          "col": "#1d4060",
+          "text": "Biên tập chọn",
+          "size": 13,
+          "weight": 600,
+          "align": "center",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 166,
+      "w": 712,
+      "h": 476,
+      "name": "Chia sẻ kinh nghiệm",
+      "to": "post",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "image",
+          "x": 24,
+          "y": 21,
+          "w": 48,
+          "h": 48,
+          "name": "Ảnh / p1",
+          "to": "profile",
+          "r": 24,
+          "pic": "p1"
+        },
+        {
+          "type": "text",
+          "x": 85,
+          "y": 23,
+          "w": 78,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "Minh Anh",
+          "size": 16,
+          "weight": 700,
+          "align": "left",
+          "line": 24
+        },
+        {
+          "type": "text",
+          "x": 85,
+          "y": 49,
+          "w": 193,
+          "h": 19,
+          "col": "#607482",
+          "text": "Góc chia sẻ   •   18 phút trước",
+          "size": 13,
+          "weight": 400,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "icon",
+          "x": 658,
+          "y": 30,
+          "w": 24,
+          "h": 24,
+          "name": "Icon / ellipsis",
+          "to": "report",
+          "ic": "ellipsis",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 95,
+          "w": 438,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Mình đã luyện nghe trên tàu như thế nào?",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 145,
+          "w": 664,
+          "h": 48,
+          "col": "#1d4060",
+          "text": "Mỗi sáng mình chọn một đoạn dài hai phút. Lượt đầu chỉ nghe ý chính,\nlượt sau mình chép từng câu và đánh dấu chỗ nối âm. Còn bạn thì sao?",
+          "size": 15,
+          "weight": 400,
+          "align": "left",
+          "line": 24
+        },
+        {
+          "type": "image",
+          "x": 24,
+          "y": 220,
+          "w": 664,
+          "h": 171,
+          "name": "Ảnh / train",
+          "to": "post",
+          "r": 14,
+          "pic": "train"
+        },
+        {
+          "type": "icon",
+          "x": 26,
+          "y": 420,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / heart",
+          "to": "post",
+          "ic": "heart",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 54,
+          "y": 420,
+          "w": 29,
+          "h": 21,
+          "col": "#607482",
+          "text": "128",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 221,
+          "y": 420,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / message-circle",
+          "to": "post",
+          "ic": "message-circle",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 249,
+          "y": 420,
+          "w": 91,
+          "h": 21,
+          "col": "#607482",
+          "text": "24 bình luận",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        },
+        {
+          "type": "icon",
+          "x": 416,
+          "y": 420,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / bookmark",
+          "to": "post",
+          "ic": "bookmark",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 444,
+          "y": 420,
+          "w": 56,
+          "h": 21,
+          "col": "#607482",
+          "text": "Lưu bài",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 661,
+      "w": 712,
+      "h": 181,
+      "name": "Tìm bạn học",
+      "to": "post",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "row",
+          "x": 12,
+          "y": 11,
+          "w": 688,
+          "h": 76,
+          "name": "Mục / Quốc Bảo",
+          "to": "post",
+          "r": 12,
+          "children": [
+            { "type": "image", "x": 12, "y": 15, "w": 46, "h": 46, "name": "Ảnh / p4", "r": 23, "pic": "p4" },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 15.5,
+              "w": 570,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Quốc Bảo",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 41.5,
+              "w": 570,
+              "h": 19,
+              "col": "#607482",
+              "text": "Tìm bạn học   •   1 giờ trước",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 658,
+              "y": 29,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 75,
+              "w": 664,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 112,
+          "w": 455,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Có ai muốn luyện Speaking lúc 8 giờ tối không?",
+          "size": 19,
+          "weight": 600,
+          "align": "left",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 734,
+      "y": 166,
+      "w": 390,
+      "h": 424,
+      "name": "Chủ đề",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 342,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Chủ đề",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 366,
+          "h": 68,
+          "name": "Mục / Góc chia sẻ",
+          "to": "post",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 13,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu hash",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / hash",
+                  "ic": "hash",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 11.5,
+              "w": 248,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Góc chia sẻ",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 37.5,
+              "w": 248,
+              "h": 19,
+              "col": "#607482",
+              "text": "128 bài viết",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 336,
+              "y": 25,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 67,
+              "w": 342,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 133,
+          "w": 366,
+          "h": 68,
+          "name": "Mục / Hỏi đáp tiếng Anh",
+          "to": "post",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 13,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu hash",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / hash",
+                  "ic": "hash",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 11.5,
+              "w": 248,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Hỏi đáp tiếng Anh",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 37.5,
+              "w": 248,
+              "h": 19,
+              "col": "#607482",
+              "text": "84 bài viết",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 336,
+              "y": 25,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 67,
+              "w": 342,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 201,
+          "w": 366,
+          "h": 68,
+          "name": "Mục / Tìm bạn học",
+          "to": "post",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 13,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu hash",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / hash",
+                  "ic": "hash",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 11.5,
+              "w": 248,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Tìm bạn học",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 37.5,
+              "w": 248,
+              "h": 19,
+              "col": "#607482",
+              "text": "36 bài viết",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 336,
+              "y": 25,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 67,
+              "w": 342,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 269,
+          "w": 366,
+          "h": 68,
+          "name": "Mục / Luyện thi",
+          "to": "post",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 13,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu hash",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / hash",
+                  "ic": "hash",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 11.5,
+              "w": 248,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Luyện thi",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 37.5,
+              "w": 248,
+              "h": 19,
+              "col": "#607482",
+              "text": "32 bài viết",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 336,
+              "y": 25,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 67,
+              "w": 342,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 337,
+          "w": 366,
+          "h": 68,
+          "name": "Mục / Du học",
+          "to": "post",
+          "r": 12,
+          "children": [
+            {
+              "type": "symbol",
+              "x": 12,
+              "y": 13,
+              "w": 42,
+              "h": 42,
+              "name": "Ký hiệu hash",
+              "bg": "#e8f5f7",
+              "r": 10,
+              "children": [
+                {
+                  "type": "icon",
+                  "x": 10.92,
+                  "y": 10.92,
+                  "w": 20.16,
+                  "h": 20.16,
+                  "name": "Icon / hash",
+                  "ic": "hash",
+                  "col": "#1d4060"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 11.5,
+              "w": 248,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Du học",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 37.5,
+              "w": 248,
+              "h": 19,
+              "col": "#607482",
+              "text": "19 bài viết",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 336,
+              "y": 25,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 67,
+              "w": 342,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 734,
+      "y": 612,
+      "w": 390,
+      "h": 220,
+      "name": "Nói chuyện bằng tiếng Anh",
+      "bg": "#eaf1f2",
+      "r": 14,
+      "children": [
+        {
+          "type": "icon",
+          "x": 24,
+          "y": 22,
+          "w": 25,
+          "h": 25,
+          "name": "Icon / mic",
+          "ic": "mic",
+          "col": "#1d4060"
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 57,
+          "w": 344,
+          "h": 28,
+          "col": "#1d4060",
+          "text": "Nói chuyện bằng tiếng Anh",
+          "size": 19,
+          "weight": 700,
+          "align": "left",
+          "line": 28
+        },
+        {
+          "type": "text",
+          "x": 24,
+          "y": 92,
+          "w": 342,
+          "h": 22,
+          "col": "#607482",
+          "text": "Chọn một chủ đề và tìm bạn cùng cấp.",
+          "size": 14,
+          "weight": 400,
+          "align": "left",
+          "line": 22
+        },
+        {
+          "type": "button",
+          "x": 24,
+          "y": 158,
+          "w": 145,
+          "h": 40,
+          "name": "Nút / Tìm bạn nói",
+          "to": "voice",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 20,
+              "y": 12,
+              "w": 16,
+              "h": 16,
+              "name": "Icon / arrow-right",
+              "ic": "arrow-right",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 44,
+              "y": 10.5,
+              "w": 81,
+              "h": 19,
+              "col": "#FFFFFF",
+              "text": "Tìm bạn nói",
+              "size": 13,
+              "weight": 600,
+              "align": "center",
+              "line": 19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

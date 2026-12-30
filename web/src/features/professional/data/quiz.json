@@ -1,0 +1,859 @@
+{
+  "id": "quiz",
+  "title": "Bài tập ngữ pháp",
+  "width": 1124,
+  "height": 912,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "w": 870,
+      "h": 44,
+      "col": "#1d4060",
+      "text": "Chọn đáp án đúng",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "line": 44
+    },
+    {
+      "type": "text",
+      "x": 0,
+      "y": 52,
+      "w": 890,
+      "h": 22,
+      "col": "#607482",
+      "text": "Câu 04 / 11    •    Điền đại từ thích hợp",
+      "size": 15,
+      "weight": 400,
+      "align": "left",
+      "line": 22
+    },
+    {
+      "type": "button",
+      "x": 924,
+      "y": 9,
+      "w": 200,
+      "h": 46,
+      "name": "Nút / Xem lý thuyết",
+      "to": "gram",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 36.5,
+          "y": 14,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / book-open",
+          "ic": "book-open",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 62.5,
+          "y": 12.5,
+          "w": 101,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Xem lý thuyết",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "progress",
+      "x": 0,
+      "y": 104,
+      "w": 1124,
+      "h": 7,
+      "name": "Tiến độ 36%",
+      "bg": "#e3eaec",
+      "r": 7,
+      "children": [
+        {
+          "type": "block",
+          "x": 0,
+          "y": 0,
+          "w": 405,
+          "h": 7,
+          "name": "Đã hoàn thành",
+          "bg": "#1d4060",
+          "r": 7
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 0,
+      "y": 150,
+      "w": 723,
+      "h": 640,
+      "name": "Bài tập A1",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 32,
+          "y": 39,
+          "w": 327,
+          "h": 35,
+          "col": "#1d4060",
+          "text": "Anna and I study together.",
+          "size": 24,
+          "weight": 700,
+          "align": "left",
+          "line": 35
+        },
+        {
+          "type": "text",
+          "x": 32,
+          "y": 86,
+          "w": 471,
+          "h": 34,
+          "col": "#245570",
+          "text": "_____ meet at the library every Friday.",
+          "size": 23,
+          "weight": 600,
+          "align": "left",
+          "line": 34
+        },
+        {
+          "type": "choice",
+          "x": 32,
+          "y": 158,
+          "w": 655,
+          "h": 60,
+          "name": "Đáp án They",
+          "to": "quiz",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "A",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 573,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "They",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "x": 32,
+          "y": 237,
+          "w": 655,
+          "h": 60,
+          "name": "Đáp án We",
+          "to": "quiz",
+          "bg": "#e8f5f7",
+          "border": "#1d4060",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#1d4060",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#FFFFFF",
+                  "text": "B",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 573,
+              "h": 22,
+              "col": "#245570",
+              "text": "We",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "x": 32,
+          "y": 316,
+          "w": 655,
+          "h": 60,
+          "name": "Đáp án You",
+          "to": "quiz",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "C",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 573,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "You",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "x": 32,
+          "y": 395,
+          "w": 655,
+          "h": 60,
+          "name": "Đáp án It",
+          "to": "quiz",
+          "bg": "#FFFFFF",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 14,
+              "y": 14,
+              "w": 32,
+              "h": 32,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "D",
+                  "size": 14,
+                  "weight": 700,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 62,
+              "y": 18.5,
+              "w": 573,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "It",
+              "size": 15,
+              "weight": 500,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 32,
+          "y": 488,
+          "w": 655,
+          "h": 122,
+          "name": "Chính xác!",
+          "bg": "#eaf1f2",
+          "r": 14,
+          "children": [
+            {
+              "type": "icon",
+              "x": 24,
+              "y": 22,
+              "w": 25,
+              "h": 25,
+              "name": "Icon / check",
+              "ic": "check",
+              "col": "#1d4060"
+            },
+            {
+              "type": "text",
+              "x": 24,
+              "y": 57,
+              "w": 609,
+              "h": 28,
+              "col": "#1d4060",
+              "text": "Chính xác!",
+              "size": 19,
+              "weight": 700,
+              "align": "left",
+              "line": 28
+            },
+            {
+              "type": "text",
+              "x": 24,
+              "y": 92,
+              "w": 607,
+              "h": 22,
+              "col": "#607482",
+              "text": "“Anna and I” bao gồm người đang nói, vì vậy dùng “We”.",
+              "size": 14,
+              "weight": 400,
+              "align": "left",
+              "line": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 745,
+      "y": 150,
+      "w": 379,
+      "h": 474,
+      "name": "Bài tập trong chương",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 21,
+          "w": 331,
+          "h": 31,
+          "col": "#1d4060",
+          "text": "Bài tập trong chương",
+          "size": 21,
+          "weight": 700,
+          "align": "left",
+          "line": 31
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 65,
+          "w": 355,
+          "h": 78,
+          "name": "Mục / Chọn đáp án",
+          "to": "quiz",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "01",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 237,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Chọn đáp án",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 237,
+              "h": 19,
+              "col": "#607482",
+              "text": "3 câu đúng",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 325,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 331,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 143,
+          "w": 355,
+          "h": 78,
+          "name": "Mục / Điền từ",
+          "to": "quiz",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "02",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 237,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Điền từ",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 237,
+              "h": 19,
+              "col": "#607482",
+              "text": "Chưa làm",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 325,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 331,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 221,
+          "w": 355,
+          "h": 78,
+          "name": "Mục / Tìm lỗi sai",
+          "to": "quiz",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "03",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 237,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Tìm lỗi sai",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 237,
+              "h": 19,
+              "col": "#607482",
+              "text": "Chưa làm",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 325,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 331,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 299,
+          "w": 355,
+          "h": 78,
+          "name": "Mục / Sắp xếp câu",
+          "to": "quiz",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "04",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 237,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Sắp xếp câu",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 237,
+              "h": 19,
+              "col": "#607482",
+              "text": "Chưa làm",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 325,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 331,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "x": 12,
+          "y": 377,
+          "w": 355,
+          "h": 78,
+          "name": "Mục / Ghép hai vế",
+          "to": "quiz",
+          "r": 12,
+          "children": [
+            {
+              "type": "block",
+              "x": 12,
+              "y": 18,
+              "w": 42,
+              "h": 42,
+              "name": "Khối",
+              "bg": "#f6f9fb",
+              "r": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 10,
+                  "w": 42,
+                  "h": 21,
+                  "col": "#607482",
+                  "text": "05",
+                  "size": 14,
+                  "weight": 600,
+                  "align": "center",
+                  "line": 21
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 16.5,
+              "w": 237,
+              "h": 22,
+              "col": "#1d4060",
+              "text": "Ghép hai vế",
+              "size": 15,
+              "weight": 600,
+              "align": "left",
+              "line": 22
+            },
+            {
+              "type": "text",
+              "x": 70,
+              "y": 42.5,
+              "w": 237,
+              "h": 19,
+              "col": "#607482",
+              "text": "Chưa làm",
+              "size": 13,
+              "weight": 400,
+              "align": "left",
+              "line": 19
+            },
+            {
+              "type": "icon",
+              "x": 325,
+              "y": 30,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / chevron-right",
+              "ic": "chevron-right",
+              "col": "#607482"
+            },
+            {
+              "type": "divider",
+              "x": 12,
+              "y": 77,
+              "w": 331,
+              "h": 1,
+              "name": "Đường phân cách",
+              "bg": "#dce7ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 745,
+      "y": 671,
+      "w": 379,
+      "h": 44,
+      "name": "Nút / Câu tiếp theo",
+      "to": "review",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 126,
+          "y": 13,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / arrow-right",
+          "ic": "arrow-right",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 152,
+          "y": 11.5,
+          "w": 101,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Câu tiếp theo",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

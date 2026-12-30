@@ -1,0 +1,238 @@
+{
+  "id": "mobChat",
+  "title": "Mobile  ·  Minh Anh",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 20,
+      "y": 114,
+      "w": 350,
+      "h": 18,
+      "col": "#607482",
+      "text": "Hôm nay  •  09:41",
+      "size": 12,
+      "weight": 500,
+      "align": "center",
+      "line": 18
+    },
+    { "type": "image", "x": 16, "y": 212, "w": 36, "h": 36, "name": "Ảnh / p1", "r": 18, "pic": "p1" },
+    {
+      "type": "block",
+      "x": 62,
+      "y": 175,
+      "w": 281,
+      "h": 80,
+      "name": "Tin nhắn",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 16,
+          "w": 253,
+          "h": 46,
+          "col": "#1d4060",
+          "text": "Chào Tùng, cậu có muốn luyện\nnói cùng nhóm mình không?",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 87,
+      "y": 280,
+      "w": 281,
+      "h": 56,
+      "name": "Tin nhắn",
+      "bg": "#1d4060",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 16,
+          "w": 253,
+          "h": 23,
+          "col": "#FFFFFF",
+          "text": "Có chứ! Chủ đề hôm nay là gì?",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 23
+        }
+      ]
+    },
+    { "type": "image", "x": 16, "y": 422, "w": 36, "h": 36, "name": "Ảnh / p1", "r": 18, "pic": "p1" },
+    {
+      "type": "block",
+      "x": 62,
+      "y": 385,
+      "w": 281,
+      "h": 80,
+      "name": "Tin nhắn",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 16,
+          "w": 253,
+          "h": 46,
+          "col": "#1d4060",
+          "text": "Cách gọi đồ uống ở quán cà phê.\nMình gửi cậu lời mời nhé.",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 62,
+      "y": 499,
+      "w": 288,
+      "h": 152,
+      "name": "Mời vào phòng",
+      "to": "mobVoice",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 15,
+          "y": 17,
+          "w": 100,
+          "h": 24,
+          "col": "#1d4060",
+          "text": "Coffee chat",
+          "size": 16,
+          "weight": 700,
+          "align": "left",
+          "line": 24
+        },
+        {
+          "type": "text",
+          "x": 15,
+          "y": 47,
+          "w": 107,
+          "h": 19,
+          "col": "#607482",
+          "text": "B1   •   Còn 1 chỗ",
+          "size": 13,
+          "weight": 500,
+          "align": "left",
+          "line": 19
+        },
+        {
+          "type": "button",
+          "x": 15,
+          "y": 89,
+          "w": 258,
+          "h": 44,
+          "name": "Nút / Tham gia",
+          "to": "mobVoice",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 80.5,
+              "y": 13,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / headphones",
+              "ic": "headphones",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 106.5,
+              "y": 11.5,
+              "w": 71,
+              "h": 21,
+              "col": "#FFFFFF",
+              "text": "Tham gia",
+              "size": 14,
+              "weight": 600,
+              "align": "center",
+              "line": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "input",
+      "x": 20,
+      "y": 760,
+      "w": 288,
+      "h": 50,
+      "name": "Ô nhập / Soạn tin nhắn…",
+      "bg": "#FFFFFF",
+      "border": "#dce7ec",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 16,
+          "y": 15.5,
+          "w": 19,
+          "h": 19,
+          "name": "Icon / smile",
+          "ic": "smile",
+          "col": "#607482"
+        },
+        {
+          "type": "text",
+          "x": 46,
+          "y": 14,
+          "w": 228,
+          "h": 21,
+          "col": "#607482",
+          "text": "Soạn tin nhắn…",
+          "size": 14,
+          "weight": 500,
+          "align": "left",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 316,
+      "y": 760,
+      "w": 54,
+      "h": 50,
+      "name": "Nút / Gửi",
+      "to": "mobChat",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "text",
+          "x": 12.5,
+          "y": 14.5,
+          "w": 29,
+          "h": 21,
+          "col": "#FFFFFF",
+          "text": "Gửi",
+          "size": 14,
+          "weight": 600,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}

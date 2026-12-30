@@ -1,0 +1,299 @@
+{
+  "id": "mobVoice",
+  "title": "Mobile  ·  Phòng luyện nói",
+  "width": 390,
+  "height": 844,
+  "blocks": [
+    {
+      "type": "text",
+      "x": 20,
+      "y": 93,
+      "w": 148,
+      "h": 35,
+      "col": "#1d4060",
+      "text": "Coffee chat",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "line": 35
+    },
+    {
+      "type": "text",
+      "x": 20,
+      "y": 139,
+      "w": 168,
+      "h": 21,
+      "col": "#607482",
+      "text": "B1   •   4 người   •   12:38",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "line": 21
+    },
+    {
+      "type": "block",
+      "x": 20,
+      "y": 197,
+      "w": 350,
+      "h": 115,
+      "name": "Chủ đề",
+      "bg": "#e8f5f7",
+      "r": 14,
+      "children": [
+        {
+          "type": "text",
+          "x": 18,
+          "y": 17,
+          "w": 123,
+          "h": 18,
+          "col": "#1d4060",
+          "text": "GỢI Ý TRÒ CHUYỆN",
+          "size": 12,
+          "weight": 700,
+          "align": "left",
+          "line": 18
+        },
+        {
+          "type": "text",
+          "x": 18,
+          "y": 49,
+          "w": 229,
+          "h": 50,
+          "col": "#1d4060",
+          "text": "What do you usually order\nat a coffee shop?",
+          "size": 17,
+          "weight": 600,
+          "align": "left",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "x": 61,
+      "y": 348,
+      "w": 96,
+      "h": 96,
+      "name": "Đang nói",
+      "bg": "#e6f0f2",
+      "border": "#267886",
+      "r": 50
+    },
+    { "type": "image", "x": 66, "y": 353, "w": 86, "h": 86, "name": "Ảnh / p1", "r": 44, "pic": "p1" },
+    {
+      "type": "text",
+      "x": 47,
+      "y": 452,
+      "w": 124,
+      "h": 21,
+      "col": "#1d4060",
+      "text": "Minh Anh",
+      "size": 14,
+      "weight": 600,
+      "align": "center",
+      "line": 21
+    },
+    {
+      "type": "block",
+      "x": 131,
+      "y": 412,
+      "w": 29,
+      "h": 29,
+      "name": "Micro",
+      "bg": "#267886",
+      "r": 16,
+      "children": [
+        {
+          "type": "icon",
+          "x": 7,
+          "y": 7,
+          "w": 15,
+          "h": 15,
+          "name": "Icon / audio-lines",
+          "ic": "audio-lines",
+          "col": "#FFFFFF"
+        }
+      ]
+    },
+    { "type": "image", "x": 230, "y": 353, "w": 86, "h": 86, "name": "Ảnh / p2", "r": 44, "pic": "p2" },
+    {
+      "type": "text",
+      "x": 211,
+      "y": 452,
+      "w": 124,
+      "h": 21,
+      "col": "#1d4060",
+      "text": "Tùng (bạn)",
+      "size": 14,
+      "weight": 600,
+      "align": "center",
+      "line": 21
+    },
+    {
+      "type": "block",
+      "x": 295,
+      "y": 412,
+      "w": 29,
+      "h": 29,
+      "name": "Micro",
+      "bg": "#17364f",
+      "r": 16,
+      "children": [
+        {
+          "type": "icon",
+          "x": 7,
+          "y": 7,
+          "w": 15,
+          "h": 15,
+          "name": "Icon / mic-off",
+          "ic": "mic-off",
+          "col": "#FFFFFF"
+        }
+      ]
+    },
+    { "type": "image", "x": 66, "y": 498, "w": 86, "h": 86, "name": "Ảnh / p4", "r": 44, "pic": "p4" },
+    {
+      "type": "text",
+      "x": 47,
+      "y": 597,
+      "w": 124,
+      "h": 21,
+      "col": "#1d4060",
+      "text": "Phil",
+      "size": 14,
+      "weight": 600,
+      "align": "center",
+      "line": 21
+    },
+    {
+      "type": "block",
+      "x": 131,
+      "y": 557,
+      "w": 29,
+      "h": 29,
+      "name": "Micro",
+      "bg": "#17364f",
+      "r": 16,
+      "children": [
+        {
+          "type": "icon",
+          "x": 7,
+          "y": 7,
+          "w": 15,
+          "h": 15,
+          "name": "Icon / mic-off",
+          "ic": "mic-off",
+          "col": "#FFFFFF"
+        }
+      ]
+    },
+    { "type": "image", "x": 230, "y": 498, "w": 86, "h": 86, "name": "Ảnh / p5", "r": 44, "pic": "p5" },
+    {
+      "type": "text",
+      "x": 211,
+      "y": 597,
+      "w": 124,
+      "h": 21,
+      "col": "#1d4060",
+      "text": "Hà My",
+      "size": 14,
+      "weight": 600,
+      "align": "center",
+      "line": 21
+    },
+    {
+      "type": "block",
+      "x": 295,
+      "y": 557,
+      "w": 29,
+      "h": 29,
+      "name": "Micro",
+      "bg": "#17364f",
+      "r": 16,
+      "children": [
+        {
+          "type": "icon",
+          "x": 7,
+          "y": 7,
+          "w": 15,
+          "h": 15,
+          "name": "Icon / mic-off",
+          "ic": "mic-off",
+          "col": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 20,
+      "y": 740,
+      "w": 161,
+      "h": 54,
+      "name": "Nút / Bật mic",
+      "to": "mobVoice",
+      "bg": "#1d4060",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 36,
+          "y": 18,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / mic",
+          "ic": "mic",
+          "col": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "x": 62,
+          "y": 16,
+          "w": 63,
+          "h": 22,
+          "col": "#FFFFFF",
+          "text": "Bật mic",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 194,
+      "y": 740,
+      "w": 176,
+      "h": 54,
+      "name": "Nút / Rời phòng",
+      "to": "mobCommunity",
+      "bg": "#FCECE7",
+      "r": 9,
+      "children": [
+        {
+          "type": "icon",
+          "x": 34.5,
+          "y": 18,
+          "w": 18,
+          "h": 18,
+          "name": "Icon / phone-off",
+          "ic": "phone-off",
+          "col": "#AB463B"
+        },
+        {
+          "type": "text",
+          "x": 60.5,
+          "y": 16,
+          "w": 81,
+          "h": 22,
+          "col": "#AB463B",
+          "text": "Rời phòng",
+          "size": 15,
+          "weight": 600,
+          "align": "center",
+          "line": 22
+        }
+      ]
+    }
+  ]
+}

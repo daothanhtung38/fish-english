@@ -1,0 +1,256 @@
+{
+  "id": "otp",
+  "title": "Kiểm tra email",
+  "width": 1440,
+  "height": 1024,
+  "blocks": [
+    {
+      "type": "block",
+      "x": 133,
+      "y": 209,
+      "w": 476,
+      "h": 695,
+      "name": "Đăng nhập và đăng ký",
+      "children": [
+        {
+          "type": "text",
+          "x": 0,
+          "y": 0,
+          "w": 259,
+          "h": 51,
+          "col": "#1d4060",
+          "text": "Kiểm tra email",
+          "size": 35,
+          "weight": 700,
+          "align": "left",
+          "line": 51
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 67,
+          "w": 473,
+          "h": 24,
+          "col": "#607482",
+          "text": "Nhập mã gồm sáu chữ số được gửi đến email của bạn.",
+          "size": 16,
+          "weight": 400,
+          "align": "left",
+          "line": 24
+        },
+        {
+          "type": "block",
+          "x": 0,
+          "y": 161,
+          "w": 67,
+          "h": 76,
+          "name": "Mã xác minh",
+          "to": "goals",
+          "bg": "#f6f9fb",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "text",
+              "x": 2,
+              "y": 13,
+              "w": 63,
+              "h": 43,
+              "col": "#1d4060",
+              "text": "2",
+              "size": 29,
+              "weight": 600,
+              "align": "center",
+              "line": 43
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 80,
+          "y": 161,
+          "w": 67,
+          "h": 76,
+          "name": "Mã xác minh",
+          "to": "goals",
+          "bg": "#f6f9fb",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "text",
+              "x": 2,
+              "y": 13,
+              "w": 63,
+              "h": 43,
+              "col": "#1d4060",
+              "text": "5",
+              "size": 29,
+              "weight": 600,
+              "align": "center",
+              "line": 43
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 160,
+          "y": 161,
+          "w": 67,
+          "h": 76,
+          "name": "Mã xác minh",
+          "to": "goals",
+          "bg": "#f6f9fb",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "text",
+              "x": 2,
+              "y": 13,
+              "w": 63,
+              "h": 43,
+              "col": "#1d4060",
+              "text": "0",
+              "size": 29,
+              "weight": 600,
+              "align": "center",
+              "line": 43
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 240,
+          "y": 161,
+          "w": 67,
+          "h": 76,
+          "name": "Mã xác minh",
+          "to": "goals",
+          "bg": "#f6f9fb",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "text",
+              "x": 2,
+              "y": 13,
+              "w": 63,
+              "h": 43,
+              "col": "#1d4060",
+              "text": "8",
+              "size": 29,
+              "weight": 600,
+              "align": "center",
+              "line": 43
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 320,
+          "y": 161,
+          "w": 67,
+          "h": 76,
+          "name": "Mã xác minh",
+          "to": "goals",
+          "bg": "#f6f9fb",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "text",
+              "x": 2,
+              "y": 13,
+              "w": 63,
+              "h": 43,
+              "col": "#1d4060",
+              "text": "1",
+              "size": 29,
+              "weight": 600,
+              "align": "center",
+              "line": 43
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 400,
+          "y": 161,
+          "w": 67,
+          "h": 76,
+          "name": "Mã xác minh",
+          "to": "goals",
+          "bg": "#f6f9fb",
+          "border": "#dce7ec",
+          "r": 12,
+          "children": [
+            {
+              "type": "text",
+              "x": 2,
+              "y": 13,
+              "w": 63,
+              "h": 43,
+              "col": "#1d4060",
+              "text": "7",
+              "size": 29,
+              "weight": 600,
+              "align": "center",
+              "line": 43
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 0,
+          "y": 300,
+          "w": 476,
+          "h": 53,
+          "name": "Nút / Xác nhận mã",
+          "to": "goals",
+          "bg": "#1d4060",
+          "r": 9,
+          "children": [
+            {
+              "type": "icon",
+              "x": 173.5,
+              "y": 17.5,
+              "w": 18,
+              "h": 18,
+              "name": "Icon / check",
+              "ic": "check",
+              "col": "#FFFFFF"
+            },
+            {
+              "type": "text",
+              "x": 199.5,
+              "y": 15.5,
+              "w": 103,
+              "h": 22,
+              "col": "#FFFFFF",
+              "text": "Xác nhận mã",
+              "size": 15,
+              "weight": 600,
+              "align": "center",
+              "line": 22
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 400,
+          "w": 476,
+          "h": 21,
+          "to": "login",
+          "col": "#607482",
+          "text": "Gửi lại sau 45 giây",
+          "size": 14,
+          "weight": 500,
+          "align": "center",
+          "line": 21
+        }
+      ]
+    }
+  ]
+}
