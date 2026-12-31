@@ -1,16 +1,27 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Bookmark, BookMarked, ChevronLeft, ChevronRight, Layers, Volume2 } from 'lucide-react'
-import { useDeck, useWordRefresh } from '../vocabulary/hooks'
-import { vocabulary } from '../../api/vocabulary'
+import { useDeck, useSaveWordMutation } from '../vocabulary/hooks'
 import { speak } from '../professional/Session'
 import { pathFor } from '../professional/screens'
 
+function WordExample({ example, word }: { example: string; word: string }) {
+  const start = example.toLowerCase().indexOf(word.toLowerCase())
+  if (start < 0) return example
+  const end = start + word.length
+  return (
+    <>
+      {example.slice(0, start)}
+      <mark>{example.slice(start, end)}</mark>
+      {example.slice(end)}
+    </>
+  )
+}
+
 export function WordPractice({ day }: { day: number }) {
   const query = useDeck('daily-picks')
-  const refresh = useWordRefresh()
+  const saveMutation = useSaveWordMutation()
   const words = query.data?.groups.flatMap((g) => g.senses) ?? []
-  const [saving, setSaving] = useState(false)
   const [problem, report] = useState('')
   const [step, setStep] = useState(0)
   const [error, setError] = useState(false)
@@ -22,15 +33,11 @@ export function WordPractice({ day }: { day: number }) {
     meaning = sense?.gloss,
     example = sense?.examples[0]
   async function save() {
-    setSaving(true)
     report('')
     try {
-      await vocabulary.save(sense.id)
-      await refresh()
+      await saveMutation.mutateAsync({ senseId: sense.id })
     } catch (e) {
       report((e as Error).message)
-    } finally {
-      setSaving(false)
     }
   }
   function change(delta: number) {
@@ -48,6 +55,14 @@ export function WordPractice({ day }: { day: number }) {
           </p>
         ) : (
           <>
+            <img
+              className="home-word-art"
+              src="/assets/daily-flashcards.webp"
+              alt=""
+              loading="lazy"
+              width={416}
+              height={416}
+            />
             <div className="home-heading">
               <h2 id="word-heading">Từ vựng mỗi ngày</h2>
               <div className="word-nav">
@@ -55,7 +70,7 @@ export function WordPractice({ day }: { day: number }) {
                   <ChevronLeft size={18} />
                 </button>
                 <span>
-                  {step + 1} / {words.length}
+                  <strong>{step + 1}</strong> / {words.length}
                 </span>
                 <button type="button" aria-label="Từ tiếp theo" onClick={() => change(1)}>
                   <ChevronRight size={18} />
@@ -74,7 +89,11 @@ export function WordPractice({ day }: { day: number }) {
               <span>{ipa}</span>
               <b>{meaning}</b>
             </div>
-            <p lang="en">{example}</p>
+            {example && (
+              <p className="home-example" lang="en">
+                <WordExample word={word} example={example} />
+              </p>
+            )}
             {error && <p role="status">Trình duyệt chưa hỗ trợ phát âm.</p>}
             {saved ? (
               <Link className="home-link" to={pathFor('notebook')}>
@@ -82,8 +101,13 @@ export function WordPractice({ day }: { day: number }) {
                 Đã thêm · Mở sổ tay <ArrowRight size={15} />
               </Link>
             ) : (
-              <button type="button" className="home-link" disabled={saving} onClick={() => void save()}>
-                <Bookmark size={16} />
+              <button
+                type="button"
+                className="home-link"
+                disabled={saveMutation.isPending}
+                onClick={() => void save()}
+              >
+                <Bookmark size={16} aria-hidden="true" />
                 Thêm vào sổ tay
               </button>
             )}

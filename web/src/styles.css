@@ -1,7 +1,19 @@
 @import url('./fonts.css');
 @import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Be Vietnam Pro', system-ui, sans-serif;
+  --color-brand-navy: #1d4060;
+  --color-brand-teal: #47acb8;
+  --color-brand-teal-ink: #267886;
+  --color-brand-tint: #e8f5f7;
+  --color-workspace: #f6f9fb;
+  --color-line: #dce7ec;
+  --color-muted: #607482;
+}
+
 :root {
-  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  font-family: var(--font-sans);
   color: #1d4060;
   background: #f6f9fb;
   font-synthesis: none;
@@ -14,79 +26,82 @@
   --pale: #e8f5f7;
   --sidebar: 254px;
 }
-* {
-  box-sizing: border-box;
-}
-body {
-  margin: 0;
-  font-size: 14px;
-  line-height: 1.6;
-}
-button,
-input,
-select {
-  font: inherit;
-  color: inherit;
-}
-button,
-a,
-input,
-select {
-  -webkit-tap-highlight-color: transparent;
-}
-button,
-a {
-  touch-action: manipulation;
-}
-button {
-  cursor: pointer;
-}
-button:disabled {
-  cursor: not-allowed;
-}
-a {
-  color: inherit;
-  text-decoration: none;
-}
-button {
-  border: 0;
-  background: none;
-}
-button:focus-visible,
-a:focus-visible,
-input:focus-visible,
-select:focus-visible {
-  outline: 3px solid #47acb8;
-  outline-offset: 3px;
-}
-h1,
-h2,
-h3,
-p {
-  margin: 0;
-}
-h1 {
-  font-size: 26px;
-  line-height: 1.4;
-  letter-spacing: -0.7px;
-  font-weight: 700;
-}
-h2 {
-  font-size: 20px;
-  line-height: 1.5;
-  font-weight: 600;
-  letter-spacing: -0.3px;
-}
-h3 {
-  font-size: 15px;
-  font-weight: 600;
-}
-svg {
-  flex-shrink: 0;
-}
-img {
-  max-width: 100%;
-  display: block;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  button,
+  input,
+  select {
+    font: inherit;
+    color: inherit;
+  }
+  button,
+  a,
+  input,
+  select {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button,
+  a {
+    touch-action: manipulation;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  button {
+    border: 0;
+    background: none;
+  }
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 3px solid #47acb8;
+    outline-offset: 3px;
+  }
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+  h1 {
+    font-size: 26px;
+    line-height: 1.4;
+    letter-spacing: -0.7px;
+    font-weight: 700;
+  }
+  h2 {
+    font-size: 20px;
+    line-height: 1.5;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+  }
+  h3 {
+    font-size: 15px;
+    font-weight: 600;
+  }
+  svg {
+    flex-shrink: 0;
+  }
+  img {
+    max-width: 100%;
+    display: block;
+  }
 }
 .muted {
   color: var(--muted);
@@ -2086,9 +2101,13 @@ label small {
   white-space: nowrap;
   color: #163853;
 }
-.fish-mascot {
+.frog-mascot {
   display: block;
-  object-fit: contain;
+  width: 72px;
+  height: 72px;
+  background: url('/assets/frog-reactions.webp') no-repeat;
+  background-size: 200% 200%;
+  pointer-events: none;
   flex-shrink: 0;
   user-select: none;
 }
@@ -2125,7 +2144,7 @@ label small {
   background: #ffffffed;
   box-shadow: 0 5px 20px #12223012;
 }
-.mascot-note .fish-mascot {
+.mascot-note .frog-mascot {
   width: 60px;
   height: 60px;
 }
@@ -2226,7 +2245,7 @@ label small {
     bottom: 115px;
     padding: 5px 10px 5px 3px;
   }
-  .mascot-note .fish-mascot {
+  .mascot-note .frog-mascot {
     width: 50px;
     height: 50px;
   }

@@ -59,12 +59,14 @@ test('Game links, modal keyboard close and flashcard turns', async ({ page }) =>
 })
 test('Public pages and the writing exercise fit the viewport', async ({ page }) => {
   await page.goto(routes.blog.path)
-  await expect(page.locator('.pro-count-3')).toHaveCount(2)
+  await expect(page.getByRole('heading', { name: 'Góc học tiếng Anh' })).toBeVisible()
+  await expect(page.locator('.lr-blog .lr-card').first()).toBeVisible()
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
   await open(page, routes.essayDo.path)
   await page.getByRole('textbox', { name: 'Bài viết' }).fill('Writing a short paragraph.')
   await expect(page.getByText(/4 từ.*26 ký tự/)).toBeVisible()
-  await page.getByRole('link', { name: 'Góp ý đoạn', exact: true }).click()
+  await page.getByRole('button', { name: 'Nộp bài' }).click()
+  await page.getByRole('link', { name: 'Xem góp ý', exact: true }).click()
   await expect(page).toHaveURL(/writing\/result/)
 })
 test('Starter lessons fill the library, can be saved and checked without a server record', async ({

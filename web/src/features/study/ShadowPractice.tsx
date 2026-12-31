@@ -1,3 +1,4 @@
+import { Speech } from '../assessment/Speech'
 import { send } from '../pilot/client'
 import { WordLine } from '../vocabulary/DictionaryPopover'
 import { useEffect, useRef, useState } from 'react'
@@ -5,7 +6,7 @@ import { Check, Headphones, Mic, Square, Play, Pause, ShieldCheck, RotateCcw } f
 import type { Session } from '../../api/study'
 import type { MediaController } from './useMediaController'
 
-type Clip = { url: string; seconds: number }
+type Clip = { blob: Blob; key: string; url: string; seconds: number }
 type Capture = { stop: (discard?: boolean) => void }
 type Phase = 'idle' | 'request' | 'recording' | 'finishing'
 
@@ -141,7 +142,8 @@ export function ShadowPractice({
           )
           return
         }
-        const url = URL.createObjectURL(new Blob(chunks, { type: recorder.mimeType || chunks[0].type }))
+        const blob = new Blob(chunks, { type: recorder.mimeType || chunks[0].type })
+        const url = URL.createObjectURL(blob)
         if (clip) {
           URL.revokeObjectURL(clip.url)
           urls.current.delete(clip.url)
@@ -150,7 +152,10 @@ export function ShadowPractice({
         void send('/me/recorded').catch(() => {
           /* Local recording remains available offline. */
         })
-        show((prev) => ({ ...prev, [id]: { url, seconds: (performance.now() - began) / 1000 } }))
+        show((prev) => ({
+          ...prev,
+          [id]: { url, blob, key: crypto.randomUUID(), seconds: (performance.now() - began) / 1000 },
+        }))
       }
       recorder.start()
       time(0)
@@ -266,8 +271,27 @@ export function ShadowPractice({
         </p>
       )}
       <small>
-        <ShieldCheck size={16} /> Bản ghi chỉ lưu trong tab này và được xóa khi rời phòng học.
+        <ShieldCheck size={16} /> Mặc định bản ghi chỉ lưu trong tab này. Chỉ gửi lên máy chủ khi bạn đồng ý
+        và chọn chấm thử.
       </small>
+      {clip && phase === 'idle' && (
+        <Speech
+          key={clip.url}
+          clip={clip}
+          session={room.sessionId}
+          segment={id}
+          remove={() => {
+            audio.current?.pause()
+            URL.revokeObjectURL(clip.url)
+            urls.current.delete(clip.url)
+            show((prev) => {
+              const copy = { ...prev }
+              delete copy[id]
+              return copy
+            })
+          }}
+        />
+      )}
       <div className="ds-actions">
         {room.done === room.total ? (
           <>

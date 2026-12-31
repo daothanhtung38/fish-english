@@ -154,3 +154,241 @@ textarea:focus-visible {
     font-size: 16px;
   }
 }
+
+/* Elevated Fish English workspace topbar */
+.topbar {
+  height: 64px;
+  padding-inline: 18px;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid #dbe9ef;
+  box-shadow: 0 6px 20px -16px rgba(20, 54, 85, 0.22);
+}
+.topbar-rule {
+  height: 22px;
+  margin: 0 4px;
+  background: #deebf0;
+}
+.topbar .icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  color: #36556b;
+  border: 1px solid transparent;
+  transition:
+    background 0.16s ease,
+    border-color 0.16s ease,
+    color 0.16s ease,
+    transform 0.16s ease;
+}
+.topbar .icon-btn:hover:not(:disabled) {
+  background: #eef8fa;
+  border-color: #d0e6ee;
+  color: var(--brand-navy);
+}
+.topbar .icon-btn.tool-logout:hover:not(:disabled) {
+  background: #fff1f2;
+  border-color: #f8cbd0;
+  color: #c62839;
+}
+.topbar .dictionary-preview {
+  height: 40px;
+  width: 340px;
+  padding: 0 10px 0 14px;
+  gap: 10px;
+  border-radius: 12px;
+  background: #f3f8fb;
+  border: 1px solid #d9e7ee;
+  color: #547284;
+  font-size: 13.5px;
+  font-weight: 500;
+  box-shadow: inset 0 1px 2px rgba(20, 54, 85, 0.03);
+  transition:
+    background 0.16s ease,
+    border-color 0.16s ease,
+    box-shadow 0.16s ease,
+    color 0.16s ease;
+}
+.topbar .dictionary-preview svg {
+  color: #4f798d;
+  transition: color 0.16s ease;
+}
+.topbar .dictionary-preview:hover {
+  background: #ffffff;
+  border-color: #9dd4df;
+  color: var(--brand-navy);
+  box-shadow: 0 4px 12px -5px rgba(24, 96, 114, 0.22);
+}
+.topbar .dictionary-preview:hover svg {
+  color: var(--brand-teal-ink);
+}
+.topbar .dictionary-preview kbd {
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #547284;
+  background: #ffffff;
+  border: 1px solid #d4e3eb;
+  box-shadow: 0 1.5px 0 #d4e3eb;
+}
+.topbar .tool-balance {
+  height: 34px;
+  padding: 0 12px 0 9px;
+  gap: 6px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  transition:
+    transform 0.16s ease,
+    box-shadow 0.16s ease,
+    border-color 0.16s ease;
+}
+.topbar .tool-balance:hover {
+  transform: translateY(-1px);
+}
+.topbar .tool-balance.streak {
+  color: #b55008;
+  background: linear-gradient(135deg, #fff7eb 0%, #ffedd2 100%);
+  border: 1px solid #fad6a4;
+}
+.topbar .tool-balance.streak:hover {
+  border-color: #f4be72;
+  box-shadow: 0 4px 10px -4px rgba(234, 111, 14, 0.34);
+}
+.topbar .tool-balance.streak svg {
+  color: #ea6f0e;
+  fill: #ffb347;
+}
+.topbar .tool-balance.gems {
+  color: #156272;
+  background: linear-gradient(135deg, #ebf9fb 0%, #d8f2f7 100%);
+  border: 1px solid #b6e2eb;
+}
+.topbar .tool-balance.gems:hover {
+  border-color: #89cddb;
+  box-shadow: 0 4px 10px -4px rgba(31, 141, 160, 0.32);
+}
+.topbar .tool-balance.gems svg {
+  color: #1f8da0;
+  fill: #77e0ed40;
+}
+.topbar .topbar-profile {
+  border-left: 0;
+  margin-left: 2px;
+  padding: 4px 10px 4px 5px;
+  gap: 9px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  transition:
+    background 0.16s ease,
+    border-color 0.16s ease;
+}
+.topbar .topbar-profile:hover {
+  background: #f1f9fb;
+  border-color: #d4e8ef;
+}
+.topbar .topbar-profile .avatar {
+  width: 35px;
+  height: 35px;
+  font-size: 14px;
+  font-weight: 800;
+  color: #ffffff;
+  background: linear-gradient(135deg, #35bcc9 0%, #1d5d7a 100%);
+  box-shadow:
+    0 2px 8px rgba(29, 93, 122, 0.24),
+    inset 0 0 0 1.5px rgba(255, 255, 255, 0.35);
+}
+.topbar .topbar-profile .avatar:has(img) {
+  background: #e6f3f6;
+  box-shadow:
+    0 0 0 2px #ffffff,
+    0 0 0 3.5px #a6dde6;
+}
+.topbar .topbar-profile-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.topbar .topbar-profile b {
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--brand-navy);
+}
+.topbar .topbar-profile small {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 0;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.15;
+  color: #5b778a;
+  white-space: nowrap;
+}
+.topbar-cefr {
+  font-style: normal;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  color: #166a78;
+  background: #e2f5f8;
+  border: 1px solid #bce4ec;
+  border-radius: 999px;
+  padding: 1px 6px;
+}
+@media (max-width: 1300px) {
+  .topbar {
+    gap: 6px;
+    padding-inline: 14px;
+  }
+  .topbar .dictionary-preview {
+    max-width: 260px;
+  }
+}
+@media (max-width: 1120px) {
+  .topbar .topbar-actions-rule {
+    display: none;
+  }
+  .topbar .topbar-profile {
+    padding: 3px;
+  }
+  .topbar .tool-balance {
+    height: 32px;
+    padding: 0 9px 0 7px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .topbar {
+    padding-inline: 10px;
+    gap: 4px;
+  }
+  .topbar .icon-btn {
+    width: 34px;
+    height: 34px;
+  }
+  .topbar .topbar-profile {
+    padding: 2px;
+  }
+  .topbar .topbar-profile .avatar {
+    width: 32px;
+    height: 32px;
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .topbar .icon-btn,
+  .topbar .dictionary-preview,
+  .topbar .tool-balance,
+  .topbar .topbar-profile {
+    transition: none;
+  }
+  .topbar .tool-balance:hover {
+    transform: none;
+  }
+}

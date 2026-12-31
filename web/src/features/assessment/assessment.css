@@ -1,0 +1,254 @@
+.as-page {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.as-page .lr-heading .lr-primary,
+.as-page .as-status .lr-primary {
+  background: var(--lr-teal);
+  color: white;
+  border-color: var(--lr-teal);
+}
+.as-page aside li {
+  list-style: disc;
+}
+.as-page .as-paper + .as-status {
+  scroll-margin: 80px;
+}
+.as-page .lr-row {
+  flex-wrap: wrap;
+}
+.as-page .lr-row > h2 {
+  margin-bottom: 0;
+}
+.as-page :is(svg) {
+  display: inline-block;
+  vertical-align: middle;
+}
+.as-page .as-form,
+.as-page .as-cue,
+.as-prompts {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+.as-form {
+  max-width: 840px;
+}
+.as-form :is(.lr-tools, h2),
+.as-cue .lr-tools {
+  margin: 0;
+}
+.as-prompts > a,
+.as-history > a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: white;
+  text-decoration: none;
+  color: var(--lr-ink);
+  padding: 18px 20px;
+  border-radius: 16px;
+  border: 1px solid var(--lr-line);
+  box-shadow: 0 3px 8px #17395705;
+}
+.as-prompts > a > div {
+  flex: 1;
+}
+.as-prompts h2 {
+  margin: 3px 0;
+}
+.as-level {
+  display: grid;
+  place-items: center;
+  background: #e3f6f8;
+  border-radius: 14px;
+  font-weight: 800;
+  color: #086977;
+  width: 48px;
+  aspect-ratio: 1;
+  flex: none;
+}
+.as-prompts > a:nth-child(even) .as-level,
+.as-quota {
+  background: #fff1dd;
+  color: #8d4904;
+}
+.as-history > a {
+  gap: 8px;
+  padding: 14px 0;
+  border: none;
+  border-top: 1px solid var(--lr-line);
+  border-radius: 0;
+  font-size: 14px;
+  box-shadow: none;
+}
+.as-history > a:last-child {
+  padding-bottom: 2px;
+}
+.as-history small {
+  display: block;
+}
+.as-prompts > a:hover,
+.as-history > a:hover {
+  border-color: #75c2cb;
+  color: var(--lr-teal);
+}
+.as-callout,
+.as-quota,
+.as-page p.as-callout {
+  border-radius: 12px;
+  background: #fff4e4;
+  color: #884508;
+  padding: 14px 16px;
+  margin: 14px 0;
+}
+.as-page .as-callout :is(p, small) {
+  color: #654120;
+}
+.as-callout .lr-tools {
+  margin-top: 12px;
+}
+.as-kicker {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--lr-teal);
+  margin-bottom: 8px;
+}
+.as-page blockquote {
+  white-space: pre-wrap;
+  color: var(--lr-ink);
+  background: #eff8fa;
+  border-left: 3px solid #57b6c3;
+  border-radius: 0 10px 10px 0;
+  padding: 15px;
+  margin: 14px 0 18px;
+  max-height: 420px;
+  overflow: auto;
+}
+.as-page .as-paper textarea {
+  resize: vertical;
+  line-height: 1.75;
+  margin: 10px 0 12px;
+  display: block;
+  padding: 16px;
+}
+.as-page ul {
+  padding-left: 18px;
+  line-height: 1.8;
+}
+.as-page .as-status h2 {
+  margin: 0;
+}
+.as-status > .lr-row,
+.as-status > h3 {
+  margin-bottom: 12px;
+}
+.as-issue {
+  border-top: 1px solid var(--lr-line);
+  padding: 14px 0;
+}
+.as-page [role='alert'] {
+  color: #9b3618;
+}
+.as-page label.as-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.as-page .as-check input[type='checkbox'] {
+  width: 20px;
+  min-height: 20px;
+  height: 20px;
+  flex: none;
+  margin: 0;
+  accent-color: #086977;
+  cursor: pointer;
+}
+.as-page.as-speech {
+  margin: 10px 0;
+  padding: 14px;
+  border-radius: 12px;
+  background: #f1f8fa;
+  text-align: left;
+}
+.as-speech .lr-tools,
+.as-status .lr-tools {
+  margin: 12px 0 0;
+}
+.as-times,
+.as-calibration {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.as-media video {
+  width: 100%;
+  border-radius: 12px;
+}
+.as-media .as-audio {
+  height: 60px;
+}
+.as-media {
+  position: sticky;
+  top: 90px;
+}
+@media (max-width: 950px) {
+  .as-media {
+    position: static;
+  }
+  .as-calibration {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 620px) {
+  .as-page nav[aria-label='Dạng bài viết'] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .as-page .as-paper textarea[rows='5'] {
+    height: 134px;
+  }
+  .as-page .as-paper blockquote {
+    padding: 10px 12px;
+  }
+  .as-page .as-paper h1 {
+    font-size: 22px;
+  }
+  .as-prompts > a {
+    padding: 14px;
+    gap: 10px;
+  }
+  .as-prompts h2 {
+    font-size: 17px;
+  }
+  .as-level {
+    width: 38px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+  .as-page .lr-row {
+    gap: 10px;
+  }
+  .as-page .lr-panel {
+    padding: 15px;
+  }
+  .as-page .lr-tools {
+    gap: 7px;
+  }
+  .as-page .lr-tools > a,
+  .as-page .lr-tools > button {
+    padding: 8px 10px;
+  }
+  .as-page select {
+    width: 100%;
+  }
+  .as-page .lr-layout {
+    grid-template-columns: 1fr;
+  }
+  .as-page .as-check {
+    font-size: 14px;
+  }
+}

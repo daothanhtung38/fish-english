@@ -1,6 +1,6 @@
-import { useQuery, useQueryClient } from '@tanstack/react-query'
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { useAuth } from '../auth'
-import { vocabulary } from '../../api/vocabulary'
+import { vocabulary, type LocationInLesson } from '../../api/vocabulary'
 
 export function useWords<T>(key: string[], fn: () => Promise<T>, enabled = true) {
   const { user } = useAuth()
@@ -11,9 +11,11 @@ export function useWords<T>(key: string[], fn: () => Promise<T>, enabled = true)
     refetchInterval: ['queue', 'notebook', 'deck', 'decks'].includes(key[0]) ? 60000 : false,
   })
 }
+
 export const useNotebook = () => useWords(['notebook'], vocabulary.notebook)
 export const useDecks = () => useWords(['decks'], vocabulary.decks)
 export const useDeck = (slug: string) => useWords(['deck', slug], () => vocabulary.deck(slug))
+
 export function useWordRefresh() {
   const { user } = useAuth()
   const cache = useQueryClient()
@@ -22,6 +24,18 @@ export function useWordRefresh() {
       ['vocabulary', 'progress'].map((scope) => cache.invalidateQueries({ queryKey: [scope, user!.id] })),
     )
 }
+
+export function useSaveWordMutation() {
+  const refresh = useWordRefresh()
+  return useMutation({
+    mutationFn: ({ senseId, place }: { senseId: string; place?: LocationInLesson }) =>
+      vocabulary.save(senseId, place),
+    onSuccess: async () => {
+      await refresh()
+    },
+  })
+}
+
 export function dateLabel(at: string, zone: string) {
   return new Intl.DateTimeFormat('vi-VN', {
     timeZone: zone,

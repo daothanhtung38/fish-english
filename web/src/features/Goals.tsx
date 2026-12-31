@@ -1,4 +1,4 @@
-import { FishMascot } from '../shared/FishMascot'
+import { FrogMascot } from '../shared/FrogMascot'
 import { useState } from 'react'
 import { useNavigate, Navigate, Link } from 'react-router-dom'
 import {
@@ -69,7 +69,7 @@ export function GoalsPage() {
         <i style={{ width: step ? '100%' : '50%' }} />
       </div>
       <section className="mascot-onboarding">
-        <FishMascot className="onboard-mascot" size={82} />
+        <FrogMascot className="onboard-mascot" pose={step === 0 ? 'shocked' : 'graduate'} />
         <span className="eyebrow">MỘT HÀNH TRÌNH CỦA RIÊNG BẠN</span>
         <h1>{step === 0 ? 'Bạn học tiếng Anh để làm gì?' : 'Chọn nhịp học phù hợp với bạn.'}</h1>
         <p className="muted">Bạn có thể thay đổi các lựa chọn này bất cứ lúc nào trong Cài đặt.</p>

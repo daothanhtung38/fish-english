@@ -9,9 +9,10 @@ export function useMediaController(
   select: (index: number) => void,
   speed: number,
   mode: PlaybackMode,
+  initialMs?: number,
 ) {
   const ref = useRef<HTMLMediaElement | null>(null)
-  const [ms, setMs] = useState(cues[selected].startMs)
+  const [ms, setMs] = useState(initialMs ?? cues[selected].startMs)
   const [playing, setPlaying] = useState(false)
   const [error, setError] = useState('')
   const cue = cues[selected]
@@ -132,7 +133,7 @@ export function useMediaController(
   }, [cues, mode, select])
   useEffect(() => {
     const media = ref.current!
-    const loaded = () => seek(target.current.startMs)
+    const loaded = () => seek(initialMs ?? target.current.startMs)
     if (media.readyState >= 1) loaded()
     else media.addEventListener('loadedmetadata', loaded, { once: true })
     return () => {

@@ -1,15 +1,20 @@
 import { useContext, useRef, useEffect, useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
-import { ChevronLeft, Pause, Check, ArrowRight } from 'lucide-react'
-import { Brand } from '../../shared/Brand'
+import { ChevronLeft, ArrowRight } from 'lucide-react'
 import { Part } from './BlockView'
 import { Directory, Sections } from './Layout'
 import { PublicShell } from './PublicShell'
 import { PageContext, usePage, useSamples } from './Session'
 import { pathFor, phoneFor, screens, usePhone, type ScreenData, type Block } from './screens'
 
-const fixtures = import.meta.glob<ScreenData>('./data/*.json', { import: 'default' })
+const fixtures = import.meta.glob<ScreenData>(
+  [
+    './data/*.json',
+    '!./data/{examAudio,examRead,examResult,exams,ielts,ieltsSet,itest,mobExam,mobExamResult,pause,rtest,solution,submit,test,toeicSet}.json',
+  ],
+  { import: 'default' },
+)
 function Phone({ data }: { data: ScreenData }) {
   const nodes = data.blocks
   const y = Math.min(...nodes.map((n) => n.y))
@@ -50,26 +55,6 @@ function Verification() {
       <p role="status">{message}</p>
       <Link to="/login">Về đăng nhập</Link>
     </div>
-  )
-}
-function Exam({ data }: { data: ScreenData }) {
-  return (
-    <main className="exam-workspace">
-      <header>
-        <Brand />
-        <h1>{data.id === 'examRead' ? 'TOEIC Test 01 · Reading' : 'TOEIC Test 01 · Part 3'}</h1>
-        <span>01:36:24</span>
-        <Link to="?dialog=pause" className="btn secondary">
-          <Pause size={16} />
-          Tạm dừng
-        </Link>
-        <Link to="?dialog=submit" className="btn primary">
-          <Check size={16} />
-          Nộp bài
-        </Link>
-      </header>
-      <Sections blocks={data.blocks.slice(1)} />
-    </main>
   )
 }
 function Dialog({ data, close }: { data: ScreenData; close: () => void }) {
@@ -179,8 +164,6 @@ function Screen({ data, close }: { data: ScreenData; close?: () => void }) {
         <Phone data={data} />
         <MobileLinks id={Object.keys(phoneFor).find((k) => phoneFor[k] === id) || id} />
       </>
-    ) : kind === 'exam' ? (
-      <Exam data={data} />
     ) : kind === 'public' ? (
       <PublicShell>
         {id === 'otp' ? (

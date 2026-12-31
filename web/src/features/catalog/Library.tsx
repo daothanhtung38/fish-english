@@ -165,6 +165,9 @@ export function Library({ mode }: { mode?: 'dictation' | 'shadowing' }) {
                 : 'Học qua các đoạn hội thoại, phim ngắn và podcast.'}
           </p>
         </div>
+        <Link className="btn secondary" to="/topics?dialog=import">
+          <Video size={17} /> Nhập bài
+        </Link>
         {staff ? (
           <Link className="btn primary create-video" to="/editor/lessons/new?source=video">
             <Video size={17} />

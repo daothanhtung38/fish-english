@@ -4,7 +4,8 @@ import { Contact, Feedback, Policy, PilotAdmin } from '../features/pilot/Feedbac
 import { Connectivity } from '../features/pilot/Connectivity'
 import { Suspense, lazy, useEffect } from 'react'
 import { BrowserRouter, Navigate, Outlet, Route, Routes, useLocation, Link } from 'react-router-dom'
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import { QueryClientProvider } from '@tanstack/react-query'
+import { queryClient } from './queryClient'
 import { AuthProvider, useAuth } from '../features/auth'
 import { GoalsPage } from '../features/Goals'
 import { Dashboard } from '../features/Dashboard'
@@ -18,6 +19,24 @@ import { pageList, routeFor, screens } from '../features/professional/screens'
 import { SampleProvider } from '../features/professional/Session'
 import { Professional, DialogOutlet } from '../features/professional/Professional'
 
+const Exams = lazy(() => import('../features/exam/Exams'))
+const ExamRoom = lazy(() => import('../features/exam/Room'))
+const ExamResults = lazy(() => import('../features/exam/Results'))
+const ExamEditor = lazy(() => import('../features/exam/Editor'))
+const Writing = lazy(() => import('../features/assessment/Writing'))
+const Imports = lazy(() => import('../features/assessment/Imports'))
+const Calibration = lazy(() => import('../features/assessment/Calibration'))
+function Topics() {
+  const panel = new URLSearchParams(useLocation().search).get('dialog')
+  return panel === 'import' || panel === 'processing' ? <Imports /> : <Library />
+}
+const Grammar = lazy(() => import('../features/learning/Grammar'))
+const Shelf = lazy(() => import('../features/learning/Shelf'))
+const Reader = lazy(() => import('../features/learning/Reader'))
+const Subtitles = lazy(() => import('../features/learning/Subtitles'))
+const Desk = lazy(() => import('../features/learning/Desk'))
+const Journal = lazy(() => import('../features/learning/Journal'))
+
 const AuthPage = lazy(() => import('../features/AuthPages').then((module) => ({ default: module.AuthPage })))
 const Vocabulary = lazy(() => import('../features/vocabulary/Vocabulary'))
 const ProgressPage = lazy(() => import('../features/study/ProgressPage'))
@@ -27,7 +46,38 @@ function screenRoutes(kind: string) {
     .filter(
       ([id, s]) =>
         s.kind === kind &&
+        !s.path.startsWith('/exams/') &&
         ![
+          'write',
+          'paragraph',
+          'email',
+          'essay',
+          'translate',
+          'paragraphDo',
+          'emailDo',
+          'essayDo',
+          'own',
+          'written',
+          'speech',
+          'grammar',
+          'gram',
+          'quiz',
+          'pod',
+          'story',
+          'episode',
+          'shorts',
+          'stories',
+          'reading',
+          'channels',
+          'channel',
+          'mine',
+          'edit',
+          'blog',
+          'category',
+          'article',
+          'about',
+          'author',
+          'advisors',
           'path',
           'menu',
           'feedback',
@@ -89,6 +139,9 @@ function Workspace() {
         <Outlet />
       </Suspense>
       {panel &&
+        !pathname.startsWith('/exam/') &&
+        panel !== 'import' &&
+        panel !== 'processing' &&
         panel !== 'newWord' &&
         panel !== 'reviewForm' &&
         !pathname.startsWith('/lessons/dictation/') &&
@@ -106,7 +159,6 @@ const EditorLibrary = lazy(() =>
 const RevisionEditor = lazy(() =>
   import('../features/catalog/RevisionEditor').then((module) => ({ default: module.RevisionEditor })),
 )
-const client = new QueryClient({ defaultOptions: { queries: { retry: false, refetchOnWindowFocus: true } } })
 function Protected({ onboarding = false }: { onboarding?: boolean }) {
   const auth = useAuth(),
     location = useLocation()
@@ -157,11 +209,15 @@ function RequireEditor() {
 }
 export function App() {
   return (
-    <QueryClientProvider client={client}>
+    <QueryClientProvider client={queryClient}>
       <AuthProvider>
         <BrowserRouter>
           <Routes>
             <Route element={<Workspace />}>
+              <Route path="/blog/:slug" element={<Journal />} />
+              <Route path="/authors" element={<Journal />} />
+              <Route path="/about-us" element={<Journal />} />
+              <Route path="/about-us/advisors" element={<Journal />} />
               {screenRoutes('public')}
               <Route path="/privacy-policy" element={<Policy />} />
               <Route path="/terms-of-service" element={<Policy terms />} />
@@ -178,8 +234,23 @@ export function App() {
                 <Route path="/onboarding" element={<GoalsPage />} />
               </Route>
               <Route element={<Protected />}>
-                {screenRoutes('exam')}
+                <Route path="/exam/:skill" element={<ExamRoom />} />
                 <Route element={<AppShell />}>
+                  <Route path="/exams/results/*" element={<ExamResults />} />
+                  <Route path="/exams/*" element={<Exams />} />
+                  <Route path="/grammar" element={<Grammar />} />
+                  <Route path="/grammar/:slug" element={<Grammar />} />
+                  <Route path="/grammar/:slug/practice" element={<Grammar />} />
+                  <Route path="/stories" element={<Shelf />} />
+                  <Route path="/podcasts" element={<Shelf />} />
+                  <Route path="/community-lessons/channels" element={<Shelf />} />
+                  <Route path="/community-lessons/channels/:channel" element={<Shelf />} />
+                  <Route path="/community-lessons/mine" element={<Shelf />} />
+                  <Route path="/stories/:slug" element={<Reader />} />
+                  <Route path="/podcasts/:slug" element={<Reader />} />
+                  <Route path="/shorts" element={<Reader />} />
+                  <Route path="/reading" element={<Reader />} />
+                  <Route path="/my-lessons/:slug/edit" element={<Subtitles />} />
                   {screenRoutes('study')}
                   <Route path="/learning-path" element={<Journey />} />
                   <Route path="/menu" element={<Menu />} />
@@ -195,7 +266,13 @@ export function App() {
                   <Route path="/dashboard" element={<Dashboard />} />
                   <Route path="/profile" element={<SettingsPage key="profile" profile />} />
                   <Route path="/settings" element={<SettingsPage key="settings" />} />
-                  <Route path="/topics" element={<Library />} />
+                  <Route path="/topics" element={<Topics />} />
+                  <Route path="/writing/*" element={<Writing />} />
+                  <Route path="/lessons/shadowing/:slug/feedback" element={<Writing />} />
+                  <Route path="/jobs" element={<Writing />} />
+                  <Route path="/jobs/:id" element={<Writing />} />
+                  <Route path="/imports" element={<Imports />} />
+                  <Route path="/imports/:id" element={<Imports />} />
                   <Route path="/topics/:topic" element={<Library />} />
                   <Route path="/dictation" element={<Library mode="dictation" />} />
                   <Route path="/lessons/dictation/:slug" element={<StudyRoom />} />
@@ -209,6 +286,9 @@ export function App() {
                   <Route path="/practice/:slug" element={<SampleLessonPage />} />
                   <Route path="/lessons/:slug" element={<LessonDetail />} />
                   <Route element={<RequireEditor />}>
+                    <Route path="/editor/exams" element={<ExamEditor />} />
+                    <Route path="/editor/calibration" element={<Calibration />} />
+                    <Route path="/editor/articles" element={<Desk />} />
                     <Route path="/editor/lessons" element={<EditorLibrary />} />
                     <Route path="/editor/lessons/new" element={<RevisionEditor />} />
                     <Route path="/editor/revisions/:id" element={<RevisionEditor />} />

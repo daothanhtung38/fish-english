@@ -3,26 +3,23 @@ import { Link } from 'react-router-dom'
 import { useQuery, type UseQueryResult } from '@tanstack/react-query'
 import {
   ArrowRight,
-  BookOpen,
   Bookmark,
   ChartNoAxesColumnIncreasing,
   ChevronDown,
   ChevronLeft,
   ChevronRight,
   Flame,
-  Layers,
-  ListChecks,
-  PenLine,
-  History,
 } from 'lucide-react'
 import { catalogApi, type CatalogPage } from '../../api/catalog'
 import { HomeLessonCard } from './HomeLessonCard'
 import { withSamples } from '../catalog/sampleLessons'
 import { useSavedLessons } from '../catalog/savedLessons'
 import { pathFor } from '../professional/screens'
+import { useUiStore } from '../../stores/uiStore'
 
 export function SkillShortcuts() {
-  const [open, setOpen] = useState(false)
+  const open = useUiStore((state) => state.morePracticeOpen)
+  const toggleOpen = useUiStore((state) => state.toggleMorePractice)
   const skills = [
     ['listen', 'Nghe chép', 'Nghe và gõ lại'],
     ['shadow', 'Shadowing', 'Nói theo mẫu'],
@@ -32,11 +29,11 @@ export function SkillShortcuts() {
     ['progress', 'Tiến bộ', 'Nhịp học của bạn'],
   ]
   const more = [
-    { id: 'flash', title: 'Ôn thẻ từ', Icon: Layers },
-    { id: 'path', title: 'Lộ trình', Icon: ListChecks },
-    { id: 'history', title: 'Lịch sử luyện tập', Icon: History },
-    { id: 'explore', title: 'Thư viện bài học', Icon: BookOpen },
-    { id: 'feedback', title: 'Góp ý', Icon: PenLine },
+    { id: 'flash', title: 'Ôn thẻ từ', description: 'Lật thẻ nhớ lâu' },
+    { id: 'path', title: 'Lộ trình', description: 'Học theo từng bước' },
+    { id: 'history', title: 'Lịch sử luyện tập', description: 'Bài bạn đã học' },
+    { id: 'explore', title: 'Thư viện bài học', description: 'Khám phá chủ đề' },
+    { id: 'feedback', title: 'Góp ý', description: 'Gửi ý kiến của bạn' },
   ]
   return (
     <section aria-labelledby="skills-heading">
@@ -47,7 +44,7 @@ export function SkillShortcuts() {
           className="home-link"
           aria-expanded={open}
           aria-controls="more-practice"
-          onClick={() => setOpen(!open)}
+          onClick={toggleOpen}
         >
           {open ? 'Thu gọn' : 'Xem thêm'}
           <ChevronDown size={17} />
@@ -64,10 +61,11 @@ export function SkillShortcuts() {
       </div>
       <div hidden={!open} id="more-practice">
         <div className="home-more">
-          {more.map(({ id, title, Icon }) => (
-            <Link key={id} to={pathFor(id)}>
-              <Icon size={18} />
-              {title}
+          {more.map(({ id, title, description }) => (
+            <Link key={id} to={pathFor(id)} aria-label={title}>
+              <span aria-hidden="true" className="home-more-sprite" />
+              <strong>{title}</strong>
+              <span>{description}</span>
             </Link>
           ))}
         </div>

@@ -8,7 +8,7 @@ const links = [
   ['explore', 'Khám phá'],
   ['path', 'Lộ trình'],
   ['vocab', 'Từ vựng'],
-  ['feedback', 'Góp ý'],
+  ['blog', 'Góc học tiếng Anh'],
   ['contact', 'Liên hệ'],
 ]
 const groups = [
@@ -35,6 +35,7 @@ const groups = [
     items: [
       ['contact', 'Liên hệ'],
       ['feedback', 'Góp ý'],
+      ['about', 'Về Fish English'],
       ['terms', 'Điều khoản'],
       ['policy', 'Quyền riêng tư'],
     ],

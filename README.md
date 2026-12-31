@@ -1,8 +1,15 @@
-# Fish English · Giai đoạn 1–6
+# Fish English · Giai đoạn 1–9
 
-Dự án Java và React tại `D:\luma`. Hướng dẫn theo từng giai đoạn gồm [tài khoản](docs/PHASE-1.md), [thư viện và biên tập](docs/PHASE-2.md), [nghe chép](docs/PHASE-3.md), [học tiếp, tiến bộ và Shadowing](docs/PHASE-4.md), [từ điển, sổ tay và ôn tập](docs/PHASE-5.md) và [bản chạy thử](docs/PHASE-6.md).
+Dự án Java và React tại `D:\luma`. Hướng dẫn theo từng giai đoạn gồm [tài khoản](docs/PHASE-1.md), [thư viện và biên tập](docs/PHASE-2.md), [nghe chép](docs/PHASE-3.md), [học tiếp, tiến bộ và Shadowing](docs/PHASE-4.md), [từ điển, sổ tay và ôn tập](docs/PHASE-5.md), [bản chạy thử](docs/PHASE-6.md), [ngữ pháp, đọc và xuất bản](docs/PHASE-7.md), [luyện viết, chấm thử bản ghi và nhập bài](docs/PHASE-8.md) và [thi thử TOEIC, IELTS](docs/PHASE-9.md).
 
 ## Đã triển khai
+
+- Thi thử TOEIC và IELTS, chọn phần, tự lưu theo câu, đồng hồ máy chủ, chấm điểm, xem lời giải và biên tập phiên bản đề.
+
+- Luyện viết bốn dạng, tự lưu phiên bản, chấm thử bản ghi có đồng ý, nhập và sửa phụ đề. Hàng đợi có giới hạn lượt, thử lại và hoàn lượt.
+
+- Giáo trình A1–C2, chấm bài theo mã, truyện song ngữ, podcast liên tục, lưu dấu trang theo ấn bản, phụ đề riêng và quản lý kênh.
+- Blog công khai và bài thành viên, tác giả, FAQ, duyệt bài, hẹn lịch, xem trước và nhật ký sửa đổi.
 
 - Đăng ký bằng email, chuẩn hóa email và mã hóa mật khẩu bằng Spring PasswordEncoder.
 - Đăng nhập, giữ phiên bằng Spring Session JDBC, tải lại trang và đăng xuất.

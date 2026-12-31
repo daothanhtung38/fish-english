@@ -1,0 +1,2 @@
+ALTER TABLE reading_channel ADD COLUMN youtube_handle VARCHAR(32) NOT NULL DEFAULT '';
+ALTER TABLE reading_channel ADD COLUMN version INTEGER NOT NULL DEFAULT 0;

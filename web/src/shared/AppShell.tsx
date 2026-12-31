@@ -5,8 +5,9 @@ import {
   Menu,
   X,
   PanelLeftClose,
+  PanelLeftOpen,
   Search,
-  ChevronDown,
+  Settings,
   Map as MapIcon,
   Flame,
   Gem,
@@ -20,6 +21,7 @@ import {
 import { useDashboard } from '../features/study/useProgress'
 import { Brand } from './Brand'
 import { useAuth } from '../features/auth'
+import { useUiStore } from '../stores/uiStore'
 
 import { pathFor, routeFor, screens } from '../features/professional/screens'
 type NavigationItem = { label: string; icon: string; to: string; badge?: string; marker?: boolean }
@@ -38,6 +40,10 @@ const menus: { label: string; items: NavigationItem[] }[] = [
       { label: 'Nghe chép', icon: 'sound', to: '/dictation' },
       { label: 'Shadowing', icon: 'micBuddy', to: '/shadowing' },
       { label: 'Từ vựng', to: pathFor('vocab'), icon: 'cards', marker: true },
+      { to: '/exams/toeic', label: 'Luyện thi', icon: 'testIcon' },
+      { to: '/writing', label: 'Luyện viết', icon: 'pencil' },
+      { to: '/grammar', label: 'Ngữ pháp', icon: 'abcIcon' },
+      { to: '/stories', label: 'Đọc & Podcast', icon: 'bookIcon' },
       { label: 'Sổ tay', to: '/my-vocabulary', icon: 'bookIcon' },
       { label: 'Ôn tập', to: '/review', icon: 'abcIcon' },
     ],
@@ -45,6 +51,7 @@ const menus: { label: string; items: NavigationItem[] }[] = [
   {
     label: 'CÁ NHÂN',
     items: [
+      { to: '/community-lessons/mine', label: 'Bài của tôi', icon: 'pencil' },
       { label: 'Tiến bộ', icon: 'trophy', to: '/progress' },
       { label: 'Lịch sử', icon: 'testIcon', to: '/history' },
       { label: 'Ghi chú', icon: 'pencil', to: '/notes' },
@@ -77,14 +84,22 @@ export function AppShell() {
   const { user, logout } = useAuth(),
     nav = useNavigate()
   const { pathname } = useLocation()
-  const current =
-    pathname.startsWith('/vocabulary/') && !routeFor(pathname)
+  const current = pathname.startsWith('/exams/')
+    ? 'exams'
+    : pathname.startsWith('/vocabulary/') && !routeFor(pathname)
       ? 'vocab'
       : pathname.startsWith('/lessons/shadowing/')
         ? 'shadow'
         : pathname.startsWith('/lessons/dictation/')
           ? 'listen'
           : screens[routeFor(pathname) || '']?.active
+  const open = useUiStore((state) => state.mobileNavOpen)
+  const setOpen = useUiStore((state) => state.setMobileNavOpen)
+  const toggleMobileNav = useUiStore((state) => state.toggleMobileNav)
+  const collapsed = useUiStore((state) => state.sidebarCollapsed)
+  const toggleSidebar = useUiStore((state) => state.toggleSidebar)
+  const [busy, setBusy] = useState(false),
+    [error, setError] = useState('')
   useEffect(() => {
     function keys(e: KeyboardEvent) {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
@@ -95,17 +110,13 @@ export function AppShell() {
     }
     window.addEventListener('keydown', keys)
     return () => window.removeEventListener('keydown', keys)
-  }, [nav])
+  }, [nav, setOpen])
   useEffect(() => {
     setOpen(false)
-  }, [pathname])
-  const [open, setOpen] = useState(false),
-    [busy, setBusy] = useState(false),
-    [error, setError] = useState('')
-  const [collapsed, setCollapsed] = useState(false)
+  }, [pathname, setOpen])
   function toggleNavigation() {
-    if (window.matchMedia('(max-width:760px)').matches) setOpen(!open)
-    else setCollapsed(!collapsed)
+    if (window.matchMedia('(max-width:760px)').matches) toggleMobileNav()
+    else toggleSidebar()
   }
   async function signout() {
     setBusy(true)
@@ -122,7 +133,15 @@ export function AppShell() {
   const navigation = user!.roles.some((role) => role === 'EDITOR' || role === 'ADMIN')
     ? [
         ...menus,
-        { label: 'BIÊN TẬP', items: [{ label: 'Quản lý học liệu', icon: 'pencil', to: '/editor/lessons' }] },
+        {
+          label: 'BIÊN TẬP',
+          items: [
+            { label: 'Biên tập đề thi', icon: 'testIcon', to: '/editor/exams' },
+            { label: 'Quản lý học liệu', icon: 'pencil', to: '/editor/lessons' },
+            { label: 'Đối chiếu điểm', icon: 'abcIcon', to: '/editor/calibration' },
+            { label: 'Xuất bản', icon: 'bookIcon', to: '/editor/articles' },
+          ],
+        },
       ]
     : menus
   return (
@@ -179,7 +198,7 @@ export function AppShell() {
             aria-expanded={!collapsed}
             onClick={toggleNavigation}
           >
-            <PanelLeftClose size={20} />
+            {collapsed ? <PanelLeftOpen size={19} /> : <PanelLeftClose size={19} />}
           </button>
           <button
             className="icon-btn mobile-only"
@@ -218,15 +237,17 @@ export function AppShell() {
                 initial
               )}
             </span>
-            <span>
+            <span className="topbar-profile-copy">
               <b>{user!.displayName}</b>
               <small>
-                {user!.preferences.cefr} · {user!.preferences.dailyMinutes} phút/ngày
+                <em className="topbar-cefr">{user!.preferences.cefr}</em>
+                <span>{user!.preferences.dailyMinutes} phút/ngày</span>
               </small>
             </span>
           </Link>
+          <div className="topbar-rule topbar-actions-rule" />
           <Link to="/settings" className="icon-btn tool-settings" title="Cài đặt" aria-label="Cài đặt">
-            <ChevronDown size={17} />
+            <Settings size={18} />
           </Link>
           <Link
             to="/menu"
@@ -234,10 +255,10 @@ export function AppShell() {
             title="Tất cả tính năng"
             aria-label="Tất cả tính năng"
           >
-            <LayoutGrid size={17} />
+            <LayoutGrid size={18} />
           </Link>
           <button
-            className="icon-btn"
+            className="icon-btn tool-logout"
             onClick={() => void signout()}
             aria-label="Đăng xuất"
             title="Đăng xuất"

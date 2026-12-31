@@ -33,7 +33,7 @@ public class SecurityConfig {
     @Bean SecurityFilterChain chain(HttpSecurity http) throws Exception {
         return http.addFilterAfter(new PilotLimits(), org.springframework.security.web.csrf.CsrfFilter.class)
             .authorizeHttpRequests(a->a
-            .requestMatchers(org.springframework.http.HttpMethod.GET,"/api/v1/topics","/api/v1/tags","/api/v1/lessons","/api/v1/lessons/*","/media/**").permitAll()
+            .requestMatchers(org.springframework.http.HttpMethod.GET,"/api/v1/journal","/api/v1/journal/html/*","/api/v1/topics","/api/v1/tags","/api/v1/lessons","/api/v1/lessons/*","/media/**").permitAll()
             .requestMatchers("/api/v1/auth/forgot-password","/api/v1/auth/reset-password","/api/v1/contact",
                     "/api/v1/auth/csrf","/api/v1/auth/register","/api/v1/auth/login","/actuator/health","/error").permitAll()
             .requestMatchers("/api/v1/admin/**").hasRole(AccountRole.ADMIN.name())

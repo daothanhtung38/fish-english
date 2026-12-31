@@ -21,6 +21,153 @@ class CatalogApiTests {
     @Autowired IdentityService identities;
     @Autowired org.springframework.jdbc.core.JdbcTemplate db;
 
+    @Autowired org.springframework.transaction.PlatformTransactionManager txManager;
+    @Autowired vn.luma.repositories.JobRepository jobStore;
+    @Autowired vn.luma.services.JobService jobService;
+
+    @Test void retryLeaseRefundAndCancellationAreAtomic() throws Exception {
+        var account=user("LEARNER");
+        var owner=UUID.fromString(expectPhase8(account,"GET","/me",null,200).get("id").asText());
+        // Keep jobs inside this transaction so the scheduled worker cannot claim them during assertions.
+        new org.springframework.transaction.support.TransactionTemplate(txManager).executeWithoutResult(tx->{
+            var request=new vn.luma.models.dtos.AssessmentModels.SubmitImport(
+                "youtube:abcdefghijk","PRIVATE","Test","One line.",true,UUID.randomUUID());
+            var first=jobService.submit(owner,null,request);
+            assertThat(jobService.submit(owner,null,request)).isEqualTo(first);
+            for(int n=1;n<=3;n++){
+                db.update("UPDATE learning_job SET available_at=CURRENT_TIMESTAMP WHERE id=?",first.jobId());
+                var active=jobStore.claim(10).orElseThrow().info();
+                assertThat(active.id()).isEqualTo(first.jobId());
+                assertThat(active.attempts()).isEqualTo(n);
+                jobStore.fail(active,"TIMEOUT",true);
+                jobStore.finish(active,"stale response");
+                var task=jobService.get(owner,first.jobId());
+                assertThat(task.job().state()).isEqualTo(n<3?"QUEUED":"FAILED");
+                assertThat(task.remaining()).isEqualTo(n<3?19:20);
+            }
+            assertThat(jobService.submit(owner,null,request).jobId()).isEqualTo(first.jobId());
+            var last=jobService.submit(owner,null,new vn.luma.models.dtos.AssessmentModels.SubmitImport(
+                "youtube:abcdefghijk","PRIVATE","New request","Retry now.",true,UUID.randomUUID()));
+            var lease=jobStore.claim(10).orElseThrow().info();
+            assertThat(jobService.cancel(owner,last.jobId()).remaining()).isEqualTo(20);
+            jobStore.finish(lease,"stale response");
+            assertThat(jobService.get(owner,last.jobId()).job().state()).isEqualTo("CANCELLED");
+            tx.setRollbackOnly();
+        });
+    }
+
+    JsonNode expectPhase8(Browser b,String method,String path,Object body,int status) throws Exception {
+        var res=call(b,method,path,body);
+        assertThat(res.statusCode()).as(method+" "+path+" "+res.body()).isEqualTo(status);
+        return status==204?null:json.readTree(res.body());
+    }
+
+    JsonNode awaitJob(Browser user,JsonNode receipt,String target) throws Exception {
+        for(int n=0;n<120;n++){
+            var result=expectPhase8(user,"GET","/jobs/"+receipt.get("jobId").asText(),null,200);
+            if(List.of("SUCCEEDED","CANCELLED","FAILED").contains(result.get("job").get("state").asText())){
+                assertThat(result.get("job").get("state").asText()).as(result.toString()).isEqualTo(target);
+                return result;
+            }
+            Thread.sleep(100);
+        }
+        throw new AssertionError("Worker did not finish");
+    }
+
+    @Test void submissionsKeepTheirOriginalDraftAndAreChargedOnce() throws Exception {
+        var learner=user("LEARNER");
+        var other=user("LEARNER");
+        var prompts=expectPhase8(learner,"GET","/writing/prompts?mode=SENTENCE&level=A2",null,200);
+        assertThat(prompts.toString()).contains("directions").doesNotContain("reference","IELTS");
+        String path="/drafts/directions";
+        for(int i=1;i<=3;i++)expectPhase8(learner,"PUT",path,Map.of("body","My answer "+i,"sectionId","main","baseRevision",i-1),200);
+        var form=Map.of("promptId","directions","draftRevision",3,"hintIds",List.of("1"),"clientKey",UUID.randomUUID());
+        var receipt=expectPhase8(learner,"POST","/writing/submissions",form,202);
+        var change=Map.of("body","Keep writing","sectionId","main","baseRevision",3);
+        expectPhase8(learner,"PUT",path,change,200);
+        expectPhase8(learner,"PUT",path,change,409);
+        assertThat(expectPhase8(learner,"POST","/writing/submissions",form,202)).isEqualTo(receipt);
+        assertThat(receipt.get("remaining").asInt()).isEqualTo(19);
+        var result=awaitJob(learner,receipt,"SUCCEEDED");
+        assertThat(result.get("submission").get("body").asText()).isEqualTo("My answer 3");
+        assertThat(result.get("feedback").get("score").isNull()).isTrue();
+        assertThat(expectPhase8(learner,"GET",path,null,200).get(0).get("body").asText()).isEqualTo("Keep writing");
+        expectPhase8(other,"GET","/jobs/"+receipt.get("jobId").asText(),null,404);
+        expectPhase8(other,"GET","/editor/calibration",null,403);
+        var editor=user("EDITOR");
+        var samples=expectPhase8(editor,"GET","/editor/calibration",null,200);
+        for(var sample:samples)if(sample.get("rubricVersion").asText().equals("sentence-v1")){
+            var pair=sample.get("samples");
+            var provider=sample.get("providerVersion").asText();
+            var approve="/editor/calibration/sentence-v1";
+            expectPhase8(editor,"POST",approve,Map.of("marks",List.of(0,0),"providerVersion",provider),400);
+            expectPhase8(editor,"POST",approve,Map.of("marks",List.of(pair.get(0).get("score").asInt(),
+                pair.get(1).get("score").asInt()),"providerVersion",provider),200);
+        }
+        assertThat(awaitJob(learner,receipt,"SUCCEEDED").get("feedback").get("score").isNumber()).isTrue();
+        expectPhase8(learner,"PUT",path,Map.of("body","123","sectionId","main","baseRevision",4),200);
+        var next=expectPhase8(learner,"POST","/writing/submissions",Map.of("promptId","directions","draftRevision",5,
+            "hintIds",List.of(),"parentId",result.get("submission").get("id").asText(),"clientKey",UUID.randomUUID()),202);
+        assertThat(awaitJob(learner,next,"SUCCEEDED").get("feedback").get("score").asInt(-1)).isZero();
+    }
+
+    @Test void permittedSubtitlesRequireConsentAndPublicationAndFailedJobsRefund() throws Exception {
+        var learner=user("LEARNER");
+        var other=user("LEARNER");
+        var form=new HashMap<String,Object>(Map.of("sourceRef","youtube:abcdefghijk","title","Sample",
+            "visibility","COMMUNITY","transcript","| missing","consent",false,"clientKey",UUID.randomUUID()));
+        expectPhase8(learner,"POST","/imports",form,400);
+        form.put("consent",true);
+        var bad=expectPhase8(learner,"POST","/imports",form,202);
+        assertThat(awaitJob(learner,bad,"FAILED").get("remaining").asInt()).isEqualTo(20);
+        form.put("transcript","I am here.\nSee you soon. | Hẹn gặp lại.");
+        expectPhase8(learner,"POST","/imports",form,409);
+        form.put("clientKey",UUID.randomUUID());
+        var ok=expectPhase8(learner,"POST","/imports",form,202);
+        String path="/imports/"+awaitJob(learner,ok,"SUCCEEDED").get("job").get("resultRef").asText();
+        expectPhase8(other,"GET",path,null,404);
+        var parts=expectPhase8(learner,"GET",path,null,200).get("segments");
+        assertThat(parts.size()).isEqualTo(2);
+        var publish=Map.of("version",0,"segments",parts);
+        expectPhase8(learner,"PUT",path+"/publish",Map.of("version",0,"segments",List.of(parts.get(0),parts.get(0))),400);
+        expectPhase8(learner,"PUT",path+"/publish",publish,200);
+        expectPhase8(learner,"PUT",path+"/publish",publish,409);
+        expectPhase8(other,"GET",path,null,200);
+        expectPhase8(other,"PUT",path+"/publish",publish,404);
+    }
+
+    @Test void speechConsentOwnershipAndRemoval() throws Exception {
+        var editor=user("EDITOR");
+        var learner=user("LEARNER");
+        var other=user("LEARNER");
+        var live=publish(editor,create(editor,draft(slug())));
+        var room=expectPhase8(learner,"POST","/sessions",Map.of("lessonId",live.get("lessonId").asText(),
+            "revisionId",live.get("revisionId").asText(),"mode","shadowing","resume",true,"clientKey","open-1"),200);
+        String path="/sessions/"+room.get("sessionId").asText();
+        var segment=room.get("lines").get(0).get("segmentId").asText();
+        var bytes=java.nio.ByteBuffer.allocate(32044).order(java.nio.ByteOrder.LITTLE_ENDIAN);
+        bytes.putInt(0x46464952).putInt(32036).putInt(0x45564157).putInt(0x20746d66).putInt(16)
+            .putShort((short)1).putShort((short)1).putInt(16000).putInt(32000).putShort((short)2).putShort((short)16)
+            .putInt(0x61746164).putInt(32000);
+        var form=new HashMap<String,Object>(Map.of("segmentId",segment,"consent",true,"clientKey",UUID.randomUUID(),"wav","YWJj"));
+        expectPhase8(learner,"POST",path+"/recordings",form,400);
+        form.put("wav",Base64.getEncoder().encodeToString(bytes.array()));
+        form.put("consent",false);
+        expectPhase8(learner,"POST",path+"/recordings",form,400);
+        form.put("consent",true);
+        var file=expectPhase8(learner,"POST",path+"/recordings",form,200);
+        assertThat(expectPhase8(learner,"POST",path+"/recordings",form,200)).isEqualTo(file);
+        String id=file.get("recordingRef").asText();
+        var speech=Map.of("segmentId",segment,"recordingRef",id,"consent",true,"clientKey",UUID.randomUUID());
+        expectPhase8(other,"POST",path+"/speech",speech,404);
+        var receipt=expectPhase8(learner,"POST",path+"/speech",speech,202);
+        assertThat(awaitJob(learner,receipt,"SUCCEEDED").get("feedback").get("issues").size()).isPositive();
+        expectPhase8(other,"DELETE","/recordings/"+id,null,404);
+        expectPhase8(learner,"DELETE","/recordings/"+id,null,204);
+        assertThat(db.queryForObject("SELECT count(*) FROM speech_recording WHERE id=? AND wav IS NOT NULL",
+            Integer.class,UUID.fromString(id))).isZero();
+    }
+
     @Test void dictationSessionGradesOnceAndRetainsTheOriginalRevision() throws Exception {
         var editor=user("EDITOR");
         var learner=user("LEARNER");
@@ -368,5 +515,35 @@ class CatalogApiTests {
         d=draft(slug());d.put("topicSlugs",List.of("not-a-real-topic"));assertThat(call(editor,"POST","/editor/lessons",d).statusCode()).isEqualTo(400);
         var rows=json.readTree(call(editor,"GET","/editor/lessons",null).body());String slug=d.get("slug").toString();assertThat(rows.toString()).doesNotContain(slug);
         assertThat(call(editor,"POST","/editor/topics",Map.of("slug","topic-"+UUID.randomUUID(),"title","A new topic","description","Original")).statusCode()).isEqualTo(201);
+    }
+
+    @Test void subtitlesArePrivateAndRequireTheCurrentVersion() throws Exception {
+        var editor=user("EDITOR");
+        var owner=user("LEARNER");
+        var other=user("LEARNER");
+        String slug=slug();
+        var lesson=publish(editor,create(editor,draft(slug)));
+        String path="/my-lessons/"+slug;
+        var line=Map.of("startMs",0,"endMs",1200,"textEn","My line","translationVi","Bản riêng","speaker","A");
+        var input=Map.of("revisionId",lesson.get("revisionId").asText(),"version",0,"segments",List.of(line));
+        var response=call(owner,"PUT",path,input);
+        assertThat(response.statusCode()).as(response.body()).isEqualTo(200);
+        assertThat(call(owner,"GET",path,null).body()).contains("My line");
+        assertThat(call(other,"GET",path,null).body()).doesNotContain("My line");
+        assertThat(call(owner,"PUT",path,input).statusCode()).isEqualTo(409);
+        var overlapping=Map.of("revisionId",lesson.get("revisionId").asText(),"version",1,"segments",List.of(line,line));
+        assertThat(call(owner,"PUT",path,overlapping).statusCode()).isEqualTo(400);
+    }
+
+    @Test void onlyStaffMayLinkAChannelByHandle() throws Exception {
+        var editor=user("EDITOR");
+        var learner=user("LEARNER");
+        String path="/editor/channels/everyday";
+        int version=db.queryForObject("SELECT version FROM reading_channel WHERE slug='everyday'",Integer.class);
+        var input=Map.of("title","Everyday English","summary","Short talks","youtube","@everyday","version",version);
+        assertThat(call(learner,"PUT",path,input).statusCode()).isEqualTo(403);
+        assertThat(call(editor,"PUT",path,input).statusCode()).isEqualTo(204);
+        assertThat(call(editor,"PUT",path,input).statusCode()).isEqualTo(409);
+        assertThat(call(learner,"GET","/reading-library",null).body()).contains("@everyday");
     }
 }

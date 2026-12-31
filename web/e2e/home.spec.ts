@@ -118,7 +118,8 @@ test('Home fits phone, tablet, laptop and widescreen without covering the final 
     await page.setViewportSize({ width, height })
     const fits = await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)
     expect(fits, 'width ' + width).toBeTruthy()
-    await expect(page.locator('.home-ocean')).toHaveJSProperty('complete', true)
+    await expect(page.locator('.home-frog-stage')).toBeVisible()
+    await expect(page.locator('.frog-speech-text')).toHaveText('Tôi ước gì mình bớt đẳng cấp hơn 1 chút')
     if (isMobile) {
       await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
       await expect
@@ -136,8 +137,47 @@ test('Home fits phone, tablet, laptop and widescreen without covering the final 
       await page.screenshot({
         path: 'test-results/screenshots/fish-home-' + width + '.png',
         fullPage: !isMobile,
+        scale: 'css',
         animations: 'disabled',
       })
     }
   }
+})
+
+test('Home keeps the original frog when changing greetings, with separate logo and onboarding art', async ({
+  page,
+  isMobile,
+}) => {
+  const logo = page.locator('.brand:visible .brand-mascot').first()
+  await expect(logo).toHaveAttribute('src', '/assets/frog-logo.png')
+  await expect.poll(() => logo.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0)
+  await expect(page.locator('link[rel="icon"]')).toHaveAttribute('href', '/assets/frog-icon.png')
+  const frog = page.getByRole('button', { name: 'Đổi câu thoại của ếch' })
+  const portrait = frog.locator('image')
+  const src = '/assets/home-frog-original.png'
+  await expect(frog.locator('.frog-mascot')).toHaveCount(0)
+  await expect
+    .poll(() =>
+      page.evaluate((url) => performance.getEntriesByName(new URL(url, location.href).href).length, src),
+    )
+    .toBeGreaterThan(0)
+  for (const greeting of ['Tôi ước gì mình bớt đẳng cấp hơn 1 chút', 'Để sống hòa bình thì tốt biết bao']) {
+    await expect(portrait).toHaveAttribute('href', src)
+    await expect(frog.locator('.frog-speech-text')).toHaveText(greeting)
+    await frog.click()
+  }
+  await expect(frog.locator('.frog-speech-text')).toHaveText('Tôi ước gì mình bớt đẳng cấp hơn 1 chút')
+  await frog.press('Enter')
+  await expect(frog.locator('.frog-speech-text')).toHaveText('Để sống hòa bình thì tốt biết bao')
+  await expect(portrait).toHaveAttribute('href', src)
+  await page.locator('.home-welcome').screenshot({
+    path: 'test-results/screenshots/frog-home-' + (isMobile ? 'mobile' : 'desktop') + '.png',
+    scale: 'css',
+    animations: 'disabled',
+  })
+  await page.goto('/onboarding')
+  await expect(page.locator('.onboard-mascot')).toHaveAttribute('data-pose', 'shocked')
+  await page.getByRole('button', { name: /Tiếng Anh công việc/ }).click()
+  await page.getByRole('button', { name: 'Tiếp tục', exact: true }).click()
+  await expect(page.locator('.onboard-mascot')).toHaveAttribute('data-pose', 'graduate')
 })

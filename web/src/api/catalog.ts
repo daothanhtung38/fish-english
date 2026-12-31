@@ -10,36 +10,37 @@ export type CatalogPage = components['schemas']['CatalogPage']
 export type LessonDetailData = components['schemas']['CatalogDetail']
 export type EditorRow = components['schemas']['CatalogEditorRow']
 export type EditorDetail = components['schemas']['CatalogEditorDetail']
+
 export const catalogApi = {
   topics: () => api<Taxon[]>('/topics'),
   tags: () => api<Taxon[]>('/tags'),
   lessons: (params: URLSearchParams, signal?: AbortSignal) =>
-    api<CatalogPage>('/lessons?' + params.toString(), { signal }),
+    api<CatalogPage>('/lessons', { params, signal }),
   detail: (slug: string) => api<LessonDetailData>('/lessons/' + encodeURIComponent(slug)),
   editorLessons: () => api<EditorRow[]>('/editor/lessons'),
   revision: (id: string) => api<EditorDetail>('/editor/revisions/' + id),
-  create: (draft: Draft) =>
-    api<EditorDetail>('/editor/lessons', { method: 'POST', body: JSON.stringify(draft) }),
+  create: (draft: Draft) => api<EditorDetail>('/editor/lessons', { method: 'POST', data: draft }),
   save: (id: string, draft: Draft) =>
-    api<EditorDetail>('/editor/revisions/' + id, { method: 'PUT', body: JSON.stringify(draft) }),
+    api<EditorDetail>('/editor/revisions/' + id, { method: 'PUT', data: draft }),
   publish: (id: string, version: number) =>
     api<EditorDetail>('/editor/revisions/' + id + '/publish', {
       method: 'POST',
-      body: JSON.stringify({ version }),
+      data: { version },
     }),
   newRevision: (id: string, baseRevisionId: string) =>
     api<EditorDetail>('/editor/lessons/' + id + '/revisions', {
       method: 'POST',
-      body: JSON.stringify({ baseRevisionId }),
+      data: { baseRevisionId },
     }),
   archive: (id: string, version: number, restore = false) =>
     api<void>('/editor/lessons/' + id + (restore ? '/restore' : '/archive'), {
       method: 'POST',
-      body: JSON.stringify({ version }),
+      data: { version },
     }),
   taxon: (kind: 'topics' | 'tags', data: { slug: string; title: string; description: string }) =>
-    api<Taxon>('/editor/' + kind, { method: 'POST', body: JSON.stringify(data) }),
+    api<Taxon>('/editor/' + kind, { method: 'POST', data }),
 }
+
 export function duration(ms: number) {
   const seconds = Math.floor(ms / 1000)
   return (

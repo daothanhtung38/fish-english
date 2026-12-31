@@ -204,4 +204,181 @@ class ApiFlowTests {
         assertThat(request(owner,"POST","/auth/verify",body,csrf(owner)).statusCode()).isEqualTo(400);
         for(var c:List.of(owner,other)) assertThat(me(c).get("emailVerified").asBoolean()).isFalse();
     }
+
+    @Test void stableOptionIdsAndRetriesOnlyCountOnce() throws Exception {
+        var c=browser();
+        String e=email(); register(c,e); login(c,e);
+        var get=request(c,"GET","/grammar/subject-pronouns?locale=vi",null,null);
+        assertThat(get.body()).doesNotContain("accepted","explanation");
+        var q=json.readTree(get.body()).get("exercises").get(0);
+        var options=new ArrayList<JsonNode>();
+        q.get("options").forEach(options::add);
+        Collections.reverse(options);
+        String we=options.stream().filter(o->o.get("label").asText().equals("We")).findFirst().orElseThrow().get("id").asText();
+        String path="/exercises/"+q.get("id").asText()+"/check";
+        for(int n=0;n<2;n++) {
+            String key=UUID.randomUUID().toString();
+            String body=json.writeValueAsString(Map.of("clientKey",key,"response",we));
+            var first=request(c,"POST",path,body,csrf(c));
+            assertThat(first.statusCode()).as(first.body()).isEqualTo(200);
+            assertThat(json.readTree(first.body()).get("solved").asInt()).isEqualTo(1);
+            assertThat(request(c,"POST",path,body,csrf(c)).body()).isEqualTo(first.body());
+            assertThat(request(c,"POST",path,body.replace(we,"o3"),csrf(c)).statusCode()).isEqualTo(409);
+        }
+        assertThat(json.readTree(request(c,"GET","/grammar/subject-pronouns",null,null).body()).get("point").get("solved").asInt()).isEqualTo(1);
+    }
+
+    @Test void bookmarksBelongToLearnerAndEditionEvenAfterWithdrawal() throws Exception {
+        var c=browser(); var editor=browser();
+        String e=email(); register(c,e); login(c,e);
+        String staff=email();identities.create(new IdentityModels.Registration("Staff",staff,password),"EDITOR",true);
+        login(editor,staff);
+        String id="test-"+UUID.randomUUID();
+        jdbc.update("INSERT INTO reading_edition VALUES(?, 'the-hidden-path', 50, 'the-hidden-path.wav',26600,CURRENT_TIMESTAMP,NULL)",id);
+        jdbc.update("INSERT INTO reading_paragraph SELECT ?,seq,start_ms,end_ms,original_text,translation FROM reading_paragraph WHERE edition_id='the-hidden-path-v2'",id);
+        String url="/bookmarks/"+id;
+        String mark=json.writeValueAsString(Map.of("paragraphId",2,"positionMs",6400,"version",0));
+        assertThat(request(c,"PUT",url,mark.replace("6400","50"),csrf(c)).statusCode()).isEqualTo(400);
+        assertThat(request(c,"PUT",url,mark,csrf(c)).statusCode()).isEqualTo(200);
+        assertThat(request(c,"PUT",url,mark,csrf(c)).statusCode()).isEqualTo(409);
+        assertThat(request(c,"DELETE","/editor/editions/"+id,null,csrf(c)).statusCode()).isEqualTo(403);
+        assertThat(request(editor,"DELETE","/editor/editions/"+id,null,csrf(editor)).statusCode()).isEqualTo(204);
+        String path="/stories/the-hidden-path?edition="+id;
+        assertThat(request(c,"GET",path,null,null).body()).contains("6400","withdrawn");
+        assertThat(request(editor,"GET",path,null,null).statusCode()).isEqualTo(404);
+        assertThat(request(editor,"GET","/editions/"+id+"/audio",null,null).statusCode()).isEqualTo(404);
+        assertThat(request(c,"GET","/stories/the-hidden-path",null,null).body()).contains("the-hidden-path-v2").doesNotContain(id);
+    }
+
+    @Test void editorialWorkflowHonoursEmbargoAndAudience() throws Exception {
+        var c=browser();var guest=browser();
+        String staff=email();identities.create(new IdentityModels.Registration("Staff",staff,password),"EDITOR",true);
+        login(c,staff);
+        String slug="story-"+UUID.randomUUID(), secret="private-"+UUID.randomUUID();
+        String draft=json.writeValueAsString(Map.of("slug",slug,"baseRevision",0,"headline","Test","category","Blog",
+                "author","fish","body",secret,"audience","MEMBERS"));
+        String desk="/editor/articles";
+        var result=request(c,"POST",desk,draft,csrf(c));
+        assertThat(result.statusCode()).as(result.body()).isEqualTo(200);
+        String path=desk+"/"+slug+"/1";
+        assertThat(request(c,"POST",path,"{\"action\":\"PUBLISH\"}",csrf(c)).statusCode()).isEqualTo(409);
+        for (String action:List.of("SUBMIT","APPROVE","PUBLISH")) {
+            var input=json.writeValueAsString(Map.of("action",action,"publishedAt","2099-01-01T00:00:00Z"));
+            assertThat(request(c,"POST",path,input,csrf(c)).statusCode()).isEqualTo(200);
+        }
+        assertThat(request(c,"GET","/journal",null,null).body()).doesNotContain(slug,secret);
+        jdbc.update("UPDATE editorial_article SET published_at=CURRENT_TIMESTAMP WHERE slug=?",slug);
+        assertThat(request(c,"GET","/journal",null,null).body()).contains(secret);
+        assertThat(request(guest,"GET","/journal",null,null).body()).contains(slug).doesNotContain(secret);
+        assertThat(request(c,"GET","/journal/html/"+slug,null,null).body()).doesNotContain(secret);
+        assertThat(request(guest,"GET","/journal/html/luyen-nghe",null,null).body()).contains("<h1>Nghe");
+        assertThat(jdbc.queryForObject("SELECT COUNT(*) FROM editorial_audit WHERE target=?",Integer.class,slug)).isEqualTo(4);
+    }
+
+    private HttpClient examLearner() throws Exception {
+        String address=email();
+        var c=browser();register(c,address);login(c,address);return c;
+    }
+    private JsonNode examCall(HttpClient c,String method,String route,String body,String token) throws Exception {
+        var r=request(c,method,route,body,token);
+        assertThat(r.statusCode()).as(r.body()).isEqualTo(200);
+        return json.readTree(r.body());
+    }
+    private String openExam(String paper,String parts,String mode){
+        return "{\"paperId\":\""+paper+"\",\"version\":1,\"mode\":\""+mode+"\",\"parts\":"+parts+",\"clientKey\":\""+UUID.randomUUID()+"\"}";
+    }
+    @Test void examRunScopesKeysAnswersAndTime() throws Exception {
+        var c=examLearner();var token=csrf(c);
+        var route="/exam-runs";
+        var set=examCall(c,"GET","/exam-sets/2026?family=toeic",null,null);
+        assertThat(set.toString()).doesNotContain("accepted","explanation");
+        assertThat(request(c,"POST",route,openExam("toeic-01","[]","MOCK"),token).statusCode()).isEqualTo(400);
+        var start=openExam("toeic-01","[\"P1\",\"P3\"]","PRACTICE");
+        var run=examCall(c,"POST",route,start,token);
+        assertThat(run.get("questions").size()).isEqualTo(45);
+        assertThat(run.toString()).doesNotContain("\"explanation\":","\"accepted\":","\"correct\":","exam_key");
+        assertThat(examCall(c,"POST",route,start,token).get("id")).isEqualTo(run.get("id"));
+        var id=run.get("id").asText();
+        var base=route+"/"+id;
+        var q=run.get("questions").get(0).get("id").asText();
+        String answer="{\"value\":\"A\",\"flagged\":true,\"version\":0}";
+        String save=base+"/answers/"+q;
+        assertThat(request(c,"GET",base+"/result",null,null).statusCode()).isEqualTo(409);
+        assertThat(request(c,"GET",base,null,null).body()).doesNotContain("accepted","explanation");
+        assertThat(request(c,"GET","/editor/exam-papers/toeic-01",null,null).statusCode()).isEqualTo(403);
+        assertThat(request(examLearner(),"GET",base,null,null).statusCode()).isEqualTo(404);
+        var other=examCall(c,"POST",route,openExam("toeic-01","[\"P5\"]","MOCK"),token);
+        assertThat(request(c,"PUT",base+"/answers/"+other.get("questions").get(0).get("id").asText(),answer,token).statusCode()).isEqualTo(400);
+        assertThat(examCall(c,"PUT",save,answer,token).get("version").asInt()).isEqualTo(1);
+        assertThat(examCall(c,"PUT",save,answer,token).get("version").asInt()).isEqualTo(1);
+        assertThat(request(c,"PUT",save,answer.replace("\"A\"","\"B\""),token).statusCode()).isEqualTo(409);
+        String change="{\"version\":0,\"clientKey\":\""+UUID.randomUUID()+"\"}";
+        assertThat(request(c,"POST",route+"/"+other.get("id").asText()+"/pause",change,token).statusCode()).isEqualTo(400);
+        var pause=examCall(c,"POST",base+"/pause",change,token);
+        assertThat(pause.get("questions").size()).isZero();
+        assertThat(examCall(c,"POST",base+"/pause",change,token).get("remainingMs")).isEqualTo(pause.get("remainingMs"));
+        assertThat(request(c,"PUT",save,answer,token).statusCode()).isEqualTo(409);
+        String resume="{\"version\":1,\"clientKey\":\""+UUID.randomUUID()+"\"}";
+        var active=examCall(c,"POST",base+"/resume",resume,token);
+        assertThat(active.get("remainingMs").asLong()).isBetween(1L,pause.get("remainingMs").asLong());
+        assertThat(active.get("questions").get(0).get("answer").get("flagged").asBoolean()).isTrue();
+        assertThat(request(c,"POST",base+"/pause",change.replace("0,","2,"),token).statusCode()).isEqualTo(409);
+        jdbc.update("UPDATE exam_run SET deadline=? WHERE id=?",java.sql.Timestamp.from(java.time.Instant.now().minusSeconds(1)),UUID.fromString(id));
+        String submit="{\"clientKey\":\""+UUID.randomUUID()+"\"}";
+        try(var pool=java.util.concurrent.Executors.newVirtualThreadPerTaskExecutor()){
+            var a=pool.submit(()->examCall(c,"POST",base+"/submit",submit,token));
+            var b=pool.submit(()->examCall(c,"POST",base+"/submit",resume,token));
+            var result=a.get();
+            assertThat(result).isEqualTo(b.get());
+            assertThat(result.get("reason").asText()).isEqualTo("TIMEOUT");
+            assertThat(result.get("raw").asInt()).isOne();
+            assertThat(result.get("total").asInt()).isEqualTo(45);
+            assertThat(result.get("scale")==null || result.get("scale").isNull()).isTrue();
+            assertThat(result.get("solutions").get(0).get("explanation").asText()).isNotBlank();
+        }
+        assertThat(jdbc.queryForObject("SELECT COUNT(*) FROM exam_result WHERE run_id=?",Integer.class,UUID.fromString(id))).isOne();
+        assertThat(request(c,"PUT",save,answer,token).statusCode()).isEqualTo(409);
+    }
+
+    @Test void examEditionRemainsPinnedAndExamAnswersArePrivate() throws Exception {
+        var c=examLearner();var token=csrf(c);
+        var run=examCall(c,"POST","/exam-runs",openExam("ielts-l1","[\"S1\"]","MOCK"),token);
+        var base="/exam-runs/"+run.get("id").asText();
+        var save=base+"/answers/"+run.get("questions").get(0).get("id").asText();
+        String response="{\"version\":0,\"value\":\" SIX \",\"flagged\":false}";
+        assertThat(request(c,"PUT",save,response.replace("SIX","too many"),token).statusCode()).isEqualTo(400);
+        examCall(c,"PUT",save,response,token);
+        var editor=examLearner();String address=me(editor).get("email").asText();
+        jdbc.update("UPDATE learner SET role='EDITOR' WHERE id=?",UUID.fromString(me(editor).get("id").asText()));
+        editor=browser();login(editor,address);String key=csrf(editor);
+        String path="/editor/exam-papers/ielts-l1";
+        var edition=examCall(editor,"GET",path,null,null);
+        var revised=edition.toString().replace("6|six","7|seven");
+        assertThat(examCall(editor,"PUT",path,revised,key).get("version").asInt()).isEqualTo(2);
+        assertThat(request(editor,"PUT",path,revised,key).statusCode()).isEqualTo(409);
+        var result=examCall(c,"POST",base+"/submit","{\"clientKey\":\""+UUID.randomUUID()+"\"}",token);
+        assertThat(result.get("revision").asInt()).isOne();
+        assertThat(result.get("raw").asInt()).isOne();
+        assertThat(request(editor,"GET",base+"/result",null,null).statusCode()).isEqualTo(404);
+    }
+
+    @Test void examExpiredWithoutBrowserAndOnlyFullPaperUsesApprovedScale() throws Exception {
+        var c=examLearner(); var key=csrf(c);
+        UUID staff=UUID.fromString(me(c).get("id").asText());
+        jdbc.update("UPDATE learner SET role='EDITOR' WHERE id=?",staff);
+        jdbc.update("INSERT INTO exam_score_map VALUES ('toeic-mini',1,0,'Practice scale 0',?)",staff);
+        var full=examCall(c,"POST","/exam-runs",openExam("toeic-mini","[\"P4\",\"P5\"]","MOCK"),key);
+        UUID id=UUID.fromString(full.get("id").asText());
+        jdbc.update("UPDATE exam_run SET deadline=? WHERE id=?",java.sql.Timestamp.from(java.time.Instant.now().minusSeconds(5)),id);
+        var until=System.nanoTime()+java.time.Duration.ofSeconds(12).toNanos();
+        while(jdbc.queryForObject("SELECT COUNT(*) FROM exam_result WHERE run_id=?",Integer.class,id)==0 && System.nanoTime()<until)
+            Thread.sleep(150);
+        assertThat(jdbc.queryForObject("SELECT COUNT(*) FROM exam_result WHERE run_id=?",Integer.class,id)).isOne();
+        var score=examCall(c,"GET","/exam-runs/"+id+"/result",null,null);
+        assertThat(score.get("scale").asText()).isEqualTo("Practice scale 0");
+        assertThat(score.get("reason").asText()).isEqualTo("TIMEOUT");
+        var partial=examCall(c,"POST","/exam-runs",openExam("toeic-mini","[\"P5\"]","MOCK"),key);
+        var result=examCall(c,"POST","/exam-runs/"+partial.get("id").asText()+"/submit","{\"clientKey\":\""+UUID.randomUUID()+"\"}",key);
+        assertThat(result.get("scale")==null || result.get("scale").isNull()).isTrue();
+    }
 }
