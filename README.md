@@ -1,8 +1,6 @@
-# Study English · Giai đoạn 1 và 2
+# Fish English · Giai đoạn 1–4
 
-Ứng dụng Java + React thực hiện **Khung ứng dụng và tài khoản**, **Thư viện và nguồn học liệu** trong lộ trình Luma. Mã nguồn tại `D:\luma`, độc lập với các file HTML mô phỏng trước đây. Thiết kế giữ logo mặt ếch Study, màu xanh lá, sidebar gọn, font Be Vietnam Pro và bố cục phủ chiều ngang đã duyệt. Logo, ảnh và font đã có sẵn trong `web/public/assets`.
-
-Hướng dẫn giai đoạn 2, dữ liệu, API và cách đăng bài xem tại [docs/PHASE-2.md](docs/PHASE-2.md).
+Dự án Java và React tại `D:\luma`. Hướng dẫn theo từng giai đoạn gồm [tài khoản](docs/PHASE-1.md), [thư viện và biên tập](docs/PHASE-2.md), [nghe chép](docs/PHASE-3.md) và [học tiếp, tiến bộ và Shadowing](docs/PHASE-4.md).
 
 ## Đã triển khai
 
@@ -20,9 +18,13 @@ Hướng dẫn giai đoạn 2, dữ liệu, API và cách đăng bài xem tại 
 - Chi tiết học liệu, audio/video, phụ đề có mốc, bật/tắt bản dịch và xử lý nguồn nghe lỗi.
 - Quản lý học liệu theo quyền EDITOR/ADMIN, tạo danh mục, nhập biểu mẫu hoặc JSON, lưu nháp, xem trước, xuất bản, tạo bản sửa, lưu trữ/khôi phục.
 - Phiên bản đã đăng giữ nguyên. Kiểm tra thời gian, bản dịch, nguồn và quyền sử dụng trước khi xuất bản. Phát hiện xung đột version.
-- 6 bài mẫu có audio thật và phụ đề tự biên soạn, cùng 2 bản nháp dùng kiểm tra thiếu bản dịch/nguồn lỗi. Profile local nạp dữ liệu mẫu theo slug và giữ các chỉnh sửa đã lưu.
+- 7 bài mẫu có audio thật và phụ đề tự biên soạn, cùng 2 bản nháp dùng kiểm tra thiếu bản dịch/nguồn lỗi. Profile local nạp dữ liệu mẫu theo slug và giữ các chỉnh sửa đã lưu.
 
-Dashboard lấy bài học từ API. Hoạt động học chưa được ghi nhận. `/dictation` và `/shadowing` hiện hiển thị học liệu hỗ trợ chế độ tương ứng. Phòng luyện từng câu, chấm điểm và lưu tiến độ thuộc giai đoạn 3. OTP/email, quên mật khẩu, AI, tải media lên server và thanh toán sẽ thực hiện sau. Các menu chưa triển khai được vô hiệu hóa.
+- Phòng nghe chép chấm theo từ, lưu điểm lần đầu, điểm tốt nhất, gợi ý và phiên bản bài đã mở.
+- Trang chủ lấy bài dở từ tài khoản. Trang Tiến bộ có biểu đồ 7 ngày và lịch 12 tuần. Lịch sử và ghi chú riêng hỗ trợ tìm kiếm.
+- Shadowing dùng chung trình phát theo câu. Bản thu chỉ nằm trong bộ nhớ tab và được giải phóng khi rời phòng.
+
+Các màn minh họa ngoài phạm vi bốn giai đoạn và thẻ có nhãn Mẫu dùng dữ liệu cục bộ.
 
 ## Chạy bằng Docker Desktop
 
@@ -182,5 +184,4 @@ Giao diện dashboard và thư viện đã chỉnh theo ảnh tham chiếu, có 
 
 Frontend production là `web/dist`. Backend là `backend/target/luma-api-0.0.1-SNAPSHOT.jar`. Reverse proxy cùng tên miền cần phục vụ React, chuyển `/api` và `/media` sang Spring và fallback đường dẫn frontend về index.html. Giữ kiểm tra quyền tệp media tại Spring. Chạy Java với `SPRING_PROFILES_ACTIVE=production`, cấu hình PostgreSQL và HTTPS trước reverse proxy. Cookie Secure của profile này chỉ được gửi qua HTTPS.
 
-Giai đoạn 3 tiếp tục phòng nghe chép và lưu tiến độ theo phiên bản bài học. Chi tiết triển khai giai đoạn 2 và giới hạn hiện tại xem [docs/PHASE-2.md](docs/PHASE-2.md).
-
+Quy tắc đồng bộ tiến độ và kiểm thử nhiều thiết bị nằm trong [hướng dẫn giai đoạn 4](docs/PHASE-4.md).

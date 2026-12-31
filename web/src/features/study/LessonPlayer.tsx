@@ -1,10 +1,10 @@
 import { useEffect, useRef } from 'react'
 import { Pause, Play, SkipBack, SkipForward, RotateCcw, Repeat1, Settings2, X } from 'lucide-react'
-import type { Lesson } from '../../api/study'
-import type { MediaController, PlaybackMode } from './useMediaController'
+import type { Lesson, Session } from '../../api/study'
+import type { MediaController } from './useMediaController'
 import { clock, rates } from './timing'
 
-export type Settings = { speed: number; mode: PlaybackMode; translation: boolean }
+export type Settings = Session['playback']
 type Options = { settings: Settings; update: (settings: Settings) => void }
 
 function Speed({ settings, update }: Options) {
@@ -12,7 +12,7 @@ function Speed({ settings, update }: Options) {
     <select
       aria-label="Tốc độ phát"
       value={settings.speed}
-      onChange={(e) => update({ ...settings, speed: Number(e.target.value) })}
+      onChange={(e) => update({ ...settings, speed: Number(e.target.value) as Settings['speed'] })}
     >
       {rates.map((n) => (
         <option key={n} value={n}>
@@ -119,7 +119,12 @@ export function LessonPlayer({
   )
 }
 
-export function StudySettings({ settings, update, close }: Options & { close: () => void }) {
+export function StudySettings({
+  settings,
+  update,
+  close,
+  shadow,
+}: Options & { close: () => void; shadow?: boolean }) {
   const dialog = useRef<HTMLDialogElement>(null)
   useEffect(() => {
     const el = dialog.current!
@@ -143,7 +148,7 @@ export function StudySettings({ settings, update, close }: Options & { close: ()
         Cách phát{' '}
         <select
           value={settings.mode}
-          onChange={(e) => update({ ...settings, mode: e.target.value as PlaybackMode })}
+          onChange={(e) => update({ ...settings, mode: e.target.value as Settings['mode'] })}
         >
           <option value="sentence">Dừng sau mỗi câu</option>
           <option value="loop">Lặp một câu</option>
@@ -151,26 +156,32 @@ export function StudySettings({ settings, update, close }: Options & { close: ()
         </select>
       </label>
       <label>
-        Bản dịch sau khi chấm{' '}
-        <input
-          type="checkbox"
-          checked={settings.translation}
-          onChange={(e) => update({ ...settings, translation: e.target.checked })}
-        />
+        Ngôn ngữ lời thoại
+        <select
+          value={settings.translation ? 'vi' : 'en'}
+          onChange={(e) => update({ ...settings, translation: e.target.value === 'vi' })}
+        >
+          <option value="vi">Anh – Việt</option>
+          <option value="en">Chỉ tiếng Anh</option>
+        </select>
       </label>
-      <h3>Phím tắt</h3>
-      <p>
-        Phát hoặc dừng <kbd>Alt + P</kbd>
-      </p>
-      <p>
-        Nghe lại <kbd>Ctrl + Enter</kbd>
-      </p>
-      <p>
-        Đổi câu <kbd>Ctrl + ← / →</kbd>
-      </p>
-      <p>
-        Kiểm tra câu đang nhập <kbd>Enter</kbd>
-      </p>
+      {!shadow && (
+        <>
+          <h3>Phím tắt</h3>
+          <p>
+            Phát hoặc dừng <kbd>Alt + P</kbd>
+          </p>
+          <p>
+            Nghe lại <kbd>Ctrl + Enter</kbd>
+          </p>
+          <p>
+            Đổi câu <kbd>Ctrl + ← / →</kbd>
+          </p>
+          <p>
+            Kiểm tra câu đang nhập <kbd>Enter</kbd>
+          </p>
+        </>
+      )}
       <button className="ds-primary" onClick={close}>
         Xong
       </button>

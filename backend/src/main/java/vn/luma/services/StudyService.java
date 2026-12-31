@@ -41,7 +41,17 @@ public class StudyService {
         Version v=study.version(revision).orElseThrow(StudyService::missing);
         if (v.restricted() && !actor.staff())
             throw new ApiException(HttpStatus.FORBIDDEN,"LOCKED_LESSON","Bạn chưa có quyền học bài Plus này.");
-        if (!v.dictation()) throw invalid("Bài này không hỗ trợ nghe chép.");
+        return v;
+    }
+
+    private boolean supports(Version version, String mode) {
+        return "shadowing".equals(mode) ? version.shadowing() : version.dictation();
+    }
+
+    private Version supported(UUID revision, Actor actor, String mode) {
+        Version v=version(revision,actor);
+        if (!supports(v,mode))
+            throw invalid("Bài này chưa hỗ trợ chế độ đã chọn.");
         return v;
     }
 
@@ -54,9 +64,16 @@ public class StudyService {
     }
 
     @Transactional(readOnly=true)
-    public Lesson preview(Actor actor, String slug) {
+    public Lesson preview(Actor actor, String slug, String mode) {
         var card=catalog.findPublishedCard(slug,actor.staff()).orElseThrow(StudyService::missing);
-        return describe(version(card.revisionId(),actor),catalog.segments(card.revisionId()));
+        var live=version(card.revisionId(),actor);
+        if (!supports(live,mode)) {
+            // A newer publication may remove a mode that an existing learner is still using.
+            var pinned=study.latest(actor.id(),live.lesson(),mode).flatMap(id->study.room(actor.id(),id));
+            if (pinned.isPresent()) live=supported(pinned.get().revision(),actor,mode);
+            else throw invalid("Bài này chưa hỗ trợ chế độ đã chọn.");
+        }
+        return describe(live,catalog.segments(live.id()));
     }
 
     public Session open(Actor actor, Open input) {
@@ -64,16 +81,16 @@ public class StudyService {
         var request=study.opened(actor.id(),input.clientKey());
         if (request.isPresent()) {
             var old=request.get();
-            if (!old.revision().equals(input.revisionId()) || old.resume()!=input.resume()
+            if (!old.mode().equals(input.mode()) || !old.revision().equals(input.revisionId()) || old.resume()!=input.resume()
                     || !version(old.revision(),actor).lesson().equals(input.lessonId())) throw conflict();
             return view(actor,old.id());
         }
-        var requested=version(input.revisionId(),actor);
+        var requested=supported(input.revisionId(),actor,input.mode());
         if (!requested.lesson().equals(input.lessonId())) throw mismatch();
-        var existing=input.resume() ? study.latest(actor.id(),input.lessonId()) : Optional.<UUID>empty();
+        var existing=input.resume() ? study.latest(actor.id(),input.lessonId(),input.mode()) : Optional.<UUID>empty();
         UUID session=existing.orElseGet(() -> {
             if (!requested.live().equals(requested.id())) throw mismatch();
-            return study.create(actor.id(),requested.id());
+            return study.create(actor.id(),requested.id(),input.mode());
         });
         study.remember(actor.id(),input,session);
         return view(actor,session);
@@ -86,13 +103,18 @@ public class StudyService {
     @Transactional(readOnly=true)
     public Session view(Actor actor, UUID id) {
         var room=owned(actor,id);
-        var v=version(room.revision(),actor);
+        var v=supported(room.revision(),actor,room.mode());
         var segments=catalog.segments(v.id());
         var lesson=describe(v,segments);
         var scores=study.scores(id);
         var hints=study.hints(id).stream().map(t->hint(find(segments,t.segment()),t.index())).toList();
-        return new Session(id,lesson,"dictation",room.cursor(),scores.size(),segments.size(),
-                percent(scores.size(),segments.size()),scores,hints,study.notes(actor.id(),v.id()));
+        boolean shadow=room.mode().equals("shadowing");
+        var practiced=shadow ? study.practiced(id) : Set.<UUID>of();
+        var lines=shadow ? segments.stream().map(s->new ShadowLine(s.id(),s.textEn(),
+                s.translationVi(),practiced.contains(s.id()))).toList() : List.<ShadowLine>of();
+        int done=shadow ? practiced.size() : scores.size();
+        return new Session(id,lesson,room.mode(),room.cursor(),done,segments.size(),
+                percent(done,segments.size()),scores,hints,study.notes(actor.id(),v.id()),lines,study.playback(actor.id()));
     }
 
     private static int percent(int done,int total) { return (int)Math.round(100.0*done/total); }
@@ -111,8 +133,46 @@ public class StudyService {
         return room;
     }
 
+    public Session practice(Actor actor, UUID id, UUID segment) {
+        Room room=writable(actor,id);
+        if (!"shadowing".equals(room.mode())) throw invalid("Cần mở phòng Shadowing.");
+        var segments=catalog.segments(room.revision());
+        Segment current=find(segments,segment);
+        var done=study.practiced(id);
+        if (done.add(segment)) {
+            int cursor=segments.stream().filter(s->!done.contains(s.id())).mapToInt(Segment::seq)
+                    .findFirst().orElse(current.seq());
+            study.practice(actor.id(),room,segment,cursor);
+        }
+        return view(actor,id);
+    }
+
+    public Playback playback(Actor actor, Playback input) {
+        if (!Set.of(0.5,0.75,1.0,1.25,1.5,1.75,2.0).contains(input.speed()))
+            throw invalid("Tốc độ phát không hợp lệ.");
+        study.lock(actor.id());
+        study.playback(actor.id(),input);
+        return input;
+    }
+
+    public SavedNote editNote(Actor actor, UUID segment, EditNote input) {
+        study.lock(actor.id());
+        var revision=study.noteRevision(actor.id(),segment).orElseThrow(StudyService::missing);
+        version(revision,actor);
+        long current=study.saved(actor.id(),segment).map(SavedNote::version).orElse(0L);
+        if (input.version()!=current) throw new ApiException(HttpStatus.CONFLICT,"STALE_NOTE",
+                "Ghi chú đã thay đổi ở nơi khác. Hãy tải lại trước khi chỉnh sửa.");
+        return study.saveNote(actor.id(),segment,input.text().strip(),current);
+    }
+
+    private Room dictation(Actor actor, UUID id) {
+        Room room=writable(actor,id);
+        if (!"dictation".equals(room.mode())) throw invalid("Cần mở phòng nghe chép.");
+        return room;
+    }
+
     public Hint reveal(Actor actor, UUID id, Reveal input) {
-        var room=writable(actor,id);
+        var room=dictation(actor,id);
         var hint=hint(find(catalog.segments(room.revision()),input.segmentId()),input.index());
         study.reveal(id,input);
         return hint;
@@ -121,12 +181,14 @@ public class StudyService {
     public Note note(Actor actor, UUID id, Note input) {
         var room=writable(actor,id);
         find(catalog.segments(room.revision()),input.segmentId());
-        study.saveNote(actor.id(),input);
-        return input;
+        long version=input.version()==null
+                ? study.saved(actor.id(),input.segmentId()).map(SavedNote::version).orElse(0L) : input.version();
+        var saved=editNote(actor,input.segmentId(),new EditNote(input.body(),version));
+        return new Note(saved.segmentId(),saved.body(),saved.version());
     }
 
     public Result submit(Actor actor, UUID id, Submit input) {
-        var room=writable(actor,id);
+        var room=dictation(actor,id);
         var requested=new TreeSet<>(input.revealedIndices());
         var previous=study.attempt(id,input.clientKey());
         if (previous.isPresent()) {

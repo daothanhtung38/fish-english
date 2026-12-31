@@ -1,13 +1,22 @@
 import { useEffect, useRef, useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useParams, useLocation, useNavigate } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, CheckCircle2, RotateCcw, Settings2 } from 'lucide-react'
-import { studyApi, type Session, type Submission, type Lesson, type Note } from '../../api/study'
+import {
+  studyApi,
+  type Session,
+  type Submission,
+  type Lesson,
+  type Note,
+  type PracticeMode,
+} from '../../api/study'
 import { useAuth } from '../auth'
-import { LessonPlayer, StudySettings, type Settings } from './LessonPlayer'
+import { LessonPlayer, StudySettings } from './LessonPlayer'
 import { DictationInput, AnswerDiff } from './DictationInput'
 import { TranscriptPanel } from './TranscriptPanel'
 import { useMediaController } from './useMediaController'
+import { ShadowPractice } from './ShadowPractice'
+import { usePlayback, useStudyClock, useRefreshProgress } from './useProgress'
 import './study.css'
 
 type Draft = { text: string; pending?: Submission }
@@ -27,16 +36,34 @@ export default function StudyRoom() {
   const { slug = 'coffee' } = useParams()
   const { user } = useAuth()
   const actual = slug === 'coffee' ? 'coffee-with-a-friend' : slug
-  return <OpenRoom key={actual} slug={actual} userId={user!.id} />
+  const { pathname, search } = useLocation()
+  const mode = pathname.startsWith('/lessons/shadowing/') ? 'shadowing' : 'dictation'
+  const session = new URLSearchParams(search).get('session')
+  return (
+    <OpenRoom key={mode + actual + session} mode={mode} session={session} slug={actual} userId={user!.id} />
+  )
 }
-function OpenRoom({ slug, userId }: { slug: string; userId: string }) {
+function OpenRoom({
+  slug,
+  userId,
+  mode,
+  session,
+}: {
+  slug: string
+  userId: string
+  mode: PracticeMode
+  session: string | null
+}) {
   const [key] = useState(() => crypto.randomUUID())
   const [restarted, setRestarted] = useState<Session>()
   const query = useQuery({
-    queryKey: ['study', userId, slug, key],
+    queryKey: ['study', userId, slug, mode, session, key],
     queryFn: async () => {
-      const lesson = await studyApi.lesson(slug)
-      return { lesson, session: await studyApi.open(lesson, true, key) }
+      const lesson = await studyApi.lesson(slug, mode)
+      const room = session ? await studyApi.session(session) : await studyApi.open(lesson, true, key, mode)
+      if (room.mode !== mode || room.lesson.slug !== slug)
+        throw new Error('Phiên học không khớp với bài đã chọn.')
+      return { lesson, session: room }
     },
     staleTime: Infinity,
     gcTime: 0,
@@ -45,7 +72,7 @@ function OpenRoom({ slug, userId }: { slug: string; userId: string }) {
   if (query.isPending)
     return (
       <div className="ds-state" role="status">
-        Đang mở phòng nghe chép…
+        Đang mở phòng học…
       </div>
     )
   if (query.isError)
@@ -56,7 +83,7 @@ function OpenRoom({ slug, userId }: { slug: string; userId: string }) {
         <button className="ds-primary" onClick={() => void query.refetch()}>
           Thử lại
         </button>
-        <Link to="/dictation">Về thư viện nghe chép</Link>
+        <Link to={'/' + mode}>Về thư viện</Link>
       </div>
     )
   const initial = restarted ?? query.data.session
@@ -91,7 +118,11 @@ function Practice({
     const pending = cues.findIndex((c) => drafts[c.id]?.pending)
     return pending < 0 ? initial.cursor - 1 : pending
   })
-  const [settings, update] = useState<Settings>({ speed: 1, mode: 'sentence', translation: true })
+  const shadow = room.mode === 'shadowing'
+  const { settings, update, error: playbackError } = usePlayback(initial.playback)
+  const refresh = useRefreshProgress()
+  const navigate = useNavigate()
+  const [voiceActive, setVoiceActive] = useState(false)
   const [showSettings, setShowSettings] = useState(false)
   const [summary, setSummary] = useState(
     () => location.pathname.endsWith('/result') && initial.done === initial.total,
@@ -111,13 +142,7 @@ function Practice({
   useEffect(() => {
     started.current = Date.now()
   }, [id])
-  useEffect(() => {
-    try {
-      localStorage.setItem('fish:last-study:' + userId, sessionId)
-    } catch {
-      /* Storage is optional. */
-    }
-  }, [sessionId, userId])
+  const clock = useStudyClock(sessionId, userId, player.playing || voiceActive)
 
   function store(next: Draft | undefined) {
     const values = { ...drafts }
@@ -150,7 +175,8 @@ function Practice({
   }
   function save(note: Note) {
     return run(async () => {
-      const saved = await studyApi.note(sessionId, note)
+      const saved = await studyApi.saveNote(note.segmentId, note.body, note.version ?? 0)
+      refresh()
       setRoom((prev) => ({
         ...prev,
         notes: [...prev.notes.filter((n) => n.segmentId !== note.segmentId), saved],
@@ -170,28 +196,10 @@ function Practice({
     }
     store({ ...draft, pending })
     void run(async () => {
-      const latest = await studyApi.submit(sessionId, pending)
-      // A second device may have answered another cue or a retry may return a past snapshot.
-      if (draft.pending || latest.done !== room.scores.length + (score ? 0 : 1)) {
-        const fresh = await studyApi.session(sessionId)
-        setRoom((prev) => ({ ...fresh, lesson: prev.lesson }))
-        store(undefined)
-        return
-      }
-      const updated = {
-        segmentId: id,
-        latest,
-        first: score?.first ?? latest.score,
-        best: Math.max(score?.best ?? 0, latest.score),
-        count: (score?.count ?? 0) + (score?.latest.id === latest.id ? 0 : 1),
-      }
-      setRoom((prev) => ({
-        ...prev,
-        done: Math.max(prev.done, latest.done),
-        progressPct: Math.max(prev.progressPct, latest.progressPct),
-        hints: prev.hints.filter((h) => h.segmentId !== id),
-        scores: [...prev.scores.filter((s) => s.segmentId !== id), updated],
-      }))
+      await studyApi.submit(sessionId, pending)
+      refresh()
+      const fresh = await studyApi.session(sessionId)
+      setRoom((prev) => ({ ...fresh, lesson: prev.lesson }))
       store(undefined)
     })
   }
@@ -219,15 +227,26 @@ function Practice({
       }
     }
   }
+  function mark() {
+    player.pause()
+    void run(async () => {
+      const fresh = await studyApi.shadow(sessionId, id)
+      setRoom((prev) => ({ ...fresh, lesson: prev.lesson }))
+      refresh()
+      if (fresh.done < fresh.total) player.choose(fresh.cursor - 1)
+    })
+  }
   function startAgain() {
     void run(async () => {
-      const fresh = await studyApi.open(published, false, restartKey)
-      restart(fresh)
+      const fresh = await studyApi.open(published, false, restartKey, room.mode)
+      refresh()
+      if (new URLSearchParams(location.search).has('session')) navigate(location.pathname, { replace: true })
+      else restart(fresh)
     })
   }
   useEffect(() => {
     function shortcut(e: KeyboardEvent) {
-      if (e.repeat || e.isComposing || summary || showSettings || busy) return
+      if (shadow || e.repeat || e.isComposing || summary || showSettings || busy) return
       const ctrl = e.ctrlKey || e.metaKey
       if (e.altKey && e.code === 'KeyP') player.toggle()
       else if (ctrl && e.key === 'Enter') player.replay()
@@ -238,12 +257,12 @@ function Practice({
     }
     window.addEventListener('keydown', shortcut)
     return () => window.removeEventListener('keydown', shortcut)
-  }, [busy, selected, player, summary, showSettings])
+  }, [busy, selected, player, summary, showSettings, shadow])
 
   return (
-    <div className="ds-room">
-      <Link to="/dictation" className="ds-back">
-        <ArrowLeft size={16} /> Nghe chép chính tả
+    <div className="ds-room" onInput={clock.onInput}>
+      <Link to={'/' + room.mode} className="ds-back">
+        <ArrowLeft size={16} /> {shadow ? 'Shadowing' : 'Nghe chép chính tả'}
       </Link>
       <header className="ds-heading">
         <div>
@@ -268,6 +287,16 @@ function Practice({
           </button>
         )}
       </header>
+      {clock.warning && (
+        <p className="ds-error" role="status">
+          Chưa đồng bộ được thời gian học. Hãy kiểm tra kết nối.
+        </p>
+      )}
+      {playbackError && (
+        <p className="ds-error" role="status">
+          {playbackError}
+        </p>
+      )}
       {error && (
         <p className="ds-error" role="alert">
           {error}
@@ -283,7 +312,18 @@ function Practice({
               settings={settings}
               update={update}
             />
-            {result ? (
+            {shadow ? (
+              <ShadowPractice
+                room={room}
+                player={player}
+                selected={selected}
+                translate={settings.translation}
+                onActive={setVoiceActive}
+                mark={mark}
+                restart={startAgain}
+                busy={busy}
+              />
+            ) : result ? (
               <AnswerDiff
                 result={result}
                 translation={settings.translation}
@@ -327,7 +367,12 @@ function Practice({
         />
       )}
       {showSettings && (
-        <StudySettings settings={settings} update={update} close={() => setShowSettings(false)} />
+        <StudySettings
+          shadow={shadow}
+          settings={settings}
+          update={update}
+          close={() => setShowSettings(false)}
+        />
       )}
     </div>
   )

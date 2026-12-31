@@ -29,14 +29,14 @@ import { usePhone } from '../professional/screens'
 export function CatalogCard({
   lesson,
   subtitle,
-  dictation,
+  mode,
 }: {
   lesson: LessonCardData
   subtitle?: string
-  dictation?: boolean
+  mode?: 'dictation' | 'shadowing'
 }) {
   const { href: detail, cover, preview, saved, saveProps, error } = useLessonCard(lesson)
-  const href = dictation && !preview && !lesson.locked ? '/lessons/dictation/' + lesson.slug : detail
+  const href = mode && !preview && !lesson.locked ? '/lessons/' + mode + '/' + lesson.slug : detail
   return (
     <article className="catalog-card reference-card">
       <Link className="catalog-cover" to={href} aria-label={'Mở bài ' + lesson.title}>
@@ -403,7 +403,7 @@ export function Library({ mode }: { mode?: 'dictation' | 'shadowing' }) {
           {data.items.map((lesson) => (
             <CatalogCard
               key={lesson.id}
-              dictation={mode === 'dictation'}
+              mode={mode}
               lesson={lesson}
               subtitle={
                 isSample(lesson.id)

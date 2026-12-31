@@ -61,6 +61,7 @@ export function SettingsPage({ profile = false }: { profile?: boolean }) {
               [profile ? '/settings' : '/profile', profile ? 'Cài đặt' : 'Hồ sơ cá nhân'],
               ['/progress', 'Tiến bộ của tôi'],
               ['/history', 'Lịch sử luyện tập'],
+              ['/notes', 'Ghi chú cá nhân'],
               ['/rewards', 'Chuỗi ngày học'],
               ['/notify', 'Thông báo'],
               ['/pricing', 'Gói và thanh toán'],
@@ -149,7 +150,7 @@ export function SettingsPage({ profile = false }: { profile?: boolean }) {
               <option value="vi">Tiếng Việt</option>
               <option value="en">English</option>
             </select>
-            <small>Lựa chọn được lưu cho nội dung học. Giao diện giai đoạn 1 dùng tiếng Việt.</small>
+            <small>Lựa chọn được lưu cho nội dung học. Giao diện dùng tiếng Việt.</small>
           </label>
           {error && (
             <p role="alert" className="error-box">

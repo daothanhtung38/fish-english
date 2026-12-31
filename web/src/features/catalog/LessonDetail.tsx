@@ -218,7 +218,7 @@ export function LessonDetail() {
       ) : (
         media && (
           <>
-            {(lesson.modes.includes('dictation') || lesson.slug === 'coffee-with-a-friend') && (
+            {(lesson.modes.includes('dictation') || lesson.modes.includes('shadowing')) && (
               <div className="practice-links">
                 {lesson.modes.includes('dictation') && (
                   <Link className="btn primary" to={'/lessons/dictation/' + lesson.slug}>
@@ -226,8 +226,8 @@ export function LessonDetail() {
                     Nghe chép
                   </Link>
                 )}
-                {lesson.slug === 'coffee-with-a-friend' && (
-                  <Link className="btn secondary" to="/lessons/shadowing/coffee">
+                {lesson.modes.includes('shadowing') && (
+                  <Link className="btn secondary" to={'/lessons/shadowing/' + lesson.slug}>
                     <Mic size={17} />
                     Nhại giọng nói
                   </Link>

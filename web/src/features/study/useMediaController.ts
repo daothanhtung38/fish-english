@@ -113,7 +113,8 @@ export function useMediaController(
       stop()
       setError('Không tải được nguồn nghe. Bản nháp của bạn vẫn được giữ.')
     }
-    media.addEventListener('play', start)
+    media.addEventListener('playing', start)
+    media.addEventListener('waiting', stop)
     media.addEventListener('pause', stop)
     media.addEventListener('timeupdate', sync)
     media.addEventListener('ended', sync)
@@ -121,7 +122,8 @@ export function useMediaController(
     if (!media.paused) start()
     return () => {
       cancelAnimationFrame(frame)
-      media.removeEventListener('play', start)
+      media.removeEventListener('playing', start)
+      media.removeEventListener('waiting', stop)
       media.removeEventListener('pause', stop)
       media.removeEventListener('timeupdate', sync)
       media.removeEventListener('ended', sync)

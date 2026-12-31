@@ -15,10 +15,15 @@ import { SampleProvider } from '../features/professional/Session'
 import { Professional, DialogOutlet } from '../features/professional/Professional'
 
 const AuthPage = lazy(() => import('../features/AuthPages').then((module) => ({ default: module.AuthPage })))
+const ProgressPage = lazy(() => import('../features/study/ProgressPage'))
 const StudyRoom = lazy(() => import('../features/study/StudyRoom'))
 function screenRoutes(kind: string) {
   return pageList
-    .filter(([id, s]) => s.kind === kind && !['topic', 'listenActive', 'check', 'result'].includes(id))
+    .filter(
+      ([id, s]) =>
+        s.kind === kind &&
+        !['topic', 'listenActive', 'check', 'result', 'speak', 'progress', 'history'].includes(id),
+    )
     .map(([id, s]) => <Route key={id} path={s.path} element={<Professional id={id} />} />)
 }
 function Workspace() {
@@ -27,9 +32,13 @@ function Workspace() {
   const panel = new URLSearchParams(search).get('dialog')
   useEffect(() => {
     document.title =
-      (pathname.startsWith('/lessons/dictation/')
-        ? 'Phòng nghe chép'
-        : screens[routeFor(pathname) || '']?.title || 'Học tiếng Anh') + ' · Fish English'
+      (pathname.startsWith('/lessons/shadowing/')
+        ? 'Luyện nhại'
+        : pathname === '/notes'
+          ? 'Ghi chú cá nhân'
+          : pathname.startsWith('/lessons/dictation/')
+            ? 'Phòng nghe chép'
+            : screens[routeFor(pathname) || '']?.title || 'Học tiếng Anh') + ' · Fish English'
     window.scrollTo(0, 0)
   }, [pathname])
   return (
@@ -132,6 +141,10 @@ export function App() {
                   <Route path="/lessons/dictation/:slug" element={<StudyRoom />} />
                   <Route path="/lessons/dictation/:slug/check" element={<StudyRoom />} />
                   <Route path="/lessons/coffee/result" element={<StudyRoom />} />
+                  <Route path="/lessons/shadowing/:slug" element={<StudyRoom />} />
+                  <Route path="/progress" element={<ProgressPage />} />
+                  <Route path="/history" element={<ProgressPage />} />
+                  <Route path="/notes" element={<ProgressPage />} />
                   <Route path="/shadowing" element={<Library mode="shadowing" />} />
                   <Route path="/practice/:slug" element={<SampleLessonPage />} />
                   <Route path="/lessons/:slug" element={<LessonDetail />} />

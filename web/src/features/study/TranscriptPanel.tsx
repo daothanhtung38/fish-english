@@ -47,11 +47,12 @@ export function TranscriptPanel({
       </div>
       <progress value={room.done} max={room.total} aria-label="Tiến độ bài nghe" />
       <div className="ds-count">
-        {room.done} / {room.total} câu đã nộp
+        {room.done} / {room.total} câu {room.mode === 'shadowing' ? 'đã luyện' : 'đã nộp'}
       </div>
       <div className="ds-cues" ref={list}>
         {room.lesson.segments.map((cue, i) => {
           const score = scores.get(cue.id)
+          const line = room.lines[i]
           return (
             <button
               type="button"
@@ -62,14 +63,25 @@ export function TranscriptPanel({
               aria-current={i === active ? 'time' : undefined}
             >
               <span className="ds-index">
-                {i === active ? <Headphones size={16} /> : score ? <Check size={16} /> : cue.seq}
+                {i === active ? (
+                  <Headphones size={16} />
+                ) : score || line?.done ? (
+                  <Check size={16} />
+                ) : (
+                  cue.seq
+                )}
               </span>
               <span>
                 <strong>Câu {cue.seq}</strong>{' '}
                 <time>
                   {timestamp(cue.startMs)} – {timestamp(cue.endMs)}
                 </time>
-                {score ? (
+                {line ? (
+                  <>
+                    <span lang="en">{line.textEn}</span>
+                    {translation && <small>{line.translationVi}</small>}
+                  </>
+                ) : score ? (
                   <>
                     <span lang="en">{score.latest.reference}</span>
                     {translation && <small>{score.latest.translationVi}</small>}
@@ -98,7 +110,13 @@ export function TranscriptPanel({
         <button
           className="ds-secondary"
           disabled={busy || saved === body}
-          onClick={() => void save({ segmentId: id, body })}
+          onClick={() =>
+            void save({
+              segmentId: id,
+              body,
+              version: room.notes.find((n) => n.segmentId === id)?.version ?? 0,
+            })
+          }
         >
           <Save size={15} /> {saved && saved === body ? 'Đã lưu' : 'Lưu ghi chú'}
         </button>

@@ -16,9 +16,9 @@ public class StudyRepository {
     }
 
     public record Version(UUID id, UUID lesson, UUID live, String slug, String title, String cefr,
-                          String cover, boolean dictation, boolean restricted) {}
-    public record Room(UUID id, UUID revision, int cursor) {}
-    public record Opened(UUID id, UUID revision, boolean resume) {}
+                          String cover, boolean dictation, boolean shadowing, boolean restricted) {}
+    public record Room(UUID id, UUID revision, int cursor, String mode) {}
+    public record Opened(UUID id, UUID revision, boolean resume, String mode) {}
     public record Stored(Result result, String requested, int duration) {}
     public record Token(UUID segment, int index) {}
 
@@ -35,7 +35,7 @@ public class StudyRepository {
                 WHERE r.id=? AND r.status='PUBLISHED' AND l.archived=FALSE
                 """, (rs,i) -> new Version(id,rs.getObject("lesson_id",UUID.class),
                 rs.getObject("published_revision_id",UUID.class),rs.getString("slug"),rs.getString("title"),
-                rs.getString("cefr"),rs.getString("cover_url"),rs.getBoolean("dictation"),
+                rs.getString("cefr"),rs.getString("cover_url"),rs.getBoolean("dictation"),rs.getBoolean("shadowing"),
                 !"FREE".equals(rs.getString("tier")) || !"FREE".equals(rs.getString("live_tier"))),id)
                 .stream().findFirst();
     }
@@ -51,24 +51,24 @@ public class StudyRepository {
     }
 
     public Optional<Opened> opened(UUID learner, String key) {
-        return db.query("SELECT * FROM study_open_request WHERE learner_id=? AND client_key=?",
+        return db.query("SELECT o.*,s.mode FROM study_open_request o JOIN study_session s ON s.id=o.session_id WHERE o.learner_id=? AND o.client_key=?",
                 (rs,i) -> new Opened(rs.getObject("session_id",UUID.class),
-                rs.getObject("requested_revision",UUID.class),rs.getBoolean("resume")),learner,key)
+                rs.getObject("requested_revision",UUID.class),rs.getBoolean("resume"),rs.getString("mode")),learner,key)
                 .stream().findFirst();
     }
 
-    public Optional<UUID> latest(UUID learner, UUID lesson) {
+    public Optional<UUID> latest(UUID learner, UUID lesson, String mode) {
         return db.queryForList("""
                 SELECT s.id FROM study_session s JOIN catalog_revision r ON s.revision_id=r.id
-                WHERE s.learner_id=? AND r.lesson_id=? AND s.mode='dictation'
+                WHERE s.learner_id=? AND r.lesson_id=? AND s.mode=?
                 ORDER BY s.created_at DESC,s.id DESC LIMIT 1
-                """,UUID.class,learner,lesson).stream().findFirst();
+                """,UUID.class,learner,lesson,mode).stream().findFirst();
     }
 
-    public UUID create(UUID learner, UUID revision) {
+    public UUID create(UUID learner, UUID revision, String mode) {
         UUID id=UUID.randomUUID();
-        db.update("INSERT INTO study_session(id,learner_id,revision_id,mode) VALUES(?,?,?,'dictation')",
-                id,learner,revision);
+        db.update("INSERT INTO study_session(id,learner_id,revision_id,mode) VALUES(?,?,?,?)",
+                id,learner,revision,mode);
         return id;
     }
 
@@ -80,8 +80,8 @@ public class StudyRepository {
     }
 
     public Optional<Room> room(UUID learner, UUID session) {
-        return db.query("SELECT revision_id,cursor_seq FROM study_session WHERE id=? AND learner_id=?",
-                (rs,i)->new Room(session,rs.getObject(1,UUID.class),rs.getInt(2)),session,learner)
+        return db.query("SELECT revision_id,cursor_seq,mode FROM study_session WHERE id=? AND learner_id=?",
+                (rs,i)->new Room(session,rs.getObject(1,UUID.class),rs.getInt(2),rs.getString(3)),session,learner)
                 .stream().findFirst();
     }
 
@@ -98,15 +98,58 @@ public class StudyRepository {
 
     public List<Note> notes(UUID learner, UUID revision) {
         return db.query("""
-                SELECT n.segment_id,n.body FROM study_note n JOIN catalog_segment c ON c.id=n.segment_id
+                SELECT n.segment_id,n.body,n.version FROM study_note n JOIN catalog_segment c ON c.id=n.segment_id
                 WHERE n.learner_id=? AND c.revision_id=? ORDER BY c.seq
-                """,(rs,i)->new Note(rs.getObject(1,UUID.class),rs.getString(2)),learner,revision);
+                """,(rs,i)->new Note(rs.getObject(1,UUID.class),rs.getString(2),rs.getLong(3)),learner,revision);
     }
 
-    public void saveNote(UUID learner, Note note) {
-        db.update("DELETE FROM study_note WHERE learner_id=? AND segment_id=?",learner,note.segmentId());
-        if (!note.body().isBlank()) db.update("INSERT INTO study_note(learner_id,segment_id,body) VALUES(?,?,?)",
-                learner,note.segmentId(),note.body());
+    public Optional<UUID> noteRevision(UUID learner, UUID segment) {
+        return db.queryForList("""
+            SELECT c.revision_id FROM catalog_segment c WHERE c.id=? AND EXISTS
+            (SELECT 1 FROM study_session s WHERE s.revision_id=c.revision_id AND s.learner_id=?)
+            """,UUID.class,segment,learner).stream().findFirst();
+    }
+
+    public Optional<SavedNote> saved(UUID learner, UUID segment) {
+        return db.query("SELECT * FROM study_note WHERE learner_id=? AND segment_id=?",
+                (r,i)->new SavedNote(segment,r.getString("body"),r.getLong("version"),
+                        r.getTimestamp("updated_at").toInstant()),learner,segment).stream().findFirst();
+    }
+
+    public SavedNote saveNote(UUID learner, UUID segment, String body, long version) {
+        // Keep a tombstone on deletion so an old tab cannot overwrite newer changes.
+        if (version==0) db.update("INSERT INTO study_note(learner_id,segment_id,body) VALUES(?,?,?)",
+                learner,segment,body);
+        else db.update("""
+                UPDATE study_note SET body=?,version=version+1,updated_at=CURRENT_TIMESTAMP
+                WHERE learner_id=? AND segment_id=?
+                """,body,learner,segment);
+        return saved(learner,segment).orElseThrow();
+    }
+
+    public Playback playback(UUID learner) {
+        return db.query("""
+            SELECT p.translation_locale,b.speed,b.playback,b.translation FROM preference p
+            LEFT JOIN playback_setting b ON b.learner_id=p.learner_id WHERE p.learner_id=?
+            """,(r,i)->r.getString(3)==null ? new Playback(1,"sentence","vi".equals(r.getString(1)))
+                : new Playback(r.getDouble(2),r.getString(3),r.getBoolean(4)),learner).getFirst();
+    }
+
+    public void playback(UUID learner, Playback input) {
+        db.update("DELETE FROM playback_setting WHERE learner_id=?",learner);
+        db.update("INSERT INTO playback_setting(learner_id,speed,playback,translation) VALUES(?,?,?,?)",
+                learner,input.speed(),input.mode(),input.translation());
+    }
+
+    public Set<UUID> practiced(UUID session) {
+        return new HashSet<>(db.queryForList("SELECT segment_id FROM shadow_practice WHERE session_id=?",
+                UUID.class,session));
+    }
+
+    public void practice(UUID learner, Room room, UUID segment, int cursor) {
+        db.update("INSERT INTO shadow_practice(session_id,revision_id,segment_id) VALUES(?,?,?)",
+                room.id(),room.revision(),segment);
+        complete(learner,room,segment,null,cursor);
     }
 
     public Optional<Stored> attempt(UUID session, String key) {
@@ -137,13 +180,16 @@ public class StudyRepository {
                 """,result.id(),room.id(),room.revision(),input.segmentId(),input.clientKey(),input.answer(),
                 new TreeSet<>(input.revealedIndices()).toString(),result.revealedIndices().toString(),
                 input.durationMs(),result.score(),result.formula(),json.writeValueAsString(result));
+        db.update("DELETE FROM study_hint WHERE session_id=? AND segment_id=?",room.id(),input.segmentId());
+        complete(learner,room,input.segmentId(),result.id(),cursor);
+    }
+
+    private void complete(UUID learner, Room room, UUID segment, UUID attempt, int cursor) {
         db.update("""
                 INSERT INTO segment_completion(learner_id,revision_id,mode,segment_id,first_attempt_id)
-                SELECT ?,?,'dictation',?,? WHERE NOT EXISTS (
-                  SELECT 1 FROM segment_completion WHERE learner_id=? AND revision_id=?
-                  AND mode='dictation' AND segment_id=?)
-                """,learner,room.revision(),input.segmentId(),result.id(),learner,room.revision(),input.segmentId());
-        db.update("DELETE FROM study_hint WHERE session_id=? AND segment_id=?",room.id(),input.segmentId());
+                SELECT ?,?,?,?,? WHERE NOT EXISTS (
+                  SELECT 1 FROM segment_completion WHERE learner_id=? AND revision_id=? AND mode=? AND segment_id=?)
+                """,learner,room.revision(),room.mode(),segment,attempt,learner,room.revision(),room.mode(),segment);
         db.update("UPDATE study_session SET cursor_seq=?,updated_at=CURRENT_TIMESTAMP WHERE id=?",cursor,room.id());
     }
 }

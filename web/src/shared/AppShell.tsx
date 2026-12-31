@@ -17,6 +17,7 @@ import {
   Layers,
   UserRound,
 } from 'lucide-react'
+import { useDashboard } from '../features/study/useProgress'
 import { Brand } from './Brand'
 import { useAuth } from '../features/auth'
 
@@ -75,12 +76,15 @@ function NavigationContents({ item }: { item: NavigationItem }) {
   )
 }
 export function AppShell() {
+  const { data: progress } = useDashboard()
   const { user, logout } = useAuth(),
     nav = useNavigate()
   const { pathname } = useLocation()
-  const current = pathname.startsWith('/lessons/dictation/')
-    ? 'listen'
-    : screens[routeFor(pathname) || '']?.active
+  const current = pathname.startsWith('/lessons/shadowing/')
+    ? 'shadow'
+    : pathname.startsWith('/lessons/dictation/')
+      ? 'listen'
+      : screens[routeFor(pathname) || '']?.active
   useEffect(() => {
     function keys(e: KeyboardEvent) {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
@@ -194,13 +198,13 @@ export function AppShell() {
             <Brand to="/dashboard" />
           </div>
           <span className="topbar-spacer" />
-          <Link to="/rewards" className="tool-balance streak">
+          <Link to="/progress" className="tool-balance streak">
             <Flame size={18} />
-            14 ngày
+            {progress?.streak ?? '–'} ngày
           </Link>
-          <Link to="/shop" className="tool-balance gems">
+          <Link to="/progress" className="tool-balance gems">
             <Gem size={19} />
-            1.250
+            {progress?.xp.toLocaleString('vi-VN') ?? '–'} XP
           </Link>
           <Link className="icon-btn tool-inbox" to="/chat" aria-label="Tin nhắn" title="Tin nhắn">
             <MessageCircle size={19} />
@@ -218,7 +222,9 @@ export function AppShell() {
             </span>
             <span>
               <b>{user!.displayName}</b>
-              <small>{user!.preferences.cefr} · Cấp 8</small>
+              <small>
+                {user!.preferences.cefr} · {user!.preferences.dailyMinutes} phút/ngày
+              </small>
             </span>
           </Link>
           <Link to="/settings" className="icon-btn tool-settings" title="Cài đặt" aria-label="Cài đặt">

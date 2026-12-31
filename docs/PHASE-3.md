@@ -51,6 +51,6 @@ Mỗi lần nộp hợp lệ đầu tiên hoàn thành một câu trong phiên. 
 
 ## Phạm vi lưu trữ
 
-Tiến độ đã nộp, điểm và ghi chú đã lưu nằm trên máy chủ. Nháp chưa nộp và yêu cầu chờ gửi lại lưu trong sessionStorage của tab, theo người và phiên. Nếu trình duyệt chặn lưu trữ, chỉ giữ trong bộ nhớ. Trang chủ dùng mã phiên gần nhất lưu trên thiết bị, còn mở lại cùng bài sẽ tìm phiên trên máy chủ. Thống kê thời gian theo ngày và lịch sử tổng hợp thuộc giai đoạn 4.
+Tiến độ đã nộp, điểm và ghi chú đã lưu nằm trên máy chủ. Nháp chưa nộp và yêu cầu chờ gửi lại lưu trong sessionStorage của tab, theo người và phiên. Nếu trình duyệt chặn lưu trữ, chỉ giữ trong bộ nhớ. Từ [giai đoạn 4](PHASE-4.md), trang chủ tải phiên gần nhất từ máy chủ, cùng thống kê thời gian và lịch sử theo tài khoản.
 
 Chế độ dictation ẩn đáp án trước khi chấm. Trang chi tiết song ngữ của thư viện vẫn cho xem lời thoại theo quyền như giai đoạn 2. Đây là luồng tự luyện. Các thẻ có nhãn Mẫu tại /practice vẫn là bài minh họa cục bộ, không ghi điểm vào Java.

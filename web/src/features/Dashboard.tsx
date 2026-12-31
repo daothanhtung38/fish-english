@@ -3,17 +3,19 @@ import { useQuery } from '@tanstack/react-query'
 import { ArrowRight, CalendarDays, Check, ChevronRight, Headphones, Play, Target } from 'lucide-react'
 import { useAuth } from './auth'
 import { catalogApi, type LessonCardData } from '../api/catalog'
-import { studyApi, type Session } from '../api/study'
+import type { HistoryEntry, DashboardData } from '../api/study'
+import { roomUrl, useDashboard } from './study/useProgress'
 import { pathFor } from './professional/screens'
 import { LessonShelf, SkillShortcuts } from './home/Practice'
 import { WordPractice } from './home/WordPractice'
 
 const days = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN']
 
-function GoalPanel({ goal, demo, weekday }: { goal: number; demo: boolean; weekday: number }) {
-  // Only local demo accounts have sample activity until study tracking is connected.
-  const minutes = demo ? Math.min(12, goal) : 0
-  const percent = Math.round((minutes / goal) * 100)
+function GoalPanel({ goal, data, weekday }: { goal: number; data?: DashboardData; weekday: number }) {
+  const seconds = data?.activeSec ?? 0
+  const minutes = Math.floor(seconds / 60)
+  const percent = Math.min(100, Math.floor((seconds / (goal * 60)) * 100))
+  const week = data?.heatmap.slice(-weekday - 1)
   return (
     <section className="home-goal" aria-labelledby="goal-heading">
       <Link to={pathFor('progress')} className="home-goal-title" aria-label="Xem tiến bộ">
@@ -26,7 +28,7 @@ function GoalPanel({ goal, demo, weekday }: { goal: number; demo: boolean; weekd
           className="home-ring"
           role="progressbar"
           aria-label="Tiến độ mục tiêu trong ngày"
-          aria-valuenow={minutes}
+          aria-valuenow={Math.min(goal, minutes)}
           aria-valuemin={0}
           aria-valuemax={goal}
           aria-valuetext={minutes + ' trên ' + goal + ' phút'}
@@ -55,17 +57,24 @@ function GoalPanel({ goal, demo, weekday }: { goal: number; demo: boolean; weekd
             <strong>{minutes}</strong> / {goal} phút
           </b>
           <span>
-            {minutes === goal
-              ? 'Đã hoàn thành mục tiêu!'
-              : minutes
-                ? 'Còn ' + (goal - minutes) + ' phút nữa'
-                : 'Bắt đầu bài học đầu tiên'}
+            {!data
+              ? 'Đang chờ đồng bộ'
+              : minutes >= goal
+                ? 'Đã hoàn thành mục tiêu!'
+                : seconds > 0 && !minutes
+                  ? seconds + ' giây đã học'
+                  : minutes
+                    ? 'Còn ' + (goal - minutes) + ' phút nữa'
+                    : data.heatmap[data.heatmap.length - 1]?.completed
+                      ? 'Tiếp tục luyện tập'
+                      : 'Bắt đầu bài học đầu tiên'}
           </span>
         </div>
       </div>
       <ol className="home-week" aria-label="Lịch học tuần này">
         {days.map((day, i) => {
-          const studied = demo && i <= weekday
+          const dayData = week?.[i]
+          const studied = !!dayData && (dayData.activeSec > 0 || dayData.completed > 0)
           return (
             <li
               key={day}
@@ -89,24 +98,16 @@ function Welcome({
   featured,
   current,
   loading,
-  resume,
   date,
   greeting,
 }: {
   featured?: LessonCardData
-  current?: Session
+  current?: HistoryEntry
   loading: boolean
-  resume: boolean
   date: string
   greeting: string
 }) {
-  const destination = resume
-    ? current && current.lesson.slug !== 'coffee-with-a-friend'
-      ? '/lessons/dictation/' + current.lesson.slug
-      : pathFor('listenActive')
-    : featured
-      ? '/lessons/' + featured.slug
-      : pathFor('explore')
+  const destination = current ? roomUrl(current) : featured ? '/lessons/' + featured.slug : pathFor('explore')
   return (
     <section className="reference-hero home-welcome" aria-label="Bài học tiếp theo">
       <img
@@ -124,16 +125,20 @@ function Welcome({
         </Link>
         <h1>{greeting}</h1>
         <div className="home-current">
-          {featured ? (
+          {current || featured ? (
             <>
               <Headphones size={17} />
-              <span lang="en" title={featured.title}>
-                {featured.title}
+              <span lang="en" title={current?.title ?? featured?.title}>
+                {current?.title ?? featured?.title}
               </span>
               <small>
                 {current
-                  ? 'Câu ' + current.cursor + '/' + current.total
-                  : featured.cefr + ' · ' + featured.segmentCount + ' câu'}
+                  ? (current.mode === 'shadowing' ? 'Shadowing · ' : 'Nghe chép · ') +
+                    'Câu ' +
+                    current.cursor +
+                    '/' +
+                    current.total
+                  : featured?.cefr + ' · ' + featured?.segmentCount + ' câu'}
               </small>
             </>
           ) : loading ? (
@@ -150,7 +155,7 @@ function Welcome({
           ) : (
             <Link to={destination} className="home-start">
               <Play size={15} fill="currentColor" />
-              {resume ? 'Tiếp tục học' : 'Khám phá bài học'}
+              {current ? 'Tiếp tục học' : 'Khám phá bài học'}
             </Link>
           )}
           <Link to={pathFor('path')} className="home-path">
@@ -164,31 +169,20 @@ function Welcome({
 
 export function Dashboard() {
   const { user } = useAuth()
-  const { dailyMinutes, timezone: timeZone, cefr, goal } = user!.preferences
-  const demo = user!.email.endsWith('@luma.local')
+  const { dailyMinutes, timezone, cefr, goal } = user!.preferences
+  const progress = useDashboard()
   const catalog = useQuery({
     queryKey: ['catalog', 'dashboard'],
     queryFn: ({ signal }) =>
       catalogApi.lessons(new URLSearchParams({ limit: '12', sort: 'newest', cursor: '0' }), signal),
   })
   const available = catalog.data?.items.filter((lesson) => !lesson.locked) ?? []
-  let last: string | null = null
-  try {
-    last = localStorage.getItem('fish:last-study:' + user!.id)
-  } catch {
-    /* Local storage may be disabled. */
-  }
-  const recent = useQuery({
-    queryKey: ['study', 'recent', user!.id, last],
-    queryFn: () => studyApi.session(last!),
-    enabled: !!last,
-  }).data
-  const current = recent && recent.done < recent.total ? recent : undefined
-  const resume =
-    available.find((lesson) => lesson.id === current?.lesson.lessonId) ||
-    (demo && available.find((lesson) => lesson.slug === 'coffee-with-a-friend'))
-  const featured = resume || available.find((lesson) => lesson.cefr === cefr) || available[0]
+  const current = progress.data?.unfinished[0]
+  const featured = current
+    ? available.find((l) => l.slug === current.slug)
+    : available.find((l) => l.cefr === cefr) || available[0]
   const now = new Date()
+  const timeZone = progress.data?.timezone ?? timezone
   const format = (locale: string, options: Intl.DateTimeFormatOptions) =>
     new Intl.DateTimeFormat(locale, { timeZone, ...options }).format(now)
   const hour = Number(format('en', { hour: 'numeric', hourCycle: 'h23' }))
@@ -204,12 +198,16 @@ export function Dashboard() {
           date={date}
           greeting={greeting + ', ' + user!.displayName.trim() + '!'}
           featured={featured}
-          current={current && current.lesson.lessonId === featured?.id ? current : undefined}
-          loading={catalog.isPending}
-          resume={!!resume}
+          current={current}
+          loading={progress.isPending || (!current && catalog.isPending)}
         />
-        <GoalPanel demo={demo} goal={dailyMinutes} weekday={weekday} />
+        <GoalPanel data={progress.data} goal={progress.data?.goalMinutes ?? dailyMinutes} weekday={weekday} />
       </div>
+      {progress.isError && (
+        <p role="alert" className="error-box">
+          Chưa tải được tiến độ. <button onClick={() => void progress.refetch()}>Thử lại</button>
+        </p>
+      )}
       <SkillShortcuts ielts={goal === 'IELTS'} />
       <LessonShelf catalog={catalog} level={cefr} featuredId={featured?.id} />
       <WordPractice day={Number(format('en-US', { day: 'numeric' }))} />

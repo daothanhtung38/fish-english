@@ -734,3 +734,82 @@
     padding: 9px;
   }
 }
+
+.sh-practice {
+  padding: 20px 24px 24px;
+}
+.sh-practice :where(.sh-label, .sh-label span, .sh-controls, small, .sh-meter) {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.sh-label {
+  color: var(--teal);
+  font-size: 13px;
+  font-weight: 700;
+  justify-content: space-between;
+}
+.sh-practice h2 {
+  display: block;
+  margin: 9px 0 3px;
+  font-size: clamp(20px, 2.4cqi, 26px);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.sh-practice p {
+  color: var(--muted);
+  line-height: 1.55;
+}
+.sh-controls {
+  margin: 21px 0 13px;
+  flex-wrap: wrap;
+}
+.sh-controls button {
+  min-height: 44px;
+}
+.sh-controls .is-live {
+  background: #b53331;
+}
+.sh-meter {
+  color: #b53331;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 12px;
+}
+.sh-meter meter {
+  flex: 1;
+}
+.sh-practice small {
+  color: var(--muted);
+  font-size: 12px;
+  align-items: start;
+  line-height: 1.55;
+}
+.sh-practice small svg {
+  flex-shrink: 0;
+  color: var(--teal);
+}
+.sh-practice .ds-actions {
+  border-top: 1px solid var(--border);
+  margin-top: 18px;
+  padding-top: 17px;
+  flex-wrap: wrap;
+}
+.sh-practice .ds-actions button {
+  margin-left: auto;
+}
+.sh-practice .ds-error {
+  margin-bottom: 12px;
+  color: #963419;
+}
+@container dictation (max-width:580px) {
+  .sh-practice {
+    padding: 14px;
+  }
+  .sh-controls button {
+    flex: 1 1 40%;
+    font-size: 13px;
+  }
+  .sh-practice .ds-actions button {
+    width: 100%;
+  }
+}

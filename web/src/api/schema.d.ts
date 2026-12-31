@@ -188,7 +188,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        /** @description Mặc định trả chi tiết thư viện. mode=dictation yêu cầu đăng nhập, chỉ trả StudyLesson với mốc câu và độ dài từ, không trả lời giải. */
+        /** @description Mặc định trả chi tiết thư viện. mode=dictation hoặc mode=shadowing yêu cầu đăng nhập, chỉ trả StudyLesson với mốc câu và độ dài từ, không trả lời giải. */
         get: operations["getLesson"];
         put?: never;
         post?: never;
@@ -330,6 +330,118 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/dashboard": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["getDashboard"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/me/history": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["getStudyHistory"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/me/notes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["getStudyNotes"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/me/playback": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["savePlayback"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/segments/{id}/note": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["saveSegmentNote"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/sessions/{id}/activity": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["recordActivity"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/sessions/{id}/shadowing/{segment}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["completeShadowing"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/sessions": {
         parameters: {
             query?: never;
@@ -419,13 +531,97 @@ export interface paths {
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
+        StudyPlayback: {
+            /** @enum {number} */
+            speed: 0.5 | 0.75 | 1 | 1.25 | 1.5 | 1.75 | 2;
+            /** @enum {string} */
+            mode: "sentence" | "loop" | "continuous";
+            translation: boolean;
+        };
+        ShadowLine: {
+            /** Format: uuid */
+            segmentId: string;
+            textEn: string;
+            translationVi: string;
+            done: boolean;
+        };
+        StudyActivity: {
+            /** Format: uuid */
+            eventId: string;
+            /** Format: date-time */
+            start: string;
+            /** Format: date-time */
+            end: string;
+        };
+        ProgressDay: {
+            /** Format: date */
+            date: string;
+            activeSec: number;
+            completed: number;
+            xp: number;
+            goalMet: boolean;
+        };
+        HistoryEntry: {
+            /** Format: uuid */
+            sessionId: string;
+            /** Format: uuid */
+            revisionId: string;
+            slug: string;
+            title: string;
+            coverUrl: string;
+            cefr: string;
+            /** @enum {string} */
+            mode: "dictation" | "shadowing";
+            cursor: number;
+            done: number;
+            total: number;
+            /** Format: date-time */
+            updatedAt: string;
+            latest: boolean;
+        };
+        ProgressDashboard: {
+            /** Format: date */
+            today: string;
+            timezone: string;
+            goalMinutes: number;
+            activeSec: number;
+            streak: number;
+            xp: number;
+            heatmap: components["schemas"]["ProgressDay"][];
+            unfinished: components["schemas"]["HistoryEntry"][];
+            history: components["schemas"]["HistoryEntry"][];
+            due: string[];
+        };
+        EditNote: {
+            text: string;
+            version: number;
+        };
+        SavedNote: {
+            /** Format: uuid */
+            segmentId: string;
+            body: string;
+            version: number;
+            /** Format: date-time */
+            updatedAt: string;
+        };
+        StudyMemo: {
+            /** Format: uuid */
+            segmentId: string;
+            title: string;
+            slug: string;
+            seq: number;
+            body: string;
+            version: number;
+            /** Format: date-time */
+            updatedAt: string;
+        };
         StudyOpen: {
             /** Format: uuid */
             lessonId: string;
             /** Format: uuid */
             revisionId: string;
             /** @enum {string} */
-            mode: "dictation";
+            mode: "dictation" | "shadowing";
             resume: boolean;
             clientKey: string;
         };
@@ -473,6 +669,7 @@ export interface components {
             /** Format: uuid */
             segmentId: string;
             body: string;
+            version?: number;
         };
         StudyChange: {
             /** @enum {string} */
@@ -515,7 +712,7 @@ export interface components {
             sessionId: string;
             lesson: components["schemas"]["StudyLesson"];
             /** @enum {string} */
-            mode: "dictation";
+            mode: "dictation" | "shadowing";
             cursor: number;
             done: number;
             total: number;
@@ -523,6 +720,8 @@ export interface components {
             scores: components["schemas"]["StudyScore"][];
             hints: components["schemas"]["StudyHint"][];
             notes: components["schemas"]["StudyNote"][];
+            lines: components["schemas"]["ShadowLine"][];
+            playback: components["schemas"]["StudyPlayback"];
         };
         Preferences: {
             /** Format: int64 */
@@ -1070,7 +1269,7 @@ export interface operations {
     getLesson: {
         parameters: {
             query?: {
-                mode?: "dictation";
+                mode?: "dictation" | "shadowing";
             };
             header?: never;
             path: {
@@ -1488,6 +1687,294 @@ export interface operations {
                 };
             };
             409: components["responses"]["Conflict"];
+        };
+    };
+    getDashboard: {
+        parameters: {
+            query?: {
+                from?: string;
+                to?: string;
+                tz?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Thành công */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ProgressDashboard"];
+                };
+            };
+            400: components["responses"]["Invalid"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["Forbidden"];
+            /** @description Không tìm thấy dữ liệu */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Xung đột phiên bản hoặc mã yêu cầu */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getStudyHistory: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Thành công */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HistoryEntry"][];
+                };
+            };
+            400: components["responses"]["Invalid"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["Forbidden"];
+            /** @description Không tìm thấy dữ liệu */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Xung đột phiên bản hoặc mã yêu cầu */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getStudyNotes: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Thành công */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StudyMemo"][];
+                };
+            };
+            400: components["responses"]["Invalid"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["Forbidden"];
+            /** @description Không tìm thấy dữ liệu */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Xung đột phiên bản hoặc mã yêu cầu */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    savePlayback: {
+        parameters: {
+            query?: never;
+            header: {
+                "X-CSRF-TOKEN": components["parameters"]["csrf"];
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["StudyPlayback"];
+            };
+        };
+        responses: {
+            /** @description Thành công */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StudyPlayback"];
+                };
+            };
+            400: components["responses"]["Invalid"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["Forbidden"];
+            /** @description Không tìm thấy dữ liệu */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Xung đột phiên bản hoặc mã yêu cầu */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    saveSegmentNote: {
+        parameters: {
+            query?: never;
+            header: {
+                "X-CSRF-TOKEN": components["parameters"]["csrf"];
+            };
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["EditNote"];
+            };
+        };
+        responses: {
+            /** @description Thành công */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SavedNote"];
+                };
+            };
+            400: components["responses"]["Invalid"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["Forbidden"];
+            /** @description Không tìm thấy dữ liệu */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Xung đột phiên bản hoặc mã yêu cầu */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    recordActivity: {
+        parameters: {
+            query?: never;
+            header: {
+                "X-CSRF-TOKEN": components["parameters"]["csrf"];
+            };
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["StudyActivity"];
+            };
+        };
+        responses: {
+            /** @description Đã lưu khoảng học */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            400: components["responses"]["Invalid"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["Forbidden"];
+            /** @description Không tìm thấy dữ liệu */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Xung đột phiên bản hoặc mã yêu cầu */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    completeShadowing: {
+        parameters: {
+            query?: never;
+            header: {
+                "X-CSRF-TOKEN": components["parameters"]["csrf"];
+            };
+            path: {
+                id: string;
+                segment: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Thành công */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StudySession"];
+                };
+            };
+            400: components["responses"]["Invalid"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["Forbidden"];
+            /** @description Không tìm thấy dữ liệu */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Xung đột phiên bản hoặc mã yêu cầu */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
         };
     };
     openStudy: {

@@ -89,6 +89,77 @@ class CatalogApiTests {
         assertThat(old.get("lesson").get("revisionId").asText()).isEqualTo(start.get("revisionId"));
     }
 
+    @Test void progressIsPrivateAndDeduplicatedAcrossModesAndOverlappingTabs() throws Exception {
+        var editor=user("EDITOR");
+        var learner=user("LEARNER");
+        var other=user("LEARNER");
+        var live=publish(editor,create(editor,draft(slug())));
+        var open=new HashMap<String,Object>();
+        open.put("lessonId",live.get("lessonId").asText());
+        open.put("revisionId",live.get("revisionId").asText());
+        open.put("resume",true);
+        open.put("mode","shadowing");
+        open.put("clientKey","first");
+        var response=call(learner,"POST","/sessions",open);
+        assertThat(response.statusCode()).as(response.body()).isEqualTo(200);
+        var room=json.readTree(response.body());
+        String path="/sessions/"+room.get("sessionId").asText();
+        var segment=room.get("lines").get(0).get("segmentId").asText();
+        var mark=path+"/shadowing/"+segment;
+        assertThat(call(other,"PUT",mark,null).statusCode()).isEqualTo(404);
+        for(int i=0;i<2;i++) {
+            var done=json.readTree(call(learner,"PUT",mark,null).body());
+            assertThat(done.get("cursor").asInt()).isEqualTo(2);
+            assertThat(done.get("done").asInt()).isOne();
+            assertThat(done.get("scores")).isEmpty();
+        }
+        var setting=Map.of("speed",0.75,"mode","loop","translation",false);
+        assertThat(call(learner,"PUT","/me/playback",setting).statusCode()).isEqualTo(200);
+        assertThat(json.readTree(call(learner,"GET",path,null).body()).get("playback").get("speed").asDouble()).isEqualTo(0.75);
+        var note="/segments/"+segment+"/note";
+        var body=Map.of("version",0,"text","My own words");
+        assertThat(call(learner,"PUT",note,body).statusCode()).isEqualTo(200);
+        assertThat(call(learner,"PUT",note,body).statusCode()).isEqualTo(409);
+        assertThat(call(other,"GET","/me/notes",null).body()).doesNotContain("My own words");
+        assertThat(call(learner,"GET","/me/notes",null).body()).contains("My own words");
+        assertThat(call(learner,"PUT",note,Map.of("version",1,"text","")).statusCode()).isEqualTo(200);
+        assertThat(json.readTree(call(learner,"GET","/me/notes",null).body())).isEmpty();
+        open.put("mode","dictation");
+        assertThat(call(learner,"POST","/sessions",open).statusCode()).isEqualTo(409);
+        open.put("clientKey","second");
+        var dict=json.readTree(call(learner,"POST","/sessions",open).body());
+        assertThat(dict.get("lines")).isEmpty();
+        String dictPath="/sessions/"+dict.get("sessionId").asText();
+        var answer=Map.of("segmentId",segment,"answer","We meet at noon","revealedIndices",List.of(),"clientKey","d");
+        assertThat(call(learner,"POST",path+"/attempts",answer).statusCode()).isEqualTo(400);
+        assertThat(call(learner,"POST",dictPath+"/attempts",answer).statusCode()).isEqualTo(200);
+        var now=java.time.Instant.ofEpochMilli(System.currentTimeMillis()-1000);
+        var first=Map.of("eventId",UUID.randomUUID(),"start",now.minusSeconds(45).toString(),"end",now.minusSeconds(10).toString());
+        var second=Map.of("eventId",UUID.randomUUID(),"start",now.minusSeconds(20).toString(),"end",now.toString());
+        for(int i=0;i<2;i++) {
+            assertThat(call(learner,"POST",path+"/activity",first).statusCode()).isEqualTo(204);
+            assertThat(call(learner,"POST",dictPath+"/activity",second).statusCode()).isEqualTo(204);
+        }
+        for(String query:List.of("","?tz=UTC","?tz=America%2FNew_York")) {
+            var dashboard=call(learner,"GET","/dashboard"+query,null);
+            assertThat(dashboard.statusCode()).as(dashboard.body()).isEqualTo(200);
+            var data=json.readTree(dashboard.body());
+            assertThat(data.get("xp").asInt()).isEqualTo(20);
+            assertThat(data.get("unfinished")).hasSize(2);
+            long seconds=0;
+            for(var day:data.get("heatmap")) seconds+=day.get("activeSec").asLong();
+            assertThat(seconds).isBetween(44L,45L);
+        }
+        open.put("clientKey","restart");
+        open.put("resume",false);
+        var next=json.readTree(call(learner,"POST","/sessions",open).body());
+        assertThat(call(learner,"POST","/sessions/"+next.get("sessionId").asText()+"/attempts",answer).statusCode()).isEqualTo(200);
+        assertThat(json.readTree(call(learner,"GET","/dashboard",null).body()).get("xp").asInt()).isEqualTo(20);
+        assertThat(call(learner,"GET","/dashboard?from=2025-01-01&to=2026-12-31",null).statusCode()).isEqualTo(400);
+        assertThat(call(learner,"GET","/dashboard?tz=invalid",null).statusCode()).isEqualTo(400);
+        assertThat(json.readTree(call(other,"GET","/me/history",null).body())).isEmpty();
+    }
+
     @Test void lockedLessonsCannotStartAStudySession() throws Exception {
         var editor=user("EDITOR"); var learner=user("LEARNER");
         var d=draft(slug()); d.put("tier","PLUS");
