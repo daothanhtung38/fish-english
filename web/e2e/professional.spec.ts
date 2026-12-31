@@ -1,4 +1,5 @@
 import { test, expect, type Page } from '@playwright/test'
+import { register } from './learner'
 import { readFileSync } from 'node:fs'
 const routes = JSON.parse(readFileSync('src/features/professional/routes.json', 'utf8'))
 
@@ -13,8 +14,9 @@ test('The vocabulary grid has distinct cards, a working search, and a notebook d
   page,
   isMobile,
 }) => {
-  await open(page, routes.vocab.path)
-  const cards = page.locator('.pro-count-3 > .pro-flow')
+  await register(page)
+  await page.goto(routes.vocab.path)
+  const cards = page.locator('.lx-grid .lx-deck')
   await expect(cards).toHaveCount(9)
   const boxes = await cards.evaluateAll((items) => items.map((n) => n.getBoundingClientRect().toJSON()))
   expect(boxes.every((b) => b.width > 260)).toBe(true)
@@ -32,12 +34,13 @@ test('The vocabulary grid has distinct cards, a working search, and a notebook d
   await expect(page.getByText('aisle seat', { exact: true })).toBeVisible()
   await page.keyboard.press('Control+k')
   await expect(page).toHaveURL(/dictionary/)
-  await page.getByLabel('window', { exact: true }).fill('receipt')
+  await page.getByLabel('Từ hoặc cụm từ', { exact: true }).fill('receipt')
   await page.getByRole('button', { name: 'Tra nghĩa', exact: true }).click()
   await expect(page.getByText('Could I have a receipt, please?')).toBeVisible()
 })
 test('Game links, modal keyboard close and flashcard turns', async ({ page }) => {
-  await open(page, routes.games.path)
+  await register(page)
+  await page.goto(routes.games.path)
   await page.getByRole('link', { name: 'Gõ từ', exact: true }).click()
   await expect(page).toHaveURL(/typing-game/)
   await page.getByRole('button', { name: 'Tiếp tục', exact: true }).click()
@@ -45,6 +48,9 @@ test('Game links, modal keyboard close and flashcard turns', async ({ page }) =>
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
   await expect(page).toHaveURL(/typing-game$/)
+  await page.goto('/dictionary?q=hello')
+  await page.getByRole('button', { name: 'Lưu từ', exact: true }).click()
+  await expect(page.locator('.lx-saved')).toBeVisible()
   await page.goto(routes.flash.path)
   await page.getByRole('link', { name: 'Xem nghĩa' }).click()
   await expect(page).toHaveURL(/cards\/back/)

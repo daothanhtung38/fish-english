@@ -1,3 +1,4 @@
+import { WordLine } from '../vocabulary/DictionaryPopover'
 import { useState } from 'react'
 import { ArrowRight, Check, Lightbulb, RotateCcw, Send, Undo2 } from 'lucide-react'
 import type { Cue, Hint, Result } from '../../api/study'
@@ -88,12 +89,14 @@ export function DictationInput({ cue, hints, answer, busy, pending, edit, reveal
 
 const labels = { wrong: 'Sai', missing: 'Thiếu', extra: 'Thừa', hint: 'Gợi ý', correct: 'Đúng' }
 export function AnswerDiff({
+  pause,
   result,
   translation,
   redo,
   next,
   complete,
 }: {
+  pause: () => void
   result: Result
   translation: boolean
   redo: () => void
@@ -119,7 +122,14 @@ export function AnswerDiff({
         ))}
       </div>
       <div className="ds-solution">
-        <strong lang="en">{result.reference}</strong>
+        <strong lang="en">
+          <WordLine
+            key={result.segmentId}
+            text={result.reference}
+            segmentId={result.segmentId}
+            onLookup={pause}
+          />
+        </strong>
         {translation && <p>{result.translationVi}</p>}
       </div>
       <div className="ds-actions">

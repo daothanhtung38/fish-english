@@ -11,8 +11,8 @@ import org.springframework.stereotype.Component;
 import tools.jackson.databind.json.JsonMapper;
 import static vn.luma.models.dtos.CatalogModels.*;
 
-/** Original text and locally synthesized audio, only installed in the local profile. */
-@Component @Profile("local")
+/** Original text and locally synthesized audio, for local use and staging. */
+@Component @Profile({"local","staging"})
 public class CatalogDemoSeed implements CommandLineRunner {
     private final CatalogService catalog;
     private final CatalogRepository repository;

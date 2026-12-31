@@ -160,6 +160,87 @@ class CatalogApiTests {
         assertThat(json.readTree(call(other,"GET","/me/history",null).body())).isEmpty();
     }
 
+    @Test void vocabularyUsesOneCardPerSenseAndManyValidatedContexts() throws Exception {
+        var editor=user("EDITOR");
+        var learner=user("LEARNER");
+        var other=user("LEARNER");
+        String slug=slug();
+        var lesson=draft(slug);
+        lesson.put("segments",List.of(
+            Map.of("startMs",0,"endMs",2700,"textEn","We meet at a bank.","translationVi","Gặp ở ngân hàng.","speaker","A"),
+            Map.of("startMs",2900,"endMs",6100,"textEn","The bank is closed.","translationVi","Ngân hàng đóng cửa.","speaker","B")));
+        publish(editor,create(editor,lesson));
+        var segments=json.readTree(call(learner,"GET","/lessons/"+slug,null).body()).get("segments");
+        String first=segments.get(0).get("id").asText(),second=segments.get(1).get("id").asText();
+        var result=call(learner,"GET","/dictionary?q=Bank&contextId="+first,null);
+        assertThat(result.statusCode()).as(result.body()).isEqualTo(200);
+        var senses=json.readTree(result.body());
+        assertThat(senses).hasSize(2);
+        assertThat(senses.get(0).get("pronunciations")).hasSize(2);
+        String id=senses.get(0).get("id").asText(),another=senses.get(1).get("id").asText();
+        assertThat(call(learner,"POST","/saved-items",Map.of("senseId",id,"segmentId",first,"tokenIndex",0)).statusCode()).isEqualTo(400);
+        assertThat(json.readTree(call(learner,"GET","/saved-items",null).body())).isEmpty();
+        for(int i=0;i<2;i++){
+            var saved=call(learner,"POST","/saved-items",Map.of("senseId",id,"segmentId",first,"tokenIndex",4));
+            assertThat(saved.statusCode()).as(saved.body()).isEqualTo(200);
+            assertThat(json.readTree(saved.body()).get("contexts")).hasSize(1);
+        }
+        var both=call(learner,"POST","/saved-items",Map.of("senseId",id,"segmentId",second,"tokenIndex",1));
+        assertThat(json.readTree(both.body()).get("contexts")).hasSize(2);
+        assertThat(call(learner,"POST","/saved-items",Map.of("senseId",another)).statusCode()).isEqualTo(200);
+        assertThat(json.readTree(call(learner,"GET","/saved-items",null).body())).hasSize(2);
+        assertThat(json.readTree(call(other,"GET","/saved-items",null).body())).isEmpty();
+        assertThat(json.readTree(call(learner,"GET","/dashboard",null).body()).get("due")).hasSize(2);
+        var publicDeck=Map.of("title","Banks","visibility","COMMUNITY","level","A2","senseIds",List.of(id,another));
+        var created=call(learner,"POST","/decks",publicDeck);
+        assertThat(created.statusCode()).as(created.body()).isEqualTo(200);
+        var path="/decks/"+json.readTree(created.body()).get("deck").get("slug").asText();
+        assertThat(call(other,"GET",path,null).body()).contains("Banks").doesNotContain("closed",second);
+        for (int i=0;i<2;i++) assertThat(call(other,"POST",path+"/save",null).statusCode()).isEqualTo(200);
+        assertThat(json.readTree(call(other,"GET","/reviews/due?limit=1",null).body()).get("total").asInt()).isEqualTo(2);
+    }
+
+    @Test void reviewRatingIsAtomicAndIdempotentAndPrivateWordsStayPrivate() throws Exception {
+        var learner=user("LEARNER");
+        var other=user("LEARNER");
+        var input=Map.of("lemma","privatephrase","gloss","Nghĩa riêng","example","Only visible to me.");
+        var badContext=new HashMap<String,Object>(input);
+        badContext.put("segmentId",UUID.randomUUID());
+        badContext.put("tokenIndex",0);
+        assertThat(call(learner,"POST","/saved-items/manual",badContext).statusCode()).isEqualTo(404);
+        assertThat(json.readTree(call(learner,"GET","/dictionary?q=privatephrase",null).body())).isEmpty();
+        var saved=call(learner,"POST","/saved-items/manual",input);
+        assertThat(saved.statusCode()).as(saved.body()).isEqualTo(200);
+        var card=json.readTree(saved.body());
+        String sense=card.get("sense").get("id").asText(),id=card.get("id").asText();
+        assertThat(json.readTree(call(other,"GET","/dictionary?q=privatephrase",null).body())).isEmpty();
+        assertThat(call(other,"POST","/saved-items",Map.of("senseId",sense)).statusCode()).isEqualTo(404);
+        var deck=new HashMap<String,Object>(Map.of("title","Private","visibility","COMMUNITY","level","A1","senseIds",List.of(sense)));
+        assertThat(call(learner,"POST","/decks",deck).statusCode()).isEqualTo(400);
+        deck.put("visibility","PRIVATE");
+        var mine=json.readTree(call(learner,"POST","/decks",deck).body()).get("deck").get("slug").asText();
+        assertThat(call(other,"GET","/decks/"+mine,null).statusCode()).isEqualTo(404);
+        var extra=new HashMap<String,Object>(input);
+        extra.put("deckSlug",mine);
+        extra.put("lemma","secondphrase");
+        assertThat(call(learner,"POST","/saved-items/manual",extra).statusCode()).isEqualTo(200);
+        var rating=Map.of("version",0,"rating","NORMAL","clientKey","device-one");
+        var competing=Map.of("version",0,"rating","EASY","clientKey","device-two");
+        String url="/reviews/"+id+"/rate";
+        assertThat(call(other,"POST",url,rating).statusCode()).isEqualTo(404);
+        try(var pool=java.util.concurrent.Executors.newFixedThreadPool(2)) {
+            var a=pool.submit(()->call(learner,"POST",url,rating));
+            var b=pool.submit(()->call(learner,"POST",url,competing));
+            var one=a.get(); var two=b.get();
+            assertThat(List.of(one.statusCode(),two.statusCode())).containsExactlyInAnyOrder(200,409);
+            boolean won=one.statusCode()==200;
+            assertThat(call(learner,"POST",url,won?rating:competing).body()).isEqualTo(won?one.body():two.body());
+        }
+        assertThat(db.queryForObject("SELECT COUNT(*) FROM review_event WHERE card_id=?",Integer.class,UUID.fromString(id))).isOne();
+        assertThat(db.queryForObject("SELECT version FROM review_card WHERE id=?",Long.class,UUID.fromString(id))).isOne();
+        assertThat(json.readTree(call(learner,"GET","/dashboard",null).body()).get("due")).hasSize(1);
+    }
+
     @Test void lockedLessonsCannotStartAStudySession() throws Exception {
         var editor=user("EDITOR"); var learner=user("LEARNER");
         var d=draft(slug()); d.put("tier","PLUS");

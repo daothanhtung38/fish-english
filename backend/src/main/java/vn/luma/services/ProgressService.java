@@ -11,6 +11,7 @@ import vn.luma.models.dtos.ProgressModels.*;
 import vn.luma.repositories.ProgressRepository;
 import vn.luma.repositories.ProgressRepository.Span;
 import vn.luma.repositories.StudyRepository;
+import vn.luma.repositories.ReviewRepository;
 import vn.luma.services.StudyService.Actor;
 
 @Service
@@ -20,7 +21,13 @@ public class ProgressService {
     private final ProgressRepository progress;
     private final StudyRepository study;
 
-    public ProgressService(ProgressRepository progress, StudyRepository study) {
+    private final ReviewRepository reviews;
+    private final ReviewScheduler scheduler;
+
+    public ProgressService(ProgressRepository progress, StudyRepository study,
+                           ReviewRepository reviews, ReviewScheduler scheduler) {
+        this.reviews=reviews;
+        this.scheduler=scheduler;
         this.progress=progress;
         this.study=study;
     }
@@ -112,6 +119,6 @@ public class ProgressService {
         var unfinished=entries.stream().filter(e->e.latest() && e.done()<e.total()).toList();
         return new Dashboard(today,zone.getId(),prefs.goal(),totals.getOrDefault(today,0L)/1000,streak,
                 completed.values().stream().mapToInt(Integer::intValue).sum()*XP_PER_SEGMENT,heatmap,
-                unfinished,entries.stream().limit(10).toList(),List.of());
+                unfinished,entries.stream().limit(10).toList(),reviews.dueIds(user,scheduler.now()));
     }
 }

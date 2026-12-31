@@ -19,7 +19,7 @@ public final class IdentityModels {
             String goal, int dailyMinutes, boolean onboardingCompleted, long version) {}
 
     public record Me(
-            UUID id, String displayName, String email,
+            UUID id, String displayName, String email, boolean emailVerified,
             List<String> roles, Preferences preferences) {}
 
     public record Patch(

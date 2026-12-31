@@ -102,4 +102,91 @@ class ApiFlowTests {
             assertThat(request(c,"GET","/admin/status",null,null).statusCode()).isEqualTo(role.equals("ADMIN")?200:403);
         }
     }
+
+    private String localMail(String recipient,String subject) throws Exception {
+        var directory=java.nio.file.Path.of("target","test-outbox");
+        for(int attempt=0;attempt<80;attempt++) {
+            try(var files=java.nio.file.Files.list(directory)) {
+                for(var file:files.toList()) {
+                    String text=java.nio.file.Files.readString(file);
+                    if(text.startsWith("To: "+recipient+"\n") && text.contains(subject)) return text;
+                }
+            }
+            Thread.sleep(50);
+        }
+        throw new AssertionError("Missing test mail");
+    }
+
+    @Test void confirmEmailThenRecoverAccountOnceAndRevokeSessions() throws Exception {
+        String email=email(); var client=browser(); var alt=browser();
+        register(client,email);login(client,email);login(alt,email);
+        assertThat(me(client).get("emailVerified").asBoolean()).isFalse();
+        var matcher=java.util.regex.Pattern.compile("là ([0-9]{6})").matcher(localMail(email,"Xác minh"));
+        assertThat(matcher.find()).isTrue();
+        var code=json.writeValueAsString(Map.of("code",matcher.group(1)));
+        assertThat(request(client,"POST","/auth/resend",null,csrf(client)).statusCode()).isEqualTo(429);
+        assertThat(request(client,"POST","/auth/verify",code,csrf(client)).statusCode()).isEqualTo(204);
+        assertThat(me(alt).get("emailVerified").asBoolean()).isTrue();
+        assertThat(request(client,"POST","/auth/verify",code,csrf(client)).statusCode()).isEqualTo(400);
+
+        var guest=browser();
+        for(String address:List.of(email,email())) {
+            var res=request(guest,"POST","/auth/forgot-password",json.writeValueAsString(Map.of("email",address)),csrf(guest));
+            assertThat(res.statusCode()).isEqualTo(202);
+            assertThat(res.body()).isEmpty();
+        }
+        var token=localMail(email,"Đặt lại").split("#")[1].strip();
+        var body=json.writeValueAsString(Map.of("token",token,"password","NewPassword!0123"));
+        assertThat(request(guest,"POST","/auth/reset-password",body,csrf(guest)).statusCode()).isEqualTo(204);
+        assertThat(request(guest,"POST","/auth/reset-password",body,csrf(guest)).statusCode()).isEqualTo(400);
+        for(var old:List.of(client,alt)) assertThat(request(old,"GET","/me",null,null).statusCode()).isEqualTo(401);
+        assertThat(request(guest,"POST","/auth/login","email="+email+"&password="+password,csrf(guest)).statusCode()).isEqualTo(401);
+        assertThat(request(guest,"POST","/auth/login","email="+email+"&password=NewPassword!0123",csrf(guest)).statusCode()).isEqualTo(200);
+    }
+
+    @Test void lockExpiredCodesAndLimitRepeatedLogin() throws Exception {
+        String email=email();var c=browser();register(c,email);login(c,email);
+        var proof=java.util.regex.Pattern.compile("là ([0-9]{6})").matcher(localMail(email,"Xác minh"));
+        assertThat(proof.find()).isTrue();
+        String wrong=proof.group(1).equals("000000")?"000001":"000000";
+        for(int i=0;i<6;i++)
+            assertThat(request(c,"POST","/auth/verify",json.writeValueAsString(Map.of("code",i<5?wrong:proof.group(1))),csrf(c)).statusCode()).isEqualTo(400);
+        assertThat(me(c).get("emailVerified").asBoolean()).isFalse();
+        var guest=browser();String t=csrf(guest);
+        for(int i=0;i<9;i++)
+            assertThat(request(guest,"POST","/auth/login","email="+email+"&password=incorrect",t).statusCode()).isEqualTo(i<8?401:429);
+    }
+
+    @Test void pilotReportsAndReviewsRespectAccountBoundaries() throws Exception {
+        var a=browser(); var b=browser();String first=email(),other=email();
+        register(a,first);login(a,first);register(b,other);login(b,other);
+        assertThat(request(a,"POST","/me/guide-completed",null,csrf(a)).statusCode()).isEqualTo(204);
+        assertThat(request(a,"POST","/me/recorded",null,csrf(a)).statusCode()).isEqualTo(204);
+        var path=request(a,"GET","/learning-path",null,null);
+        assertThat(path.statusCode()).as(path.body()).isEqualTo(200);
+        assertThat(json.readTree(path.body()).get("recorded").asBoolean()).isTrue();
+        assertThat(json.readTree(request(b,"GET","/learning-path",null,null).body()).get("guideClosed").asBoolean()).isFalse();
+        String secret=UUID.randomUUID().toString();
+        var review=json.writeValueAsString(Map.of("body",secret,"stars",4));
+        var sent=request(a,"POST","/feedback",review,csrf(a));
+        assertThat(sent.statusCode()).as(sent.body()).isEqualTo(201);
+        assertThat(request(a,"GET","/feedback",null,null).body()).contains(secret);
+        assertThat(request(b,"GET","/feedback",null,null).body()).doesNotContain(secret);
+        var publicReview=json.writeValueAsString(Map.of("body","nice pilot","stars",5,"shared",true));
+        assertThat(request(a,"POST","/feedback",publicReview,csrf(a)).statusCode()).isEqualTo(201);
+        assertThat(request(b,"GET","/feedback",null,null).body()).contains("nice pilot").doesNotContain(first);
+        assertThat(request(a,"GET","/admin/pilot",null,null).statusCode()).isEqualTo(403);
+        var guest=browser();
+        var contact=json.writeValueAsString(Map.of("email",first,"category","BUG","body","Need help"));
+        assertThat(request(guest,"POST","/contact",contact,csrf(guest)).statusCode()).isEqualTo(201);
+        String staff=email();identities.create(new IdentityModels.Registration("Admin",staff,password),"ADMIN",true);
+        login(guest,staff);
+        var data=request(guest,"GET","/admin/pilot",null,null);
+        assertThat(data.statusCode()).as(data.body()).isEqualTo(200);
+        assertThat(data.body()).contains(secret,"Need help");
+        assertThat(json.readTree(data.body()).get("funnel").toString()).contains("COMPLETED").doesNotContain(first,secret,"Need help");
+        assertThat(request(a,"POST","/me/revoke-sessions",null,csrf(a)).statusCode()).isEqualTo(204);
+        assertThat(request(a,"GET","/me",null,null).statusCode()).isEqualTo(401);
+        assertThat(me(b).get("email").asText()).isEqualTo(other);
+    }
 }

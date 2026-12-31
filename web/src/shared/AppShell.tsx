@@ -80,11 +80,14 @@ export function AppShell() {
   const { user, logout } = useAuth(),
     nav = useNavigate()
   const { pathname } = useLocation()
-  const current = pathname.startsWith('/lessons/shadowing/')
-    ? 'shadow'
-    : pathname.startsWith('/lessons/dictation/')
-      ? 'listen'
-      : screens[routeFor(pathname) || '']?.active
+  const current =
+    pathname.startsWith('/vocabulary/') && !routeFor(pathname)
+      ? 'vocab'
+      : pathname.startsWith('/lessons/shadowing/')
+        ? 'shadow'
+        : pathname.startsWith('/lessons/dictation/')
+          ? 'listen'
+          : screens[routeFor(pathname) || '']?.active
   useEffect(() => {
     function keys(e: KeyboardEvent) {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
@@ -156,7 +159,9 @@ export function AppShell() {
                   }
                   onClick={() => setOpen(false)}
                 >
-                  <NavigationContents item={item} />
+                  <NavigationContents
+                    item={item.marker ? { ...item, marker: !!progress?.due.length } : item}
+                  />
                 </NavLink>
               ))}
             </div>

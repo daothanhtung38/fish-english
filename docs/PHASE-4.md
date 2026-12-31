@@ -18,7 +18,7 @@ Flyway V6 giữ lại các phiên nghe chép của V5. Khóa của segment_compl
 
 Mỗi khoảng hoạt động có UUID, thời điểm bắt đầu và kết thúc UTC. Trình duyệt ghi nhận khi tab hiển thị và đang nghe, thu, nghe lại hoặc gõ câu trả lời, ghi chú. Gửi theo đợt khoảng 10 giây, khi dừng và khi ẩn tab. Phiên bị ngắt mạng hoặc tắt đột ngột có thể mất khoảng chưa gửi. Máy chủ nhận khoảng tối đa 60 giây trong 24 giờ gần đây, gộp phần trùng trước khi tính giây và tách tại nửa đêm địa phương. Khi đổi múi giờ, số liệu được tính lại từ thời điểm gốc. Một ngày có ít nhất một giây hoạt động hoặc một câu mới hoàn thành được tính cho chuỗi. Mốc đạt mục tiêu chỉ ghi một lần trong ngày.
 
-Các bài có nhãn Mẫu ở /practice chỉ là minh họa cục bộ. Danh sách việc đến hạn hiện rỗng cho đến khi có dữ liệu ôn tập. Bản ghi âm không được tải lên máy chủ. Để ghi âm hãy dùng localhost, 127.0.0.1 hoặc HTTPS.
+Các bài có nhãn Mẫu ở /practice chỉ là minh họa cục bộ. Từ [giai đoạn 5](PHASE-5.md), danh sách đến hạn hiển thị các thẻ từ vựng cần ôn. Bản ghi âm không được tải lên máy chủ. Để ghi âm hãy dùng localhost, 127.0.0.1 hoặc HTTPS.
 
 ## API
 

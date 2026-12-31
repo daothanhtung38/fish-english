@@ -325,6 +325,7 @@ function Practice({
               />
             ) : result ? (
               <AnswerDiff
+                pause={player.pause}
                 result={result}
                 translation={settings.translation}
                 redo={redo}

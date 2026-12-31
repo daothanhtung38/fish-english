@@ -1,3 +1,4 @@
+import { WordLine } from '../vocabulary/DictionaryPopover'
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
@@ -16,7 +17,13 @@ import { catalogApi, duration } from '../../api/catalog'
 import type { Media, Segment } from '../../api/catalog'
 import { useAuth } from '../auth'
 
-export function LearningContent({ media, segments }: { media: Media; segments: Segment[] }) {
+export function LearningContent({
+  media,
+  segments,
+}: {
+  media: Media
+  segments: (Segment & { id?: string })[]
+}) {
   const [translation, setTranslation] = useState(true),
     [mediaError, setMediaError] = useState('')
   function sourceFailed() {
@@ -111,7 +118,7 @@ export function LearningContent({ media, segments }: { media: Media; segments: S
                   {duration(s.startMs)} – {duration(s.endMs)}
                   {s.speaker ? ' · ' + s.speaker : ''}
                 </small>
-                <p>{s.textEn}</p>
+                <p lang="en">{s.id ? <WordLine text={s.textEn} segmentId={s.id} /> : s.textEn}</p>
                 {translation && <p className="translation">{s.translationVi || 'Chưa có bản dịch.'}</p>}
               </div>
             </div>

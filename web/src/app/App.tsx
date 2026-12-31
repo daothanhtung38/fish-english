@@ -15,6 +15,7 @@ import { SampleProvider } from '../features/professional/Session'
 import { Professional, DialogOutlet } from '../features/professional/Professional'
 
 const AuthPage = lazy(() => import('../features/AuthPages').then((module) => ({ default: module.AuthPage })))
+const Vocabulary = lazy(() => import('../features/vocabulary/Vocabulary'))
 const ProgressPage = lazy(() => import('../features/study/ProgressPage'))
 const StudyRoom = lazy(() => import('../features/study/StudyRoom'))
 function screenRoutes(kind: string) {
@@ -22,7 +23,23 @@ function screenRoutes(kind: string) {
     .filter(
       ([id, s]) =>
         s.kind === kind &&
-        !['topic', 'listenActive', 'check', 'result', 'speak', 'progress', 'history'].includes(id),
+        ![
+          'topic',
+          'listenActive',
+          'check',
+          'result',
+          'speak',
+          'progress',
+          'history',
+          'vocab',
+          'deck',
+          'notebook',
+          'decks',
+          'dict',
+          'review',
+          'flash',
+          'back',
+        ].includes(id),
     )
     .map(([id, s]) => <Route key={id} path={s.path} element={<Professional id={id} />} />)
 }
@@ -38,7 +55,8 @@ function Workspace() {
           ? 'Ghi chú cá nhân'
           : pathname.startsWith('/lessons/dictation/')
             ? 'Phòng nghe chép'
-            : screens[routeFor(pathname) || '']?.title || 'Học tiếng Anh') + ' · Fish English'
+            : screens[routeFor(pathname) || '']?.title ||
+              (pathname.startsWith('/vocabulary/') ? 'Bộ thẻ' : 'Học tiếng Anh')) + ' · Fish English'
     window.scrollTo(0, 0)
   }, [pathname])
   return (
@@ -52,11 +70,14 @@ function Workspace() {
       >
         <Outlet />
       </Suspense>
-      {panel && !pathname.startsWith('/lessons/dictation/') && user?.preferences.onboardingCompleted && (
-        <Suspense fallback={null}>
-          <DialogOutlet />
-        </Suspense>
-      )}
+      {panel &&
+        panel !== 'newWord' &&
+        !pathname.startsWith('/lessons/dictation/') &&
+        user?.preferences.onboardingCompleted && (
+          <Suspense fallback={null}>
+            <DialogOutlet />
+          </Suspense>
+        )}
     </SampleProvider>
   )
 }
@@ -132,6 +153,13 @@ export function App() {
                 {screenRoutes('exam')}
                 <Route element={<AppShell />}>
                   {screenRoutes('study')}
+                  <Route path="/vocabulary" element={<Vocabulary />} />
+                  <Route path="/vocabulary/community" element={<Vocabulary />} />
+                  <Route path="/vocabulary/:slug" element={<Vocabulary />} />
+                  <Route path="/my-vocabulary" element={<Vocabulary />} />
+                  <Route path="/dictionary" element={<Vocabulary />} />
+                  <Route path="/review" element={<Vocabulary />} />
+                  <Route path="/review/cards/*" element={<Vocabulary />} />
                   <Route path="/dashboard" element={<Dashboard />} />
                   <Route path="/profile" element={<SettingsPage key="profile" profile />} />
                   <Route path="/settings" element={<SettingsPage key="settings" />} />

@@ -1,6 +1,15 @@
 import { Link } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
-import { ArrowRight, CalendarDays, Check, ChevronRight, Headphones, Play, Target } from 'lucide-react'
+import {
+  ArrowRight,
+  BookOpen,
+  CalendarDays,
+  Check,
+  ChevronRight,
+  Headphones,
+  Play,
+  Target,
+} from 'lucide-react'
 import { useAuth } from './auth'
 import { catalogApi, type LessonCardData } from '../api/catalog'
 import type { HistoryEntry, DashboardData } from '../api/study'
@@ -207,6 +216,17 @@ export function Dashboard() {
         <p role="alert" className="error-box">
           Chưa tải được tiến độ. <button onClick={() => void progress.refetch()}>Thử lại</button>
         </p>
+      )}
+      {!!progress.data?.due.length && (
+        <Link to="/review/cards" className="home-due">
+          <span>
+            <BookOpen size={20} />
+            {progress.data.due.length} thẻ từ đến hạn
+          </span>
+          <span>
+            Ôn ngay <ArrowRight size={16} />
+          </span>
+        </Link>
       )}
       <SkillShortcuts ielts={goal === 'IELTS'} />
       <LessonShelf catalog={catalog} level={cefr} featuredId={featured?.id} />

@@ -15,7 +15,10 @@ import java.util.Map;
 public class IdentityController {
     private final IdentityService service;
 
-    public IdentityController(IdentityService service) {
+    private final vn.luma.services.AccountRecovery recovery;
+
+    public IdentityController(IdentityService service,vn.luma.services.AccountRecovery recovery) {
+        this.recovery=recovery;
         this.service = service;
     }
 
@@ -27,7 +30,13 @@ public class IdentityController {
     @PostMapping("/auth/register")
     @ResponseStatus(HttpStatus.CREATED)
     public IdentityModels.Me register(@Valid @RequestBody IdentityModels.Registration registration) {
-        return service.register(registration);
+        var learner=service.register(registration);
+        try { recovery.issue(learner.email(),false); }
+        catch (vn.luma.exceptions.ApiException unavailable) {
+            // Account creation committed. A mail outage must not strand the new learner.
+            org.slf4j.LoggerFactory.getLogger(IdentityController.class).warn("PILOT_ALERT verification_pending");
+        }
+        return learner;
     }
 
     @GetMapping("/me")

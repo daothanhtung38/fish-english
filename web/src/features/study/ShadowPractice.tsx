@@ -1,3 +1,4 @@
+import { WordLine } from '../vocabulary/DictionaryPopover'
 import { useEffect, useRef, useState } from 'react'
 import { Check, Headphones, Mic, Square, Play, Pause, ShieldCheck, RotateCcw } from 'lucide-react'
 import type { Session } from '../../api/study'
@@ -196,7 +197,18 @@ export function ShadowPractice({
           </span>
         )}
       </div>
-      <h2 lang="en">{line.textEn}</h2>
+      <h2 lang="en">
+        <WordLine
+          key={id}
+          text={line.textEn}
+          segmentId={id}
+          onLookup={() => {
+            player.pause()
+            audio.current?.pause()
+            capture.current?.stop()
+          }}
+        />
+      </h2>
       {translate && <p>{line.translationVi}</p>}
       <div className="sh-controls">
         <button

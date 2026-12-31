@@ -1,6 +1,6 @@
-# Fish English · Giai đoạn 1–4
+# Fish English · Giai đoạn 1–5
 
-Dự án Java và React tại `D:\luma`. Hướng dẫn theo từng giai đoạn gồm [tài khoản](docs/PHASE-1.md), [thư viện và biên tập](docs/PHASE-2.md), [nghe chép](docs/PHASE-3.md) và [học tiếp, tiến bộ và Shadowing](docs/PHASE-4.md).
+Dự án Java và React tại `D:\luma`. Hướng dẫn theo từng giai đoạn gồm [tài khoản](docs/PHASE-1.md), [thư viện và biên tập](docs/PHASE-2.md), [nghe chép](docs/PHASE-3.md), [học tiếp, tiến bộ và Shadowing](docs/PHASE-4.md) và [từ điển, sổ tay và ôn tập](docs/PHASE-5.md).
 
 ## Đã triển khai
 
@@ -24,7 +24,10 @@ Dự án Java và React tại `D:\luma`. Hướng dẫn theo từng giai đoạn
 - Trang chủ lấy bài dở từ tài khoản. Trang Tiến bộ có biểu đồ 7 ngày và lịch 12 tuần. Lịch sử và ghi chú riêng hỗ trợ tìm kiếm.
 - Shadowing dùng chung trình phát theo câu. Bản thu chỉ nằm trong bộ nhớ tab và được giải phóng khi rời phòng.
 
-Các màn minh họa ngoài phạm vi bốn giai đoạn và thẻ có nhãn Mẫu dùng dữ liệu cục bộ.
+- Tra từ trong bài, lưu theo nghĩa và xem lại nhiều câu gốc trong sổ tay. Tạo bộ riêng hoặc chia sẻ các nghĩa công khai với cộng đồng.
+- Trang chủ hiển thị thẻ đến hạn. Flashcard có ba mức đánh giá, đồng bộ lịch giữa các thiết bị và hỗ trợ ôn trên điện thoại.
+
+Các màn minh họa ngoài phạm vi năm giai đoạn và thẻ có nhãn Mẫu dùng dữ liệu cục bộ.
 
 ## Chạy bằng Docker Desktop
 

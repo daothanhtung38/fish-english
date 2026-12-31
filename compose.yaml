@@ -26,10 +26,13 @@ services:
     environment:
       SPRING_PROFILES_ACTIVE: local,postgres
       SERVER_ADDRESS: 0.0.0.0
+      LUMA_TEST_OUTBOX: /var/mail/fish
       DATABASE_URL: jdbc:postgresql://db:5432/${POSTGRES_DB:-luma}
       POSTGRES_USER: ${POSTGRES_USER:-luma}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run Start-LumaDocker.ps1 to create .env}
       LUMA_DEMO_PASSWORD: ${LUMA_DEMO_PASSWORD:-LumaDemo!2026}
+    volumes:
+      - ./.run/mail:/var/mail/fish
     ports:
       - "127.0.0.1:8080:8080"
     depends_on:

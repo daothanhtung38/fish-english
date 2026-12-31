@@ -14,7 +14,7 @@ public final class IdentityMapper {
     public static Me toMe(Identity identity, Preference preference) {
         Learner learner = identity.getLearner();
         return new Me(
-                learner.getId(), learner.getDisplayName(), identity.getSubject(),
+                learner.getId(), learner.getDisplayName(), identity.getSubject(), identity.isEmailVerified(),
                 List.of(learner.getRole()),
                 new Preferences(
                         preference.getLocale(), preference.getTranslationLocale(),

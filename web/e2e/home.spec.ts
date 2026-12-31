@@ -1,6 +1,12 @@
 import { expect, test } from '@playwright/test'
 
-test.beforeEach(async ({ page }) => {
+import { register } from './learner'
+test.beforeEach(async ({ page }, info) => {
+  if (info.title.startsWith('Home filters')) {
+    await register(page)
+    await expect(page.locator('.fish-home .catalog-card')).toHaveCount(4)
+    return
+  }
   await page.goto('/dashboard')
   await page.getByLabel('Email', { exact: true }).fill('demo@luma.local')
   await page.getByLabel('Mật khẩu', { exact: true }).fill(process.env.LUMA_DEMO_PASSWORD || 'LumaDemo!2026')
@@ -41,7 +47,7 @@ test('Home navigation, daily goal, active lesson, and shortcuts', async ({ page,
   await expect(page).toHaveURL(/\/vocab-battle$/)
 })
 
-test('Home filters by CEFR and bookmarks, then adds a word to the session notebook', async ({ page }) => {
+test('Home filters by CEFR and bookmarks, then adds a word to the account notebook', async ({ page }) => {
   const buttons = page.getByRole('group', { name: 'Lọc bài học' })
   const level = buttons.getByRole('button', { name: /^Trình độ/ })
   const cefr = (await level.innerText()).split(' ').at(-1)!
@@ -69,7 +75,7 @@ test('Home filters by CEFR and bookmarks, then adds a word to the session notebo
   await page.getByRole('button', { name: 'Thêm vào sổ tay' }).click()
   await page.getByRole('link', { name: /Mở sổ tay/ }).click()
   await expect(page).toHaveURL(/\/my-vocabulary$/)
-  await expect(page.locator('.word-table').getByText(first, { exact: true })).toBeVisible()
+  await expect(page.getByTestId('saved-words').getByText(first, { exact: true })).toBeVisible()
 })
 
 test('Home previews one lesson at a time and pages through recommendations', async ({ page }) => {
