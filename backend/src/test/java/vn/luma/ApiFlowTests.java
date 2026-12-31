@@ -189,4 +189,19 @@ class ApiFlowTests {
         assertThat(request(a,"GET","/me",null,null).statusCode()).isEqualTo(401);
         assertThat(me(b).get("email").asText()).isEqualTo(other);
     }
+
+    @Test void proofIsBoundToOneAccountAndExpires() throws Exception {
+        var owner=browser();var other=browser();String email=email(),second=email();
+        register(owner,email);register(other,second);login(owner,email);login(other,second);
+        var code=java.util.regex.Pattern.compile("là ([0-9]{6})").matcher(localMail(email,"Xác minh"));
+        assertThat(code.find()).isTrue();
+        String body=json.writeValueAsString(Map.of("code",code.group(1)));
+        // Remove the second challenge to test binding independently of a possible random code collision.
+        jdbc.update("DELETE FROM account_challenge WHERE learner_id IN (SELECT learner_id FROM identity WHERE subject=?)",second);
+        assertThat(request(other,"POST","/auth/verify",body,csrf(other)).statusCode()).isEqualTo(400);
+        jdbc.update("UPDATE account_challenge SET expires_at=? WHERE learner_id IN (SELECT learner_id FROM identity WHERE subject=?)",
+                java.sql.Timestamp.from(java.time.Instant.now().minusSeconds(60)),email);
+        assertThat(request(owner,"POST","/auth/verify",body,csrf(owner)).statusCode()).isEqualTo(400);
+        for(var c:List.of(owner,other)) assertThat(me(c).get("emailVerified").asBoolean()).isFalse();
+    }
 }

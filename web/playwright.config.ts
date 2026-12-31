@@ -1,10 +1,16 @@
 import { defineConfig, devices } from '@playwright/test'
+const staging = process.env.TEST_STAGING === '1'
 export default defineConfig({
   testDir: './e2e',
   fullyParallel: false,
   retries: process.env.CI ? 1 : 0,
   reporter: [['list'], ['html', { open: 'never' }]],
-  use: { baseURL: 'http://127.0.0.1:5173', trace: 'retain-on-failure', screenshot: 'only-on-failure' },
+  use: {
+    baseURL: staging ? 'https://localhost:5443' : 'http://127.0.0.1:5173',
+    ignoreHTTPSErrors: staging,
+    trace: 'retain-on-failure',
+    screenshot: 'only-on-failure',
+  },
   projects: [
     {
       name: 'desktop',
@@ -23,5 +29,7 @@ export default defineConfig({
       },
     },
   ],
-  webServer: { command: 'npm run dev', url: 'http://127.0.0.1:5173', reuseExistingServer: !process.env.CI },
+  webServer: staging
+    ? undefined
+    : { command: 'npm run dev', url: 'http://127.0.0.1:5173', reuseExistingServer: !process.env.CI },
 })

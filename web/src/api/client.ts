@@ -17,6 +17,7 @@ export function clearCsrf() {
 
 async function getCsrf() {
   if (!csrf) {
+    if (!navigator.onLine) throw new ApiError(0, { message: 'Mất kết nối. Hãy thử lại khi có mạng.' })
     const res = await fetch('/api/v1/auth/csrf', { credentials: 'same-origin', cache: 'no-store' })
     if (!res.ok) throw new ApiError(res.status, { message: 'Không thể tạo phiên. Vui lòng thử lại.' })
     csrf = await res.json()
@@ -45,5 +46,10 @@ export async function api<T>(path: string, init: RequestInit = {}): Promise<T> {
     if (res.status === 403) clearCsrf()
     throw new ApiError(res.status, body)
   }
-  return res.status === 204 ? (undefined as T) : res.json()
+  if (res.status === 204) return undefined as T
+  if (res.status === 202) {
+    const body = await res.text()
+    return body ? JSON.parse(body) : (undefined as T)
+  }
+  return res.json()
 }

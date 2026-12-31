@@ -129,6 +129,11 @@ export function AuthPage({ mode }: { mode: 'login' | 'register' }) {
               <ArrowRight size={17} />
             </button>
           </form>
+          {!registering && (
+            <p className="auth-switch">
+              <Link to="/forgot-password">Quên mật khẩu?</Link>
+            </p>
+          )}
           <p className="auth-switch">
             {registering ? 'Đã có tài khoản?' : 'Chưa có tài khoản?'}{' '}
             <Link to={registering ? '/login' : '/register'} state={{ from }}>
@@ -164,7 +169,7 @@ export function AuthPage({ mode }: { mode: 'login' | 'register' }) {
           <div>
             <CirclePlay size={40} />
             <SoundBars count={58} />
-            <span>06:20</span>
+            <span>00:06</span>
           </div>
         </Link>
       </aside>

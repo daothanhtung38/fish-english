@@ -1,0 +1,82 @@
+name: luma-staging
+services:
+  db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: pilot
+      POSTGRES_DB: pilot
+      POSTGRES_PASSWORD: ${PILOT_DB_PASSWORD:?Use scripts/Pilot.ps1}
+    volumes:
+      - data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pilot -d pilot"]
+      interval: 3s
+      timeout: 4s
+      retries: 20
+  api:
+    image: luma-api:local
+    restart: unless-stopped
+    environment:
+      SPRING_PROFILES_ACTIVE: staging,postgres
+      DATABASE_URL: jdbc:postgresql://db:5432/pilot
+      POSTGRES_USER: pilot
+      POSTGRES_PASSWORD: ${PILOT_DB_PASSWORD}
+      SERVER_SERVLET_SESSION_COOKIE_NAME: FISH_PILOT
+      SERVER_SERVLET_SESSION_COOKIE_SECURE: "true"
+      SERVER_FORWARD_HEADERS_STRATEGY: framework
+      LUMA_WEB_ORIGIN: https://localhost:${PILOT_PORT:-5443}
+      LUMA_TEST_OUTBOX: /app/outbox
+      LUMA_MEDIA_DIR: /app/media
+      LUMA_MAIL_URL: ${LUMA_MAIL_URL:-}
+      LUMA_MAIL_KEY: ${LUMA_MAIL_KEY:-}
+      LUMA_MAIL_FROM: ${LUMA_MAIL_FROM:-}
+    volumes:
+      - ./${PILOT_ROOT:-.run/staging}/media:/app/media:ro
+      - ./${PILOT_ROOT:-.run/staging}/mail:/app/outbox
+    depends_on:
+      db: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD","wget","-q","-O","/dev/null","http://127.0.0.1:8080/actuator/health"]
+      interval: 4s
+      timeout: 5s
+      retries: 24
+  web:
+    image: luma-web:local
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${PILOT_PORT:-5443}:443"
+    volumes:
+      - ./scripts/staging.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./.run/staging/tls:/etc/fish:ro
+      - ./${PILOT_ROOT:-.run/staging}/alerts:/var/log/fish
+    depends_on:
+      api: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD","wget","--no-check-certificate","-q","-O","/dev/null","https://127.0.0.1/actuator/health"]
+      interval: 6s
+      timeout: 5s
+      retries: 12
+  monitor:
+    image: nginx:stable-alpine
+    restart: unless-stopped
+    depends_on:
+      api: { condition: service_started }
+    volumes:
+      - ./${PILOT_ROOT:-.run/staging}/alerts:/alerts
+    entrypoint: ["/bin/sh","-c"]
+    command:
+      - |
+        state=starting
+        sleep 30
+        while true; do
+          now=healthy
+          wget -q -T 4 -O /dev/null http://api:8080/actuator/health || now=API_DOWN
+          if [ "$$now" != "$$state" ]; then
+            echo "$$(date -u) $$now" | tee -a /alerts/health.log
+            state=$$now
+          fi
+          sleep 15
+        done
+volumes:
+  data:

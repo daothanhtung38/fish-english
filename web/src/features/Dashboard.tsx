@@ -1,3 +1,4 @@
+import { FirstGuide } from './pilot/Path'
 import { Link } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
 import {
@@ -178,7 +179,7 @@ function Welcome({
 
 export function Dashboard() {
   const { user } = useAuth()
-  const { dailyMinutes, timezone, cefr, goal } = user!.preferences
+  const { dailyMinutes, timezone, cefr } = user!.preferences
   const progress = useDashboard()
   const catalog = useQuery({
     queryKey: ['catalog', 'dashboard'],
@@ -228,7 +229,8 @@ export function Dashboard() {
           </span>
         </Link>
       )}
-      <SkillShortcuts ielts={goal === 'IELTS'} />
+      <FirstGuide />
+      <SkillShortcuts />
       <LessonShelf catalog={catalog} level={cefr} featuredId={featured?.id} />
       <WordPractice day={Number(format('en-US', { day: 'numeric' }))} />
     </div>

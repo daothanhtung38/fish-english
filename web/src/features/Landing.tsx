@@ -6,12 +6,12 @@ const skills = [
   { id: 'listen', label: 'Nghe chép', sub: 'Phát hiện những từ còn thiếu.', icon: Headphones },
   { id: 'shadow', label: 'Shadowing', sub: 'So sánh giọng đọc với bản gốc.', icon: Mic },
   { id: 'vocab', label: 'Từ vựng', sub: 'Học qua mẫu câu và ngữ cảnh.', icon: Layers },
-  { id: 'exams', label: 'Luyện thi', sub: 'Làm đề IELTS và TOEIC.', icon: BookOpen },
+  { id: 'review', label: 'Ôn tập', sub: 'Ôn thẻ từ đúng thời điểm.', icon: BookOpen },
 ]
 const featured = [
-  ['coffee-with-a-friend', 'tea', 'A2', '03:42', 'Coffee with a friend', 'Giao tiếp hằng ngày'],
-  ['small-talk-at-work', 'room', 'B1', '06:10', 'Small talk at work', 'Tiếng Anh công sở'],
-  ['the-power-of-a-pause', 'microphone', 'B2', '12:08', 'The power of a pause', 'Podcast'],
+  ['coffee-with-a-friend', 'tea', 'A2', '00:07', 'Coffee with a friend', 'Giao tiếp hằng ngày'],
+  ['small-talk-at-work', 'room', 'B1', '00:07', 'Small talk at work', 'Tiếng Anh công sở'],
+  ['a-weekend-in-london', 'london', 'B1', '00:06', 'A weekend in London', 'Du lịch'],
 ]
 export function Landing() {
   return (

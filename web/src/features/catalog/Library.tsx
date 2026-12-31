@@ -22,9 +22,7 @@ import { useAuth } from '../auth'
 import { useSavedLessons } from './savedLessons'
 import { useLessonCard } from './useLessonCard'
 import './catalog.css'
-import { Professional } from '../professional/Professional'
 import { withSamples, isSample } from './sampleLessons'
-import { usePhone } from '../professional/screens'
 
 export function CatalogCard({
   lesson,
@@ -78,7 +76,7 @@ export function Library({ mode }: { mode?: 'dictation' | 'shadowing' }) {
   const { user } = useAuth(),
     { topic: pathTopic } = useParams(),
     nav = useNavigate()
-  const phone = usePhone()
+
   const staff = user?.roles.some((role) => role === 'ADMIN' || role === 'EDITOR')
   const { ids: savedIds } = useSavedLessons()
   const [params, setParams] = useSearchParams(),
@@ -149,7 +147,6 @@ export function Library({ mode }: { mode?: 'dictation' | 'shadowing' }) {
     ['tag', 'tier', ...(!mode ? ['mode'] : [])].filter((key) => params.has(key)).length + Number(!!topic)
   return (
     <div className="library-page" data-screen={pathTopic === 'daily' ? 'topic' : undefined}>
-      {phone && !mode && !pathTopic && !params.size && <Professional id="mobExplore" />}
       <div className="page-heading library-heading">
         <div>
           <h1>
@@ -174,9 +171,8 @@ export function Library({ mode }: { mode?: 'dictation' | 'shadowing' }) {
             Tạo bài từ video
           </Link>
         ) : (
-          <Link className="btn primary create-video" to="?dialog=import">
-            <Video size={17} />
-            Tạo bài từ video
+          <Link className="btn primary create-video" to="/learning-path">
+            Lộ trình của tôi
           </Link>
         )}
       </div>
@@ -373,8 +369,8 @@ export function Library({ mode }: { mode?: 'dictation' | 'shadowing' }) {
             <option value="shortest">Ngắn nhất</option>
             <option value="title">Tên A–Z</option>
           </select>
-          <button onClick={() => nav('/community-lessons/channels')}>
-            Xem theo kênh
+          <button onClick={() => nav('/history')}>
+            Lịch sử học
             <ArrowUpRight size={14} />
           </button>
         </div>
@@ -434,11 +430,11 @@ export function Library({ mode }: { mode?: 'dictation' | 'shadowing' }) {
         </div>
       )}
       <div className="library-more">
-        <Link to="/community-lessons" className="btn secondary">
-          Bài học cộng đồng
+        <Link className="btn secondary" to="/vocabulary/community">
+          Bộ thẻ cộng đồng
         </Link>
-        <Link to="/community-lessons/tags">Chủ đề</Link>
-        <Link to="/community-lessons/mine">Bài của tôi</Link>
+        <Link to="/my-vocabulary">Sổ tay</Link>
+        <Link to="/notes">Ghi chú của tôi</Link>
       </div>
       {!loading && !failed && (page > 1 || data?.hasMore) && (
         <div className="catalog-pagination">

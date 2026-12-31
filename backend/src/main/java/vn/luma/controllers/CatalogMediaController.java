@@ -13,6 +13,8 @@ import org.springframework.web.bind.annotation.*;
 /** Local sources use the same publication/access checks as lesson content. */
 @RestController
 public class CatalogMediaController {
+    @org.springframework.beans.factory.annotation.Value("${LUMA_MEDIA_DIR:}")
+    private String directory;
     private final CatalogService catalog;
     private final StudyRepository study;
     private final IdentityService identities;
@@ -28,7 +30,8 @@ public class CatalogMediaController {
         String url="/media/"+fileName;
         if(!catalog.canReadLocalMedia(url,staff) && (a==null || !study.pinnedMedia(identities.me(a.getName()).id(),url)))
             return ResponseEntity.notFound().build();
-        Resource resource=new ClassPathResource("static/media/"+fileName);
+        Resource resource=directory.isBlank()?new ClassPathResource("static/media/"+fileName):
+                new org.springframework.core.io.FileSystemResource(java.nio.file.Path.of(directory,fileName));
         if(!resource.exists())return ResponseEntity.notFound().build();
         return ResponseEntity.ok().cacheControl(CacheControl.noStore()).contentType(MediaTypeFactory.getMediaType(resource).orElse(MediaType.APPLICATION_OCTET_STREAM)).body(resource);
     }

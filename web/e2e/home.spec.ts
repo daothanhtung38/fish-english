@@ -43,8 +43,9 @@ test('Home navigation, daily goal, active lesson, and shortcuts', async ({ page,
   await expect(page.locator('.ds-count')).toBeVisible()
   await page.locator('.brand:visible').first().click()
   await expect(page).toHaveURL(/\/dashboard$/)
-  await page.getByRole('link', { name: 'Vào đấu', exact: true }).click()
-  await expect(page).toHaveURL(/\/vocab-battle$/)
+  await page.getByRole('link', { name: 'Vào ôn tập', exact: true }).click()
+  await expect(page).toHaveURL(/\/review$/)
+  await expect(page.locator('.lx-review-intro')).toBeVisible()
 })
 
 test('Home filters by CEFR and bookmarks, then adds a word to the account notebook', async ({ page }) => {

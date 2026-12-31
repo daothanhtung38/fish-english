@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, Bookmark, BookMarked, ChevronLeft, ChevronRight, Swords, Volume2 } from 'lucide-react'
+import { ArrowRight, Bookmark, BookMarked, ChevronLeft, ChevronRight, Layers, Volume2 } from 'lucide-react'
 import { useDeck, useWordRefresh } from '../vocabulary/hooks'
 import { vocabulary } from '../../api/vocabulary'
 import { speak } from '../professional/Session'
@@ -93,11 +93,11 @@ export function WordPractice({ day }: { day: number }) {
       </section>
       <section className="home-battle" aria-labelledby="battle-heading">
         <img src="/assets/word-cup.webp" loading="lazy" width="1254" height="1254" alt="" />
-        <h2 id="battle-heading">Đấu từ 1–1</h2>
-        <p>So tài cùng bạn bè qua 20 câu hỏi từ vựng.</p>
-        <Link to={pathFor('battle')} className="home-start">
-          <Swords size={17} />
-          Vào đấu
+        <h2 id="battle-heading">Ôn từ đã lưu</h2>
+        <p>Lật thẻ ghi nhớ và tự chọn lịch ôn tiếp theo.</p>
+        <Link to={pathFor('review')} className="home-start">
+          <Layers size={17} />
+          Vào ôn tập
         </Link>
       </section>
     </div>

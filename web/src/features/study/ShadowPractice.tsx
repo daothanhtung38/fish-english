@@ -1,3 +1,4 @@
+import { send } from '../pilot/client'
 import { WordLine } from '../vocabulary/DictionaryPopover'
 import { useEffect, useRef, useState } from 'react'
 import { Check, Headphones, Mic, Square, Play, Pause, ShieldCheck, RotateCcw } from 'lucide-react'
@@ -146,6 +147,9 @@ export function ShadowPractice({
           urls.current.delete(clip.url)
         }
         urls.current.add(url)
+        void send('/me/recorded').catch(() => {
+          /* Local recording remains available offline. */
+        })
         show((prev) => ({ ...prev, [id]: { url, seconds: (performance.now() - began) / 1000 } }))
       }
       recorder.start()

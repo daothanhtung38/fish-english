@@ -37,7 +37,7 @@ test('a new learner registers, sets goals, reloads and signs out', async ({ page
     await expect(page.getByRole('navigation', { name: 'Điều hướng chính' })).toBeVisible()
     await page.getByRole('button', { name: 'Đóng menu' }).click()
   }
-  await page.getByRole('button', { name: 'Đăng xuất' }).click()
+  await page.getByRole('button', { name: 'Đăng xuất', exact: true }).click()
   await expect(page).toHaveURL(/login/)
   await page.goto('/settings')
   await expect(page).toHaveURL(/login/)
@@ -46,6 +46,14 @@ test('a new learner registers, sets goals, reloads and signs out', async ({ page
   await page.getByRole('button', { name: 'Đăng nhập', exact: true }).click()
   await expect(page).toHaveURL(/settings/)
   await expect(page.getByLabel('Tên hiển thị')).toHaveValue('Minh Luma')
+  const other = await page.context().newPage()
+  await other.goto('/dashboard')
+  await expect(other.locator('.home-goal')).toBeVisible()
+  page.once('dialog', (dialog) => void dialog.accept())
+  await page.getByRole('button', { name: 'Đăng xuất tất cả thiết bị', exact: true }).click()
+  await expect(page).toHaveURL(/login/)
+  await other.reload()
+  await expect(other).toHaveURL(/login/)
 })
 
 test('a guest opening a protected page is asked to log in', async ({ page }) => {

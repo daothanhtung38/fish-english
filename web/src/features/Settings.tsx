@@ -2,11 +2,9 @@ import { useState } from 'react'
 import { Check, Save, UserRound } from 'lucide-react'
 import { useAuth } from './auth'
 import { Link } from 'react-router-dom'
-import { Professional } from './professional/Professional'
-import { usePhone } from './professional/screens'
+import { AccountControls } from './pilot/Account'
 import { goals } from './Goals'
 export function SettingsPage({ profile = false }: { profile?: boolean }) {
-  const phone = usePhone()
   const { user, update } = useAuth()
   const [name, setName] = useState(user!.displayName),
     [goal, setGoal] = useState(user!.preferences.goal)
@@ -41,7 +39,6 @@ export function SettingsPage({ profile = false }: { profile?: boolean }) {
   }
   return (
     <>
-      {profile && phone && <Professional id="mobProfile" />}
       <div className="page-heading">
         <div>
           <h1>{profile ? 'Hồ sơ của tôi' : 'Cài đặt'}</h1>
@@ -62,10 +59,10 @@ export function SettingsPage({ profile = false }: { profile?: boolean }) {
               ['/progress', 'Tiến bộ của tôi'],
               ['/history', 'Lịch sử luyện tập'],
               ['/notes', 'Ghi chú cá nhân'],
-              ['/rewards', 'Chuỗi ngày học'],
-              ['/notify', 'Thông báo'],
-              ['/pricing', 'Gói và thanh toán'],
-              ['/affiliate', 'Mời bạn học'],
+              ['/learning-path', 'Lộ trình'],
+              ['/feedbacks', 'Góp ý từ người học'],
+              ['/terms-of-service', 'Điều khoản sử dụng'],
+              ...(user!.roles.includes('ADMIN') ? [['/admin/pilot', 'Theo dõi bản thử']] : []),
               ['/privacy-policy', 'Quyền riêng tư'],
               ['/contact-us', 'Hỗ trợ'],
               ['/menu', 'Tất cả tính năng'],
@@ -76,6 +73,7 @@ export function SettingsPage({ profile = false }: { profile?: boolean }) {
               </Link>
             ))}
           </nav>
+          <AccountControls />
         </aside>
         <form className="settings-form" onSubmit={save}>
           <h2>Thông tin cá nhân</h2>

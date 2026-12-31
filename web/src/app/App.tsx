@@ -1,3 +1,7 @@
+import { Account } from '../features/pilot/Account'
+import { Journey, Menu } from '../features/pilot/Path'
+import { Contact, Feedback, Policy, PilotAdmin } from '../features/pilot/Feedback'
+import { Connectivity } from '../features/pilot/Connectivity'
 import { Suspense, lazy, useEffect } from 'react'
 import { BrowserRouter, Navigate, Outlet, Route, Routes, useLocation, Link } from 'react-router-dom'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
@@ -24,6 +28,13 @@ function screenRoutes(kind: string) {
       ([id, s]) =>
         s.kind === kind &&
         ![
+          'path',
+          'menu',
+          'feedback',
+          'contact',
+          'policy',
+          'terms',
+          'otp',
           'topic',
           'listenActive',
           'check',
@@ -60,7 +71,14 @@ function Workspace() {
     window.scrollTo(0, 0)
   }, [pathname])
   return (
-    <SampleProvider key={user?.id || 'guest'}>
+    <SampleProvider
+      key={
+        ['/forgot-password', '/reset-password', '/contact-us'].includes(pathname)
+          ? 'public-form'
+          : user?.id || 'guest'
+      }
+    >
+      <Connectivity />
       <Suspense
         fallback={
           <p className="loading-screen" role="status">
@@ -72,6 +90,7 @@ function Workspace() {
       </Suspense>
       {panel &&
         panel !== 'newWord' &&
+        panel !== 'reviewForm' &&
         !pathname.startsWith('/lessons/dictation/') &&
         user?.preferences.onboardingCompleted && (
           <Suspense fallback={null}>
@@ -125,6 +144,9 @@ function NotFound() {
     </main>
   )
 }
+function AdminOnly() {
+  return useAuth().user?.roles.includes('ADMIN') ? <PilotAdmin /> : <Navigate to="/403" replace />
+}
 function RequireEditor() {
   const { user } = useAuth()
   return user?.roles.some((role) => role === 'EDITOR' || role === 'ADMIN') ? (
@@ -141,18 +163,28 @@ export function App() {
           <Routes>
             <Route element={<Workspace />}>
               {screenRoutes('public')}
+              <Route path="/privacy-policy" element={<Policy />} />
+              <Route path="/terms-of-service" element={<Policy terms />} />
+              <Route path="/contact-us" element={<Contact />} />
+              <Route path="/forgot-password" element={<Account key="forgot" />} />
+              <Route path="/reset-password" element={<Account key="reset" />} />
               <Route path="/auth/login" element={<Navigate replace to="/login" />} />
               <Route path="/auth/register" element={<Navigate replace to="/register" />} />
               <Route path="/" element={<Landing />} />
               <Route path="/login" element={<AuthPage key="login" mode="login" />} />
               <Route path="/register" element={<AuthPage key="register" mode="register" />} />
               <Route element={<Protected onboarding />}>
+                <Route path="/auth/otp" element={<Account key="verify" />} />
                 <Route path="/onboarding" element={<GoalsPage />} />
               </Route>
               <Route element={<Protected />}>
                 {screenRoutes('exam')}
                 <Route element={<AppShell />}>
                   {screenRoutes('study')}
+                  <Route path="/learning-path" element={<Journey />} />
+                  <Route path="/menu" element={<Menu />} />
+                  <Route path="/feedbacks" element={<Feedback />} />
+                  <Route path="/admin/pilot" element={<AdminOnly />} />
                   <Route path="/vocabulary" element={<Vocabulary />} />
                   <Route path="/vocabulary/community" element={<Vocabulary />} />
                   <Route path="/vocabulary/:slug" element={<Vocabulary />} />

@@ -10,11 +10,10 @@ import {
   ChevronLeft,
   ChevronRight,
   Flame,
-  GraduationCap,
   Layers,
   ListChecks,
   PenLine,
-  Podcast,
+  History,
 } from 'lucide-react'
 import { catalogApi, type CatalogPage } from '../../api/catalog'
 import { HomeLessonCard } from './HomeLessonCard'
@@ -22,23 +21,22 @@ import { withSamples } from '../catalog/sampleLessons'
 import { useSavedLessons } from '../catalog/savedLessons'
 import { pathFor } from '../professional/screens'
 
-export function SkillShortcuts({ ielts }: { ielts: boolean }) {
+export function SkillShortcuts() {
   const [open, setOpen] = useState(false)
   const skills = [
     ['listen', 'Nghe chép', 'Nghe và gõ lại'],
     ['shadow', 'Shadowing', 'Nói theo mẫu'],
     ['vocab', 'Từ vựng', 'Học theo chủ đề'],
-    ['grammar', 'Ngữ pháp', 'Từ A1 đến C2'],
-    ['voice', 'Luyện nói', 'Hội thoại 1–1'],
-    [ielts ? 'ielts' : 'exams', 'Luyện thi', ielts ? 'Đề thi IELTS' : 'Đề thi TOEIC'],
+    ['notebook', 'Sổ tay', 'Từ đã lưu'],
+    ['dict', 'Từ điển', 'Tra nghĩa và IPA'],
+    ['progress', 'Tiến bộ', 'Nhịp học của bạn'],
   ]
   const more = [
     { id: 'flash', title: 'Ôn thẻ từ', Icon: Layers },
-    { id: 'quiz', title: 'Kiểm tra ngữ pháp', Icon: ListChecks },
-    { id: 'reading', title: 'Đọc hiểu', Icon: BookOpen },
-    { id: 'write', title: 'Luyện viết', Icon: PenLine },
-    { id: 'pod', title: 'Podcast', Icon: Podcast },
-    { id: ielts ? 'exams' : 'ielts', title: ielts ? 'Thi thử TOEIC' : 'Thi thử IELTS', Icon: GraduationCap },
+    { id: 'path', title: 'Lộ trình', Icon: ListChecks },
+    { id: 'history', title: 'Lịch sử luyện tập', Icon: History },
+    { id: 'explore', title: 'Thư viện bài học', Icon: BookOpen },
+    { id: 'feedback', title: 'Góp ý', Icon: PenLine },
   ]
   return (
     <section aria-labelledby="skills-heading">

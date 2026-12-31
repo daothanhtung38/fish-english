@@ -1555,8 +1555,10 @@ label small {
   .settings-layout {
     grid-template-columns: 1fr;
   }
-  .profile-card {
-    display: none;
+  .settings-layout .profile-card {
+    display: block;
+    order: 1;
+    width: 100%;
   }
   .auth-page {
     grid-template-columns: 1.1fr 1fr;

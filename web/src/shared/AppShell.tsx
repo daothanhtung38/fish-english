@@ -7,7 +7,7 @@ import {
   PanelLeftClose,
   Search,
   ChevronDown,
-  Bell,
+  Map as MapIcon,
   Flame,
   Gem,
   MessageCircle,
@@ -30,7 +30,6 @@ const menus: { label: string; items: NavigationItem[] }[] = [
       { label: 'Trang chủ', icon: 'homeIcon', to: '/dashboard' },
       { label: 'Lộ trình', icon: 'mapIcon', to: '/learning-path' },
       { label: 'Khám phá', icon: 'compass', to: '/topics' },
-      { label: 'Trò chơi', to: pathFor('games'), icon: 'joy', badge: '11' },
     ],
   },
   {
@@ -39,19 +38,17 @@ const menus: { label: string; items: NavigationItem[] }[] = [
       { label: 'Nghe chép', icon: 'sound', to: '/dictation' },
       { label: 'Shadowing', icon: 'micBuddy', to: '/shadowing' },
       { label: 'Từ vựng', to: pathFor('vocab'), icon: 'cards', marker: true },
-      { label: 'Ngữ pháp', to: pathFor('grammar'), icon: 'abcIcon' },
-      { label: 'Đọc & Podcast', to: pathFor('stories'), icon: 'bookIcon' },
-      { label: 'Luyện viết', to: pathFor('write'), icon: 'pencil' },
-      { label: 'Luyện nói', to: pathFor('voice'), icon: 'chatIcon' },
-      { label: 'Luyện thi', to: pathFor('exams'), icon: 'testIcon' },
+      { label: 'Sổ tay', to: '/my-vocabulary', icon: 'bookIcon' },
+      { label: 'Ôn tập', to: '/review', icon: 'abcIcon' },
     ],
   },
   {
-    label: 'CÙNG BẠN BÈ',
+    label: 'CÁ NHÂN',
     items: [
-      { label: 'Cộng đồng', to: pathFor('community'), icon: 'chatIcon' },
-      { label: 'Xếp hạng', to: pathFor('rank'), icon: 'trophy' },
-      { label: 'Đổi quà', to: pathFor('shop'), icon: 'coin' },
+      { label: 'Tiến bộ', icon: 'trophy', to: '/progress' },
+      { label: 'Lịch sử', icon: 'testIcon', to: '/history' },
+      { label: 'Ghi chú', icon: 'pencil', to: '/notes' },
+      { label: 'Góp ý', icon: 'chatIcon', to: '/feedbacks' },
     ],
   },
 ]
@@ -168,10 +165,9 @@ export function AppShell() {
           ))}
         </nav>
         <div className="sidebar-bottom">
-          <Link className="plus-card" to="/pricing">
-            <img src="/assets/navigation/crown.svg" width={37} height={32} alt="" />
-            <b>Fish Plus</b>
-            <span>Xem gói học</span>
+          <Link className="nav-item" to="/contact-us" aria-label="Báo lỗi và hỗ trợ">
+            <MessageCircle size={19} />
+            <span className="nav-text">Báo lỗi và hỗ trợ</span>
           </Link>
         </div>
       </aside>
@@ -211,11 +207,8 @@ export function AppShell() {
             <Gem size={19} />
             {progress?.xp.toLocaleString('vi-VN') ?? '–'} XP
           </Link>
-          <Link className="icon-btn tool-inbox" to="/chat" aria-label="Tin nhắn" title="Tin nhắn">
+          <Link className="icon-btn tool-inbox" to="/feedbacks" aria-label="Gửi góp ý" title="Gửi góp ý">
             <MessageCircle size={19} />
-          </Link>
-          <Link className="icon-btn tool-bell" to="/notify" aria-label="Thông báo" title="Thông báo">
-            <Bell size={19} />
           </Link>
           <Link to="/profile" className="topbar-profile">
             <span className="avatar">
@@ -276,8 +269,8 @@ export function AppShell() {
           {[
             { id: 'home', label: 'Trang chủ', Icon: Home },
             { id: 'explore', label: 'Khám phá', Icon: Compass },
-            { id: 'flash', label: 'Ôn tập', Icon: Layers },
-            { id: 'community', label: 'Kết nối', Icon: MessageCircle },
+            { id: 'review', label: 'Ôn tập', Icon: Layers },
+            { id: 'path', label: 'Lộ trình', Icon: MapIcon },
             { id: 'profile', label: 'Cá nhân', Icon: UserRound },
           ].map(({ id, label, Icon }) => (
             <NavLink key={id} to={pathFor(id)}>

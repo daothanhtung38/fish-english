@@ -7,10 +7,9 @@ import { pathFor } from './screens'
 const links = [
   ['explore', 'Khám phá'],
   ['path', 'Lộ trình'],
-  ['exams', 'Luyện thi'],
-  ['community', 'Cộng đồng'],
-  ['blog', 'Blog'],
-  ['price', 'Bảng giá'],
+  ['vocab', 'Từ vựng'],
+  ['feedback', 'Góp ý'],
+  ['contact', 'Liên hệ'],
 ]
 const groups = [
   {
@@ -18,17 +17,17 @@ const groups = [
     items: [
       ['listen', 'Luyện nghe'],
       ['vocab', 'Từ vựng'],
-      ['grammar', 'Ngữ pháp'],
-      ['write', 'Luyện viết'],
+      ['shadow', 'Shadowing'],
+      ['review', 'Ôn tập'],
     ],
   },
   {
-    title: 'Về Fish English',
+    title: 'Cá nhân',
     items: [
-      ['about', 'Giới thiệu'],
-      ['advisors', 'Cố vấn'],
-      ['author', 'Tác giả'],
-      ['blog', 'Blog'],
+      ['path', 'Lộ trình'],
+      ['notebook', 'Sổ tay'],
+      ['history', 'Lịch sử'],
+      ['progress', 'Tiến bộ'],
     ],
   },
   {
@@ -132,13 +131,13 @@ export function PublicHero() {
         <Link className="btn white" to={user ? '/dashboard' : '/register'}>
           {user ? 'Tiếp tục học' : 'Bắt đầu miễn phí'} <ArrowRight size={19} />
         </Link>
-        <Link to={pathFor('mode')}>
+        <Link to="/lessons/coffee-with-a-friend">
           <PlayCircle size={23} /> Học thử một bài
         </Link>
       </div>
       <Link className="public-audio" to="/lessons/a-weekend-in-london">
         <Headphones size={21} /> A weekend in London <SoundBars count={36} />
-        <small>06:20</small>
+        <small>Nhấn để nghe</small>
       </Link>
     </section>
   )
